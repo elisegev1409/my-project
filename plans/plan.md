@@ -14,7 +14,7 @@ You dress a character that looks like you, with clothes taken from your own phot
 ## Steps
 
 1. **Pick the game.** Done: Popularity Battles, with characters.
-2. **Playable demo.** First version done: [code/demo](../code/demo/index.html). Dress from a photo, face, one battle, globe and ranking, with pretend players.
+2. **Playable app, version 2.** Done: [code/app](../code/app/index.html). Feed, battle, realistic 3D character with clothes and face from photos, calendar, globe and rankings. The other people are pretend.
 3. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 4. **Fix the fun.** Change the game until the answer is yes.
 5. **Safety and legal check.** Privacy, age limit, reporting, lawyer.

@@ -16,7 +16,13 @@ Newest first. Each entry has the date, what was decided, and why.
 - **Getting people to vote is the game.** Posting on TikTok, stories, WhatsApp groups and last-minute snipes are all welcome. This replaces the earlier idea that strangers' votes should count most. Fairness now comes from matching people with a similar reach.
 - **Seasons last a couple of months, then restart.**
 
+- **The cartoon design is out.** Characters must look as realistic as possible.
+- **The look is black with strips of light in many colors**, like the versus screen in PUBG Mobile.
+- **The app has a swipe feed of outfits and a calendar of what you wore.**
+- **Battles and snipes are for anyone**, also friendly ones, not only for the ranking. Likes get a ranking too.
+
 ### Still open
 
-- The lines we do not cross, such as never selling votes. Suggested by Claude, waiting for Elliot's yes. See [game design](../plans/game-design.md).
-- What to build next after the demo.
+- May players charge each other money for votes? Elliot suggested it. Claude advises swaps only. See [game design](../plans/game-design.md).
+- The other lines we do not cross. Waiting for Elliot's yes.
+- What to build next: real accounts and real votes between friends is suggested.

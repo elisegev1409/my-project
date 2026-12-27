@@ -17,6 +17,11 @@ Dress a character that looks like you, get matched against someone of your rank 
 - A character you dress yourself, with your face scanned onto it if that is possible.
 - Clothes taken from a photo: the app finds the shirt and pants and puts them on the character.
 - Seasons that last a couple of months, then restart.
+- **A swipe feed of outfits**, like TikTok and Instagram. Likes there add to your popularity.
+- **A calendar.** Tap a day to see what you wore, the likes, how the battle went, and which styles people like most.
+- **Realistic characters**, as real as possible. No cartoons.
+- **The look:** black, with strips of light in every color coming in from the sides. Futuristic, colorful, fast and swipeable.
+- **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
 - **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups that "snipe" with votes at the last moment. Stories grow out of that inside the app.
 
 ## Two kinds of battle
@@ -50,17 +55,37 @@ The app writes a headline from what really happened, and makes it a card to shar
 - **Underdog:** a small town beats a capital.
 - **Comeback:** behind all day, won at the end.
 
+## The feed
+
+- One outfit fills the screen. Swipe up for the next, double tap to like.
+- **Battle** challenges that person. **Try on** puts their clothes on your character.
+- Likes and battle votes both make you more popular, and each has its own ranking.
+- The feed is made of rounds that end, not an endless scroll.
+
+## The calendar
+
+- Every day shows the outfit you wore, or several.
+- Tap a day: likes, battle result, and wear it again.
+- It works out what people like on you: which style, which color, and whether the likes come from your city, your country or the world.
+
 ## The character
 
 | Part | Possible now? | How |
 | --- | --- | --- |
-| Your face on a character | Yes | Services such as Avaturn and MetaPerson make a 3D character from one selfie. Both list a paid plan at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) Free tools such as Google's MediaPipe can map a face inside a web page. ([MediaPipe](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/web_js)) |
-| Colors and pattern of your clothes | Yes | Works in our demo. The player places a frame on the shirt and the pants. Finding them automatically is the next step. |
-| Exact 3D copy of any garment from one photo | Not reliably yet | Active research in 2026. ([example](https://doi.org/10.1109/tvcg.2026.3680706)) |
+| Realistic people | Yes | Our app uses Microsoft's Rocketbox library, which is free for commercial use under the MIT license. ([Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)) |
+| Your face on the character | Yes | Works in our app: one photo, three dots. Services such as Avaturn and MetaPerson also shape the head to match, with paid plans at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) |
+| Your clothes from a photo | Yes, color and pattern | Works in our app. The cut stays the character's own. |
+| The exact garment in 3D | Getting there | Tools such as Meshy make 3D clothing from reference photos. ([Meshy](https://www.meshy.ai/topics/ai-3d-in-practice/ai-3d-models-virtual-try-on)) Quality and price need testing. |
 
-Do not build on one supplier only: Ready Player Me, the best known of these services, closed on 31 January 2026 after Netflix bought it. ([Wikipedia](https://en.wikipedia.org/wiki/Ready_Player_Me))
+### Finding the real garment online (Elliot's idea)
 
-**Plan:** start with a cartoon character, a choice of cuts, and color and pattern from the photo. It is cheaper, faster, and looks good even when the photo is bad.
+1. You take a front photo.
+2. The app finds each garment and searches shops for the closest match. Fashion image search services already exist. ([overview](https://fetchfashion.ai/en/blog/best-ai-fashion-search-tools-2026/))
+3. It shows the best few: "Is it one of these?" You confirm.
+4. If it is not sure, it asks for a side photo.
+5. It builds the 3D garment from the shop's pictures and yours, and saves it so the next person with the same shirt gets it at once.
+
+To solve: permission to use shop pictures, and logos. A deal with shops could solve both and earn money, because players could buy what they see.
 
 ## Where the thrill comes from
 
@@ -92,8 +117,8 @@ Do not build on one supplier only: Ready Player Me, the best known of these serv
 
 ## Lines we do not cross
 
-1. **People vote on the character and its style, never on the real person.** The cartoon look is the default, even with a scanned face. There are only votes for, never against. Apple removes apps built on "hot-or-not" style voting on real people. ([App Review Guidelines, 1.2](https://developer.apple.com/app-store/review/guidelines/))
-2. **Votes are never for sale.** In PUBG Mobile, popularity gifts are bought with in-game money, and in TikTok battles gifts cost real money. That ranks wallets. We can sell looks: light colours, trails and season themes.
+1. **People vote on the character and its style, never on the real person.** Likes and votes are for outfits, and there are only votes for, never against. This matters more now that the characters look real. Apple removes apps built on "hot-or-not" style voting on real people. ([App Review Guidelines, 1.2](https://developer.apple.com/app-store/review/guidelines/))
+2. **Swapping votes is fine, selling them is not.** "You vote for me, I vote for you" is part of the game. Paying cash for votes ranks wallets, attracts scammers and fake accounts, and kills trust in the ranking. We can sell looks instead: light colors, trails and season themes. Elliot suggested letting players charge each other, so this is still his call.
 3. **Every round has an end.** No endless scroll. On 17 December 2026 the EU fined TikTok 1.91 billion euros over addictive design, and ordered an end to infinite scroll. TikTok says it will appeal. ([NPR](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok), [Engadget](https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/)) That law's strictest rules are for very large platforms, but it shows the direction.
 4. **Missing a round costs nothing.** No lost streaks. Reminders are off at night.
 5. **Losing is gentle.** Only you see your own losses.
