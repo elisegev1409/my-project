@@ -4,16 +4,17 @@
 
 Films have already shown a phone game that connects everyone. We want to build one in real life: a social game that people all over the world play together, that is fun and makes them feel connected.
 
-The centre of it is a live globe. Players who choose to can appear on it as moving lights, wherever they are, even on a plane. Nobody should be able to use it to harm anyone.
+You play it sitting down, in short rounds about every 15 minutes. You post something quick, get matched with a stranger of your rank, and people vote. Winners climb from their city, to their country, to the world. A live globe shows it all happening.
 
+- **The design we are working on: [Popularity Battles](game-design.md)**
 - What we take from the films: [movie ideas](movie-ideas.md)
 - Background: [research](../notes/research.md)
-- The four versions we could build: [game options](game-options.md)
+- Earlier versions we moved on from: [game options](game-options.md)
 
 ## Steps
 
-1. **Pick the game.** Waiting for a choice. Recommended: The Eight.
-2. **Playable demo.** The globe and the main action, with pretend players that are clearly labelled as pretend.
+1. **Pick the game.** Popularity Battles. Still to confirm: what people post in a battle. Suggested: a photo.
+2. **Playable demo.** The globe, one full battle and the ranking, with pretend players that are clearly labelled as pretend.
 3. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 4. **Fix the fun.** Change the game until the answer is yes.
 5. **Safety and legal check.** Privacy, age limit, reporting, lawyer.

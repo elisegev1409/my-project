@@ -1,4 +1,6 @@
-# Game options
+# Game options (earlier versions)
+
+> We moved on from these. The current design is [Popularity Battles](game-design.md).
 
 Four ways to build it. All four use the live globe as the home screen. Names are working titles.
 
