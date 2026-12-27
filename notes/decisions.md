@@ -13,16 +13,22 @@ Newest first. Each entry has the date, what was decided, and why.
 - **Rankings go up from city, to country, to the world.** Seasons are likely.
 
 - **People battle with a character, not a photo post.** They dress it themselves, with clothes and a face taken from photos.
-- **Getting people to vote is the game.** Posting on TikTok, stories, WhatsApp groups and last-minute snipes are all welcome. This replaces the earlier idea that strangers' votes should count most. Fairness now comes from matching people with a similar reach.
+- **Getting people to vote is the game.** Posting on TikTok, stories and WhatsApp groups are all welcome. This replaces the earlier idea that strangers' votes should count most. Fairness now comes from matching people with a similar reach.
 - **Seasons last a couple of months, then restart.**
 
 - **The cartoon design is out.** Characters must look as realistic as possible.
 - **The look is black with strips of light in many colors**, like the versus screen in PUBG Mobile.
 - **The app has a swipe feed of outfits and a calendar of what you wore.**
-- **Battles and snipes are for anyone**, also friendly ones, not only for the ranking. Likes get a ranking too.
+- **Battles are for anyone**, also friendly ones, not only for the ranking. Likes get a ranking too.
+
+- **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. This corrects an earlier note. The snipe button is out of the app, and votes now count right away.
+- **New ideas are suggested first.** Elliot says yes or no, and only then are they built.
 
 ### Still open
 
+- Which of the [ten new ideas](../plans/ideas.md) to add.
+- Who gets punished for a snipe. Suggested: fake accounts and sellers, not the player who received the votes.
+- Keep the blackout near the end of a battle, now that it is only for suspense?
 - May players charge each other money for votes? Elliot suggested it. Claude advises swaps only. See [game design](../plans/game-design.md).
 - The other lines we do not cross. Waiting for Elliot's yes.
 - What to build next: real accounts and real votes between friends is suggested.

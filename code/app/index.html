@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Popularity battle app</title>
-<meta name="claude:search" content="A playable version of a social phone game. Swipe a vertical feed of realistic 3D people in real outfits, like looks, dress your own turnable 3D character with clothes from a photo, fight vote battles with a last-minute snipe, see every outfit in a calendar with its likes, and climb city, country and world rankings on a glowing globe. Black screen with colored strips of light. Also: outfit feed, avatar fashion battle, TikTok-style prototype.">
+<meta name="claude:search" content="A playable version of a social phone game. Swipe a vertical feed of realistic 3D people in real outfits, like looks, dress your own turnable 3D character with clothes from a photo, fight vote battles where the score goes dark near the end, see every outfit in a calendar with its likes, and climb city, country and world rankings on a glowing globe. Black screen with colored strips of light. Also: outfit feed, avatar fashion battle, TikTok-style prototype.">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#07060b;--ink:#fff;--dim:#c9c6d6;--a:#ff2e88;--b:#7b4dff;--c:#c8ff2e;--glass:#17151fcc;--line:#ffffff24}
@@ -67,8 +67,8 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .pb{height:12px;border-radius:9px;background:var(--o);overflow:hidden}.pb b{display:block;height:100%;background:var(--a);transition:width .25s;box-shadow:0 0 12px var(--a)}.pb.dark{background:#2a2734}.pb.dark b{background:#2a2734;box-shadow:none}
 #log{display:grid;gap:3px;min-height:70px;align-content:start;background:#0b0a11c9;border-radius:16px;padding:12px 14px}#log p{color:var(--dim);font-size:15px}#log p:first-child{color:#fff;font-weight:600;font-size:17px}
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tri button{flex-direction:column;gap:2px;min-height:62px;padding:8px 4px}.tri small{font-weight:400;font-size:13px;color:var(--dim)}
-.hot{animation:ho .5s infinite alternate}@keyframes ho{to{box-shadow:0 0 26px 4px var(--a)}}.st{display:grid;gap:12px}
-#v-battle.run{gap:11px;padding-top:12px}#v-battle.run .vs{height:min(33vh,430px)}#v-battle.run #log{min-height:86px}
+.st{display:grid;gap:12px}
+#v-battle.run{gap:11px;padding-top:12px}#v-battle.run .vs{height:min(41vh,430px)}#v-battle.run #log{min-height:86px}
 </style>
 <section class="v sc" id="v-battle" hidden>
   <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h1 id="b-t"></h1><b id="b-l"></b></div>
@@ -76,8 +76,8 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke
   <div class="sc2"><span class="u" id="n-me"></span><span class="tag" id="b-k"></span><span class="u" id="n-op"></span></div>
   <div class="pb" id="pb"><b></b></div>
   <div id="log" aria-live="polite"></div>
-  <div class="st" id="pre"><button class="go" id="b-start">Start the battle</button><button id="b-other">Find someone else</button><p class="tag">A real battle lasts a day. Here a day takes 50 seconds. Get votes, then send them now or save them for the blackout.</p></div>
-  <div class="st" id="fight" hidden><div class="tri"><button data-s="0">Story<small></small></button><button data-s="1">Group<small></small></button><button data-s="2">Swap votes<small></small></button></div><button class="go" id="b-send"></button></div>
+  <div class="st" id="pre"><button class="go" id="b-start">Start the battle</button><button id="b-other">Find someone else</button><p class="tag">A real battle lasts a day. Here a day takes 50 seconds. Keep asking people for votes. Near the end the score goes dark until the result.</p></div>
+  <div class="st" id="fight" hidden><div class="tri"><button data-s="0">Story<small></small></button><button data-s="1">Group<small></small></button><button data-s="2">Swap votes<small></small></button></div></div>
   <div class="st" id="post" hidden><button class="go" id="b-next">Next battle</button></div>
 </section>
 

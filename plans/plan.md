@@ -7,6 +7,7 @@ Films have already shown a phone game that connects everyone. We want to build o
 You dress a character that looks like you, with clothes taken from your own photos. You get matched with someone of your rank, and you get everyone you know to vote for you. Winners climb from their city, to their country, to the world. A live globe shows it all happening.
 
 - **The design we are working on: [Popularity Battles](game-design.md)**
+- New ideas waiting for a yes: [ideas](ideas.md)
 - What we take from the films: [movie ideas](movie-ideas.md)
 - Background: [research](../notes/research.md)
 - Earlier versions we moved on from: [game options](game-options.md)

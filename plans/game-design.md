@@ -22,7 +22,8 @@ Dress a character that looks like you, get matched against someone of your rank 
 - **Realistic characters**, as real as possible. No cartoons.
 - **The look:** black, with strips of light in every color coming in from the sides. Futuristic, colorful, fast and swipeable.
 - **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
-- **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups that "snipe" with votes at the last moment. Stories grow out of that inside the app.
+- **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups to help each other. Stories grow out of that inside the app.
+- **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. See [Snipes](#snipes).
 
 ## Two kinds of battle
 
@@ -40,17 +41,23 @@ You can play quick battles while your big battle runs. Checking your big battle 
 
 1. **Match.** Same rank, and a similar number of votes usually brought. Someone with 100,000 followers meets someone like them, not you.
 2. **Campaign.** You share a vote link anywhere. It opens in the browser, with no download, so every battle also brings in new players.
-3. **Crews.** Groups inside the app. Members can vote now, or hold their votes for later.
-4. **Blackout.** In the last hours the score is hidden. This is when crews snipe.
+3. **Crews.** Groups inside the app that help each other get votes. A vote counts the moment it is given. The app has no way to store votes for later.
+4. **Blackout.** In the last hours the score is hidden, only for suspense.
 5. **Reveal.** Both counts go up side by side, and someone wins.
 
-**The choice that makes it a game:** send votes early and look strong, but your opponent sees it and pushes harder. Or hold them for the snipe, and risk running out of time.
+## Snipes
+
+A snipe is when a group floods someone with votes at the last moment to help them win. Players do it for other players. It has nothing to do with the app.
+
+- The app has no snipe button, and never sells, runs or promotes snipes.
+- Our rules do not allow them.
+- They will probably happen anyway. Around PUBG Mobile, outside sellers offer last-minute popularity for real money, although the game restricts boosting. ([seller listing](https://www.playerauctions.com/pubg-mobile-items/292538034i!10x-50k-card--500k-pubg-mobile-popularity-for-last/), [marketplace note](https://gameboost.com/pubg-mobile/items))
+- **Suggested, waiting for Elliot's yes:** act against fake accounts and sellers, not against the player who received the votes. Otherwise someone could send a rival a snipe just to get them banned.
 
 ## The stories inside the app
 
 The app writes a headline from what really happened, and makes it a card to share:
 
-- **Snipe:** "95 votes landed in the last hour."
 - **Rivalry:** the third battle between the same two people.
 - **Underdog:** a small town beats a capital.
 - **Comeback:** behind all day, won at the end.
@@ -146,6 +153,8 @@ Sources: [PUBG Mobile 4.0 notes](https://liquipedia.net/pubgmobile/Version_4.0),
 - Will people still care after the first week? The climb and seasons are there for this.
 
 ## Ideas kept for later
+
+New suggestions are in [ideas](ideas.md). None of them is built until Elliot says yes.
 
 - **Crews of eight** (from "The Eight"): a small team that backs you and battles other teams.
 - **World moment:** once a week the whole planet plays one round together.
