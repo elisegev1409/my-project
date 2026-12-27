@@ -1,3 +1,27 @@
 # Plan
 
-Not written yet. This file will hold what we are building, who it is for, and the steps to get there.
+## The idea
+
+A social phone game that people all over the world play together. It should be fun and make people feel connected.
+
+The centre of it is a live globe. Players who choose to can appear on it as moving lights, wherever they are, even on a plane. Nobody should be able to use it to harm anyone.
+
+- Background: [research](../notes/research.md)
+- The four versions we could build: [game options](game-options.md)
+
+## Steps
+
+1. **Pick the game.** Waiting for a choice. Recommended: Pass the Light.
+2. **Playable demo.** The globe and the main action, with pretend players that are clearly labelled as pretend.
+3. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
+4. **Fix the fun.** Change the game until the answer is yes.
+5. **Safety and legal check.** Privacy, age limit, reporting, lawyer.
+6. **Small public launch.** One community at a fixed time, so the globe is not empty.
+7. **Phone app.** App Store and Google Play, once people keep coming back.
+
+## Biggest risks
+
+- **An empty globe.** With few players it looks dead. Start with one group at one time, and never pass off fake players as real.
+- **Privacy.** One leak of someone's location would end trust. Follow the safety rules in the research.
+- **Fades after the first excitement.** This happened to HQ Trivia. Test for people returning, not for downloads.
+- **Cost.** Live updates for many people cost money. Decide how the game earns before it grows.
