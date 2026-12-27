@@ -68,7 +68,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke
 #log{display:grid;gap:3px;min-height:70px;align-content:start;background:#0b0a11c9;border-radius:16px;padding:12px 14px}#log p{color:var(--dim);font-size:15px}#log p:first-child{color:#fff;font-weight:600;font-size:17px}
 .tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tri button{flex-direction:column;gap:2px;min-height:62px;padding:8px 4px}.tri small{font-weight:400;font-size:13px;color:var(--dim)}
 .st{display:grid;gap:12px}
-#v-battle.run{gap:11px;padding-top:12px}#v-battle.run .vs{height:min(41vh,430px)}#v-battle.run #log{min-height:86px}
+#v-battle.run{gap:11px;padding-top:12px}#v-battle.run .vs{height:clamp(150px,calc(100vh - 420px),430px)}#v-battle.run #log{min-height:86px}
 </style>
 <section class="v sc" id="v-battle" hidden>
   <div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px"><h1 id="b-t"></h1><b id="b-l"></b></div>
