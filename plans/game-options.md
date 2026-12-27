@@ -13,7 +13,7 @@ Taken from the games in [the research](../notes/research.md):
 
 To keep it fun and not a trap: no punishment for missing a day, no paying to win, and a clear end to each day.
 
-## Option 1: Pass the Light (recommended)
+## Option 1: Pass the Light
 
 **The game:** Every day a few lights start somewhere on Earth. When one reaches you, you have a short time to pass it on. To pass it, you and someone in another place hold your thumbs on the screen together until your phones buzz as one. A beam then joins the two of you on the globe.
 
@@ -64,4 +64,6 @@ These ratings are a judgement, not measurements.
 
 ## Recommendation
 
-Start with **Pass the Light**. It can work with two people, needs the least private information, and connecting with someone is the game itself. Add World Against the Dark later as a weekly event.
+Updated after a closer look at the films: build **The Eight**, described in [movie ideas](movie-ideas.md). It links you with seven strangers around the world, and uses the thumb-hold from Pass the Light as its first mission. World Against the Dark becomes its weekly event.
+
+Pass the Light on its own is still the simplest version if we want something smaller.

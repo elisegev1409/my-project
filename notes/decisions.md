@@ -10,4 +10,4 @@ Newest first. Each entry has the date, what was decided, and why.
 
 ### Still open
 
-- Which game option to build first. See [game options](../plans/game-options.md).
+- Which game option to build first. See [movie ideas](../plans/movie-ideas.md) and [game options](../plans/game-options.md).
