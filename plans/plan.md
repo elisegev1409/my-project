@@ -4,7 +4,7 @@
 
 Films have already shown a phone game that connects everyone. We want to build one in real life: a social game that people all over the world play together, that is fun and makes them feel connected.
 
-You play it sitting down, in short rounds about every 15 minutes. You post something quick, get matched with a stranger of your rank, and people vote. Winners climb from their city, to their country, to the world. A live globe shows it all happening.
+You dress a character that looks like you, with clothes taken from your own photos. You get matched with someone of your rank, and you get everyone you know to vote for you. Winners climb from their city, to their country, to the world. A live globe shows it all happening.
 
 - **The design we are working on: [Popularity Battles](game-design.md)**
 - What we take from the films: [movie ideas](movie-ideas.md)
@@ -13,8 +13,8 @@ You play it sitting down, in short rounds about every 15 minutes. You post somet
 
 ## Steps
 
-1. **Pick the game.** Popularity Battles. Still to confirm: what people post in a battle. Suggested: a photo.
-2. **Playable demo.** The globe, one full battle and the ranking, with pretend players that are clearly labelled as pretend.
+1. **Pick the game.** Done: Popularity Battles, with characters.
+2. **Playable demo.** First version done: [code/demo](../code/demo/index.html). Dress from a photo, face, one battle, globe and ranking, with pretend players.
 3. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 4. **Fix the fun.** Change the game until the answer is yes.
 5. **Safety and legal check.** Privacy, age limit, reporting, lawyer.

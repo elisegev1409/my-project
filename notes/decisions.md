@@ -12,7 +12,11 @@ Newest first. Each entry has the date, what was decided, and why.
 - **The core is popularity battles, as in PUBG Mobile.** Two strangers of similar rank, and other people decide who wins.
 - **Rankings go up from city, to country, to the world.** Seasons are likely.
 
+- **People battle with a character, not a photo post.** They dress it themselves, with clothes and a face taken from photos.
+- **Getting people to vote is the game.** Posting on TikTok, stories, WhatsApp groups and last-minute snipes are all welcome. This replaces the earlier idea that strangers' votes should count most. Fairness now comes from matching people with a similar reach.
+- **Seasons last a couple of months, then restart.**
+
 ### Still open
 
-- What people post in a battle: photo, short video, or a quick drawing or joke. See [game design](../plans/game-design.md).
-- The lines we do not cross, such as never selling votes. Suggested by Claude, waiting for Elliot's yes.
+- The lines we do not cross, such as never selling votes. Suggested by Claude, waiting for Elliot's yes. See [game design](../plans/game-design.md).
+- What to build next after the demo.

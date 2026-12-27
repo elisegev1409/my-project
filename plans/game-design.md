@@ -4,27 +4,63 @@ This is the main design now. Numbers marked * are starting guesses to test with 
 
 ## In one sentence
 
-Every 15 minutes you post one quick thing, get matched against a stranger of your rank somewhere on Earth, and the world votes who goes up.
+Dress a character that looks like you, get matched against someone of your rank anywhere on Earth, and get everyone you know to vote for you before the time runs out.
 
 ## What Elliot asked for
 
 - Played sitting down, on a phone. No running or moving around.
 - The same thrill as posting on TikTok or Instagram and seeing how it did.
 - Short, with a reason to come back about every 15 minutes.
-- Battles like the Popularity Battle in PUBG Mobile: two players who do not know each other, and people help them win.
+- Battles like the Popularity Battle in PUBG Mobile, where people help you win.
 - Matched by rank. A high rank never meets a low rank.
 - Rankings for city, country and the whole world, going up and up.
-- Maybe seasons.
+- A character you dress yourself, with your face scanned onto it if that is possible.
+- Clothes taken from a photo: the app finds the shirt and pants and puts them on the character.
+- Seasons that last a couple of months, then restart.
+- **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups that "snipe" with votes at the last moment. Stories grow out of that inside the app.
 
-## One round (15 minutes*)
+## Two kinds of battle
 
-1. **A prompt appears.** The same one for the whole world. Example: "The strangest thing you can reach without getting up."
-2. **You post.** One photo and a few words, in about 20 seconds.
-3. **You are matched** with someone of your rank, anywhere on Earth. A beam joins your two lights on the globe.
-4. **You vote on 10* other battles.** Two posts side by side, swipe to the better one. This takes under a minute.
-5. **The result drops** when the round ends. Win, and your light rises.
+People need time to post and gather votes, so 15 minutes alone is too short for a real campaign.
 
-Voting is part of playing, so nobody waits for an audience. If every player votes on 10 battles, every battle gets 20 votes, even with few players.
+| | Quick battle | Big battle |
+| --- | --- | --- |
+| Length | 15 minutes* | 24 hours* |
+| Who votes | Strangers, swiping between two characters | Everyone you can bring, plus strangers |
+| What it is for | Something to do any time | The main event, and most of the ranking points |
+
+You can play quick battles while your big battle runs. Checking your big battle is also a reason to come back.
+
+## How a big battle works
+
+1. **Match.** Same rank, and a similar number of votes usually brought. Someone with 100,000 followers meets someone like them, not you.
+2. **Campaign.** You share a vote link anywhere. It opens in the browser, with no download, so every battle also brings in new players.
+3. **Crews.** Groups inside the app. Members can vote now, or hold their votes for later.
+4. **Blackout.** In the last hours the score is hidden. This is when crews snipe.
+5. **Reveal.** Both counts go up side by side, and someone wins.
+
+**The choice that makes it a game:** send votes early and look strong, but your opponent sees it and pushes harder. Or hold them for the snipe, and risk running out of time.
+
+## The stories inside the app
+
+The app writes a headline from what really happened, and makes it a card to share:
+
+- **Snipe:** "95 votes landed in the last hour."
+- **Rivalry:** the third battle between the same two people.
+- **Underdog:** a small town beats a capital.
+- **Comeback:** behind all day, won at the end.
+
+## The character
+
+| Part | Possible now? | How |
+| --- | --- | --- |
+| Your face on a character | Yes | Services such as Avaturn and MetaPerson make a 3D character from one selfie. Both list a paid plan at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) Free tools such as Google's MediaPipe can map a face inside a web page. ([MediaPipe](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker/web_js)) |
+| Colors and pattern of your clothes | Yes | Works in our demo. The player places a frame on the shirt and the pants. Finding them automatically is the next step. |
+| Exact 3D copy of any garment from one photo | Not reliably yet | Active research in 2026. ([example](https://doi.org/10.1109/tvcg.2026.3680706)) |
+
+Do not build on one supplier only: Ready Player Me, the best known of these services, closed on 31 January 2026 after Netflix bought it. ([Wikipedia](https://en.wikipedia.org/wiki/Ready_Player_Me))
+
+**Plan:** start with a cartoon character, a choice of cuts, and color and pattern from the photo. It is cheaper, faster, and looks good even when the photo is bad.
 
 ## Where the thrill comes from
 
@@ -47,49 +83,46 @@ Voting is part of playing, so nobody waits for an audience. If every player vote
 - **City and country tables:** use the average of each place's best 100* players, so a small town can beat a big city.
 - **On the globe:** every city is a tower of light. It grows as its players win.
 
-## How people help you
+## Seasons (2 months*)
 
-Friends and your city can send you **cheers**, earned by voting and playing.
-
-- Strangers' votes count for 80%* of the result and cheers for 20%*. Help matters, but having many friends cannot win it alone.
-- Voters do not see names, ranks or countries until after they vote.
-
-## Seasons (4 weeks*)
-
-- Weeks 1 to 3: climb.
-- Week 4: World Finals. The last eight battle live on the globe while everyone votes.
-- Then ranks drop part of the way, not to zero. You keep a badge for the highest place you reached.
-- Each season has its own theme, look and prompts.
+- **Climb** for most of the season.
+- **Last week:** World Finals. The last eight battle live on the globe while everyone votes.
+- **Restart:** everyone's rank goes back to the start. You keep your character, your clothes and a badge for the highest place you reached.
+- Each season has its own theme, look and special clothes.
 
 ## Lines we do not cross
 
-1. **People vote on the post, never on the person.** Prompts never ask for looks or bodies. Apple removes apps built on "hot-or-not" style voting on real people. ([App Review Guidelines, 1.2](https://developer.apple.com/app-store/review/guidelines/))
-2. **Votes and cheers are never for sale.** In PUBG Mobile, popularity gifts are bought with in-game money, and in TikTok battles gifts cost real money. That ranks wallets. We can sell looks: light colours, trails and season themes.
+1. **People vote on the character and its style, never on the real person.** The cartoon look is the default, even with a scanned face. There are only votes for, never against. Apple removes apps built on "hot-or-not" style voting on real people. ([App Review Guidelines, 1.2](https://developer.apple.com/app-store/review/guidelines/))
+2. **Votes are never for sale.** In PUBG Mobile, popularity gifts are bought with in-game money, and in TikTok battles gifts cost real money. That ranks wallets. We can sell looks: light colours, trails and season themes.
 3. **Every round has an end.** No endless scroll. On 17 December 2026 the EU fined TikTok 1.91 billion euros over addictive design, and ordered an end to infinite scroll. TikTok says it will appeal. ([NPR](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok), [Engadget](https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/)) That law's strictest rules are for very large platforms, but it shows the direction.
 4. **Missing a round costs nothing.** No lost streaks. Reminders are off at night.
 5. **Losing is gentle.** Only you see your own losses.
-6. **Every photo is checked** before anyone sees it, with report and block buttons. Adults only at first.
-7. **Only your city is used.** No live tracking, which removes most of the location danger.
+6. **One person, one vote per battle.** Votes count only from a confirmed phone number. Fake votes are the biggest threat to this game.
+7. **Only your own face.** A live selfie check, so nobody uses someone else's face. The photo is deleted once the character is made. Face scans count as highly sensitive data under Israel's privacy law. ([ASIS](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/january/Israel-amenment-13-IPPL/))
+8. **No brand logos.** They are removed from scanned clothes. Hermes won a US case over digital versions of its bag. ([Loyola](https://blogs.luc.edu/ipbytes/?p=3209)) Official brand clothes could be a way to earn money later.
+9. **Every character is checked** before anyone sees it, with report and block buttons. Adults only at first.
+10. **Only your city is used.** No live tracking, which removes most of the location danger.
 
 ## What already exists
 
 | | PUBG Mobile Popularity Battle | TikTok LIVE battle | Ours |
 | --- | --- | --- | --- |
-| Length | A new opponent every 3 days | About 5 minutes, live | 15 minutes |
+| Length | A new opponent every 3 days | About 5 minutes, live | 15 minutes or 24 hours |
 | Who can play | Players of the shooter game | People who can go live | Anyone with a phone |
-| What decides it | Popularity gifts | Gifts and likes | Votes from strangers, plus cheers |
-| Matching | Evenly matched | You invite someone | By rank, automatic |
+| What decides it | Popularity gifts | Gifts and likes | One vote per person |
+| Matching | Evenly matched | You invite someone | By rank and reach, automatic |
 
 Sources: [PUBG Mobile 4.0 notes](https://liquipedia.net/pubgmobile/Version_4.0), [TikTok battles guide](https://streamer.guide/guides/tiktok-live-battles)
 
 ## Biggest questions
 
-- Are 20 votes enough for a result that feels fair?
+- Can we stop fake votes without making voting annoying?
+- Will people get tired of friends asking for votes? A limit on big battles per week may help.
 - Will people still care after the first week? The climb and seasons are there for this.
-- Checking photos costs time and money as the game grows.
 
 ## Ideas kept for later
 
 - **Crews of eight** (from "The Eight"): a small team that backs you and battles other teams.
 - **World moment:** once a week the whole planet plays one round together.
-- **Short videos** instead of photos.
+- **Photo rounds:** the same prompt for the whole world, with people voting on photos.
+- **Exact 3D clothes** once the technology is reliable.
