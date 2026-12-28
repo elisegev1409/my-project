@@ -7,7 +7,8 @@ Films have already shown a phone game that connects everyone. We want to build o
 You dress a character that looks like you, with clothes taken from your own photos. You get matched with someone of your rank, and you get everyone you know to vote for you. Winners climb from their city, to their country, to the world. A live globe shows it all happening.
 
 - **The design we are working on: [Popularity Battles](game-design.md)**
-- New ideas waiting for a yes: [ideas](ideas.md)
+- New ideas and the answers: [ideas](ideas.md)
+- A new way to communicate: [ideas to choose from](communication-ideas.md)
 - What we take from the films: [movie ideas](movie-ideas.md)
 - Background: [research](../notes/research.md)
 - Earlier versions we moved on from: [game options](game-options.md)
@@ -15,7 +16,7 @@ You dress a character that looks like you, with clothes taken from your own phot
 ## Steps
 
 1. **Pick the game.** Done: Popularity Battles, with characters.
-2. **Playable app, version 2.** Done: [code/app](../code/app/index.html). Feed, battle, realistic 3D character with clothes and face from photos, calendar, globe and rankings. The other people are pretend.
+2. **Playable app, version 3.** Done: [code/app](../code/app/index.html). Futuristic outfits, live 3D battles, votes as lights, theme of the week, entrances, AI stylist, clothes and face from photos, calendar, globe and rankings. The other people are pretend.
 3. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 4. **Fix the fun.** Change the game until the answer is yes.
 5. **Safety and legal check.** Privacy, age limit, reporting, lawyer.

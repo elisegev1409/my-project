@@ -69,6 +69,41 @@ The app writes a headline from what really happened, and makes it a card to shar
 - Likes and battle votes both make you more popular, and each has its own ranking.
 - The feed is made of rounds that end, not an endless scroll.
 
+## Theme of the week
+
+- One theme for the whole world. It closes Sunday at 18:00 UTC*, the same moment everywhere.
+- The next theme is shown a week ahead, so people can prepare or buy clothes.
+- You enter with one look, and likes decide the ranking.
+- First two themes: "Liquid chrome", then "Neon rain".
+
+## Every vote is a light
+
+- Each vote flies across the screen as a strip of light in the voter's color and lands on the person it is for. The score goes up when it lands.
+- A big group of votes fills the whole screen.
+- In the blackout every light is white and goes to the middle, so nobody can count.
+- You choose the color of your own light.
+
+## Entrances
+
+Both people make an entrance before a battle. You can skip it. The winner gets a victory move, and the other person applauds.
+
+| Entrance | How you get it |
+| --- | --- |
+| Light walk | Free |
+| Glitch, Portal, Nano swarm, Meteor | Bought with coins (300, 500, 700, 900*) |
+| Aurora | Reach Country rank |
+| Zero gravity | Reach World rank |
+| Crown of light: wings, a crown and your name in gold | Reach Legends rank |
+
+The last three can never be bought. Coins buy looks and entrances only, never votes.
+
+## The AI stylist
+
+- You ask in your own words, and it designs cloth, colors, light lines and shoes on your character.
+- It knows your rank, your light color, the theme of the week and your next opponent.
+- If you scanned your real clothes, it can keep them and style around them.
+- It uses real AI inside Claude. In the finished app we would connect our own AI service, which costs money per use.
+
 ## The calendar
 
 - Every day shows the outfit you wore, or several.
@@ -154,7 +189,7 @@ Sources: [PUBG Mobile 4.0 notes](https://liquipedia.net/pubgmobile/Version_4.0),
 
 ## Ideas kept for later
 
-New suggestions are in [ideas](ideas.md). None of them is built until Elliot says yes.
+New suggestions are in [ideas](ideas.md) and [communication ideas](communication-ideas.md). None of them is built until Elliot says yes.
 
 - **Crews of eight** (from "The Eight"): a small team that backs you and battles other teams.
 - **World moment:** once a week the whole planet plays one round together.
