@@ -2,6 +2,8 @@
 
 Everything for this project is kept here.
 
+**New here? Start with the [overview](overview.md).** It explains the whole idea in plain words.
+
 | Folder | What goes in it |
 | --- | --- |
 | [notes](notes/decisions.md) | What we decided and why, by date |
