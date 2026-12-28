@@ -1,0 +1,10 @@
+import {chromium} from 'playwright';
+export const open=async(w=390,h=780,o={})=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});
+ const c=await b.newContext({viewport:{width:w,height:h},deviceScaleFactor:o.dpr||1,hasTouch:true,isMobile:w<600,...(o.ctx||{})}),p=await c.newPage();p.errs=[];p.on('console',m=>{const t=m.text();if(m.type()=='error'||m.type()=='warning')if(!/GPU stall|swiftshader|Automatic fallback|GL Driver|favicon|404/i.test(t)){p.errs.push(t.slice(0,500));console.log('LOG',t.slice(0,900))}});p.on('pageerror',e=>{p.errs.push(e.message);console.log('ERR',e.message.slice(0,500),(e.stack||'').slice(0,400))});p.on('requestfailed',r=>console.log('FAILED',r.url().slice(0,120)));p.on('response',r=>{if(r.status()>=400&&!/favicon/.test(r.url()))console.log(r.status(),r.url())});
+ if(o.init)await p.addInitScript(o.init);await p.goto('http://localhost:8123/index.html');await p.waitForTimeout(900);p.shut=()=>b.close();
+ // slow software 3D: stop the loops and move the clock by hand
+ p.still=()=>p.evaluate(()=>{const r=STAGE.run,h=SPACE.hold;r(false);STAGE.run=()=>{};h(1);SPACE.hold=()=>{};window.__bg=async()=>{h(0);for(let i=0;i<3;i++)await new Promise(q=>requestAnimationFrame(q));h(1)}});
+ p.step=(sec,dt=.05)=>p.evaluate(([s,dt])=>{const e=STAGE.el;if(!e||!e.clientWidth)return 'no stage';STAGE.size(e.clientWidth,e.clientHeight);let t=0;while(t<s){STAGE.step(dt,t+dt<s);t+=dt}},[sec,dt]);
+ // logic in real time, without drawing
+ p.sim=()=>p.evaluate(()=>{let l=performance.now();setInterval(()=>{const n=performance.now(),d=Math.min(.4,(n-l)/1e3);l=n;const e=STAGE.el;if(!e||!e.clientWidth||!STAGE.cast.length&&!STAGE.view)return;STAGE.size(60,100);try{for(let k=0;k<Math.ceil(d/.05);k++)STAGE.step(Math.min(.05,d),true)}catch(x){console.error('sim',x.message)}},60)});
+ p.pic=async(n)=>{await p.evaluate(()=>window.__bg?.());await p.screenshot({path:`s/${n}.png`})};return p};

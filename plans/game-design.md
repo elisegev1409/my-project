@@ -20,7 +20,9 @@ Dress a character that looks like you, get matched against someone of your rank 
 - **A swipe feed of outfits**, like TikTok and Instagram. Likes there add to your popularity.
 - **A calendar.** Tap a day to see what you wore, the likes, how the battle went, and which styles people like most.
 - **Realistic characters**, as real as possible. No cartoons.
-- **The look:** black, with strips of light in every color coming in from the sides. Futuristic, colorful, fast and swipeable.
+- **The look:** strips of light in every color. Futuristic, colorful, fast and swipeable. Every page has its own moving background, not only black.
+- **Real clothes.** Everyone wears what they really wear. The futuristic part is how you come in.
+- **Friendly to every culture**, and nobody may be put down for who they are.
 - **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
 - **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups to help each other. Stories grow out of that inside the app.
 - **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. See [Snipes](#snipes).
@@ -64,17 +66,27 @@ The app writes a headline from what really happened, and makes it a card to shar
 
 ## The feed
 
-- One outfit fills the screen. Swipe up for the next, double tap to like.
-- **Battle** challenges that person. **Try on** puts their clothes on your character.
+- One outfit fills the screen. Swipe up for the next, double tap to like. Hold the person and move sideways to see the back.
+- **Battle** challenges that person. **Try on** puts their look on your character. **Say** writes a comment.
+- **City and style names are hashtags.** Press Bangkok to see what people wear there, or Minimal to see that style.
+- **Where is it from?** People can say where they got a piece, and others can ask.
+- Shops can pay to appear in the feed of their kind of clothes, near you. These are always marked "Paid".
 - Likes and battle votes both make you more popular, and each has its own ranking.
 - The feed is made of rounds that end, not an endless scroll.
+
+## Comments: the hive
+
+- Every comment hangs on its own line of light above the person. Swipe to go over and under.
+- Likes pull a comment to the front, dislikes push it back.
+- They are above outfits, battles, pages and live videos.
+- **The guard** reads every comment first. Insults, threats, shaming and private details burn away before anyone sees them. How it works: [what is possible](../notes/possible-or-not.md).
 
 ## Theme of the week
 
 - One theme for the whole world. It closes Sunday at 18:00 UTC*, the same moment everywhere.
 - The next theme is shown a week ahead, so people can prepare or buy clothes.
 - You enter with one look, and likes decide the ranking.
-- First two themes: "Liquid chrome", then "Neon rain".
+- First two themes: "One color, head to toe", then "Denim on denim".
 
 ## Every vote is a light
 
@@ -83,26 +95,41 @@ The app writes a headline from what really happened, and makes it a card to shar
 - In the blackout every light is white and goes to the middle, so nobody can count.
 - You choose the color of your own light.
 
-## Entrances
+## Your theme: how you come in
 
-Both people make an entrance before a battle. You can skip it. The winner gets a victory move, and the other person applauds.
+It plays when someone opens your page, and before every battle. You choose five things:
 
-| Entrance | How you get it |
+1. **How you arrive.** See the table.
+2. **What streams off you:** fire, stardust, petals, smoke, ice, ribbons or electricity.
+3. **The colors,** natural or your own.
+4. **The song:** one of ten made for this app, or your own music.
+5. **Your plus-one:** a bestie, partner, bro, sis, coworker or family member who comes in with you. They have to say yes first.
+
+On your page it takes ten seconds. You appear as a hologram, and people still see the screen behind you. You can skip any theme. In a battle the winner gets a victory move, and the other person applauds.
+
+| Arrival | How you get it |
 | --- | --- |
-| Light walk | Free |
-| Glitch, Portal, Nano swarm, Meteor | Bought with coins (300, 500, 700, 900*) |
-| Aurora | Reach Country rank |
-| Zero gravity | Reach World rank |
-| Crown of light: wings, a crown and your name in gold | Reach Legends rank |
+| Light walk, Trail of fire | Free |
+| Glitch, Light ball, Lightning, Portal, Nano swarm, Meteor | Bought with coins (300 to 900*) |
+| City lights | Top 100 of your city |
+| Aurora | Top 100 of your country |
+| Zero gravity | Top 100 of your continent |
+| Crown of light: wings, a crown and your name in gold | Top 100 of the globe |
 
-The last three can never be bought. Coins buy looks and entrances only, never votes.
+The last four can never be bought. Coins buy looks and arrivals only, never votes.
 
 ## The AI stylist
 
-- You ask in your own words, and it designs cloth, colors, light lines and shoes on your character.
-- It knows your rank, your light color, the theme of the week and your next opponent.
-- If you scanned your real clothes, it can keep them and style around them.
+- You ask in your own words, and it picks real clothes, puts them on your character and says what to look for in a shop.
+- It also designs your light show and picks a song.
+- It knows your city, the theme of the week, your next opponent, and what you wrote about your culture.
 - It uses real AI inside Claude. In the finished app we would connect our own AI service, which costs money per use.
+
+## Friends: your square
+
+- A small world where the characters of your friends walk around and talk.
+- Everyone has a house with a closet. Inside you see what they wore this week, last week, and their collections.
+- You decide who may open yours: everyone, friends, besties or nobody.
 
 ## The calendar
 
@@ -115,40 +142,50 @@ The last three can never be bought. Coins buy looks and entrances only, never vo
 | Part | Possible now? | How |
 | --- | --- | --- |
 | Realistic people | Yes | Our app uses Microsoft's Rocketbox library, which is free for commercial use under the MIT license. ([Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)) |
-| Your face on the character | Yes | Works in our app: one photo, three dots. Services such as Avaturn and MetaPerson also shape the head to match, with paid plans at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) |
-| Your clothes from a photo | Yes, color and pattern | Works in our app. The cut stays the character's own. |
+| Your face on the character | Yes | Works in our app: one photo, 468 points found by the phone. The skin follows your own tone. Services such as Avaturn and MetaPerson also shape the head to match, with paid plans at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) |
+| Your clothes from a photo | Yes | Works in our app: colors, prints, logos and where each piece ends. A very different shape, such as a wide coat, keeps the shape of the body. |
 | The exact garment in 3D | Getting there | Tools such as Meshy make 3D clothing from reference photos. ([Meshy](https://www.meshy.ai/topics/ai-3d-in-practice/ai-3d-models-virtual-try-on)) Quality and price need testing. |
 
 ### Finding the real garment online (Elliot's idea)
 
-1. You take a front photo.
-2. The app finds each garment and searches shops for the closest match. Fashion image search services already exist. ([overview](https://fetchfashion.ai/en/blog/best-ai-fashion-search-tools-2026/))
-3. It shows the best few: "Is it one of these?" You confirm.
-4. If it is not sure, it asks for a side photo.
-5. It builds the 3D garment from the shop's pictures and yours, and saves it so the next person with the same shirt gets it at once.
+1. You take a front photo. The clothes are on the character right away.
+2. AI names each piece and can search online shops for it. "Is it this one?" You confirm.
+3. You add a photo of the back, and AI checks that it is the same outfit. Or the app fills in the back and asks.
+4. "Ready to launch?" Only after your yes it goes live.
 
-To solve: permission to use shop pictures, and logos. A deal with shops could solve both and earn money, because players could buy what they see.
+Later: build the exact 3D garment from the shop's pictures and yours, and save it so the next person with the same shirt gets it at once. To solve: permission to use shop pictures, and logos. A deal with shops could solve both and earn money, because players could buy what they see.
 
 ## Where the thrill comes from
 
 - **Suspense:** the votes stay hidden until the end.
-- **Surprise:** a new prompt and a new opponent every time.
+- **Surprise:** a new opponent and a new light show every time.
 - **Status:** your light gets higher, and everyone can see it.
 - **Belonging:** your wins also lift your city and your country.
 
 ## The climb
 
-| League | You play against | To move up |
+| League | You play against | What the top 100 earn |
 | --- | --- | --- |
-| 1. City | People of your rank, starting here | Finish the week in your city's top group |
-| 2. Country | The best from every city | Finish the week in your country's top group |
-| 3. World | The best from every country | Reach the top 100 |
-| 4. Legends | The top 100 on Earth | Stay there until the season ends |
+| 1. City | People in your city | City lights |
+| 2. Country | The best from every city | Aurora |
+| 3. Continent | Africa, Asia, Middle East, Europe, North America, South America, Oceania | Zero gravity |
+| 4. Globe | Everyone on Earth | Crown of light |
 
 - **Matching:** same rank, or one step away at most. If nobody is free, wait for the next round rather than make an unfair match.
 - **Points:** the winner takes some of the loser's points. Beating someone above you earns more.
-- **City and country tables:** use the average of each place's best 100* players, so a small town can beat a big city.
-- **On the globe:** every city is a tower of light. It grows as its players win.
+
+### Your 30: the ranking where everyone is inside
+
+- 30 people, new every week.
+- Everything counts: a comment, a like, a post, a scan, a talk with friends, a battle, also a lost one.
+- Nobody drops out and nobody is last for long. On Sunday the first 10 get 200 coins*, and everyone who showed up gets 50*.
+
+## The live globe
+
+- Every person who is on the app is a beam of light. People who are flying are moving streaks.
+- Press a city to fly into it: real coastline, real main roads, buildings of light, people and shops.
+- Press a shop to see its clothes, try them on, and open the way in Google Maps or Waze.
+- **People are shown by area only.** Being on the globe is a choice, and you can hide with one tap.
 
 ## Seasons (2 months*)
 
@@ -166,9 +203,10 @@ To solve: permission to use shop pictures, and logos. A deal with shops could so
 5. **Losing is gentle.** Only you see your own losses.
 6. **One person, one vote per battle.** Votes count only from a confirmed phone number. Fake votes are the biggest threat to this game.
 7. **Only your own face.** A live selfie check, so nobody uses someone else's face. The photo is deleted once the character is made. Face scans count as highly sensitive data under Israel's privacy law. ([ASIS](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/january/Israel-amenment-13-IPPL/))
-8. **No brand logos.** They are removed from scanned clothes. Hermes won a US case over digital versions of its bag. ([Loyola](https://blogs.luc.edu/ipbytes/?p=3209)) Official brand clothes could be a way to earn money later.
+8. **No brand logos on clothes we make or sell.** What to do with logos on scanned clothes is still open, and needs a lawyer. Hermes won a US case over digital versions of its bag. ([Loyola](https://blogs.luc.edu/ipbytes/?p=3209)) Official brand clothes could be a way to earn money later.
 9. **Every character is checked** before anyone sees it, with report and block buttons. Adults only at first.
-10. **Only your city is used.** No live tracking, which removes most of the location danger.
+10. **People are shown by area, never by street.** Only friends you picked can see more, for a limited time.
+11. **Nobody is put down for who they are:** body, skin, age, religion, country, gender or anything else. The guard removes it, and people who keep doing it lose their account.
 
 ## What already exists
 
@@ -189,7 +227,7 @@ Sources: [PUBG Mobile 4.0 notes](https://liquipedia.net/pubgmobile/Version_4.0),
 
 ## Ideas kept for later
 
-New suggestions are in [ideas](ideas.md) and [communication ideas](communication-ideas.md). None of them is built until Elliot says yes.
+New suggestions are in [ideas](ideas.md), [mini-games](mini-games.md) and [communication ideas](communication-ideas.md). None of them is built until Elliot says yes.
 
 - **Crews of eight** (from "The Eight"): a small team that backs you and battles other teams.
 - **World moment:** once a week the whole planet plays one round together.

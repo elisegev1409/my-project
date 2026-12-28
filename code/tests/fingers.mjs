@@ -1,0 +1,18 @@
+// real fingers: drag, swipe, tap, wheel
+import {open} from './open.mjs';
+const p=await open(390,780),w=ms=>p.waitForTimeout(ms),m=p.mouse;await w(800);await p.still();await w(1500);await p.step(.4);
+const drag=async(x,y,X,Y,n=8)=>{await m.move(x,y);await m.down();for(let i=1;i<=n;i++){await m.move(x+(X-x)*i/n,y+(Y-y)*i/n);await w(16)}await m.up()};
+const yaw=()=>p.evaluate(()=>+STAGE.cast[0]?.yaw.toFixed(2));
+console.log('feed yaw before',await yaw());await drag(195,420,320,424);console.log('after drag',await yaw(),'liked?',await p.evaluate(()=>JSON.stringify(S.liked)));
+await p.step(.2);await p.pic('d0');
+const front=()=>p.evaluate(()=>HV.s.toFixed(2)+'>'+HV.to+' '+HV.ord[Math.round(HV.to??HV.s)]?.x);console.log('hive',await front());await drag(280,150,120,152);await w(700);console.log('hive after swipe',await front());
+await p.pic('d1');await m.dblclick(195,520);await w(900);console.log('liked',await p.evaluate(()=>JSON.stringify(S.liked)+document.querySelector('.card.on .lk span').textContent));
+await p.click('.card.on [data-tag="Casual"]');await w(500);console.log('tag',await p.evaluate(()=>TAG+' '+LIST.length+' '+LIST.map(x=>x.shop?'[shop '+x.name+']':x.name).join(',')));await p.click('#t-back');await w(300);
+await p.click('[data-v=world]');await w(900);await p.step(.4);console.log('globe',await p.evaluate(()=>GLOBE.mode));await drag(150,200,260,210);await p.step(.3);await p.pic('d2');
+const lab=async t=>{const b=await p.evaluate(t=>{const e=[...document.querySelectorAll('#glab .gl')].find(x=>x.textContent.includes(t)&&x.style.visibility=='visible');if(!e)return null;const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]},t);return b};
+let b;for(const t of['Tel Aviv','Istanbul','London','Lagos','Nairobi','Paris','Berlin']){b=await lab(t);if(b){console.log(t);break}}console.log('label',b);await m.click(...b);await p.step(4);await w(300);console.log('mode',await p.evaluate(()=>GLOBE.mode+GLOBE.cityIndex));await p.pic('d3');
+await m.move(180,200);for(let i=0;i<4;i++){await m.wheel(0,-240);await w(30)}await p.step(.5);await p.pic('d4');b=await p.evaluate(()=>{const e=[...document.querySelectorAll('#glab .gl.shop')].find(x=>x.style.visibility=='visible');if(!e)return null;const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]});console.log('shop',b);if(!b){await p.evaluate(()=>document.querySelector('#wpan [data-shop]').click())}else await m.click(...b);await p.step(1.5);await w(200);console.log('panel',await p.evaluate(()=>$('wpan').innerText.slice(0,120).replace(/\n/g,' / ')));console.log('links',await p.evaluate(()=>[...document.querySelectorAll('#wpan a')].map(a=>a.href).join(' ')));
+await p.evaluate(()=>document.querySelector('[data-w=meet]')?.click());await w(200);await p.evaluate(()=>document.querySelector('#pop .go')?.click());await w(3200);await p.step(1);await w(1900);await p.step(.4);await p.pic('d5');
+console.log('me at',await p.evaluate(()=>[HOME.P.me.x.toFixed(1),HOME.P.me.z.toFixed(1)].join()));await m.click(120,520);await p.step(1.5);console.log('me at',await p.evaluate(()=>[HOME.P.me.x.toFixed(1),HOME.P.me.z.toFixed(1)].join()));await p.fill('#f-t','you are so ugly');await p.press('#f-t','Enter');await w(300);console.log('toast',await p.evaluate(()=>$('toast').textContent));await p.fill('#f-t','Where is it from?');await p.press('#f-t','Enter');await w(1700);await p.step(.3);await p.pic('d6');
+b=await p.evaluate(()=>{const e=[...document.querySelectorAll('.hs')].find(x=>x.textContent=='Your house');const r=e.getBoundingClientRect();return[r.left+r.width/2,r.top+r.height/2]});await m.click(...b);await w(1500);console.log('tab',await p.evaluate(()=>tab+YT));
+console.log('errs',p.errs.length);await p.shut();
