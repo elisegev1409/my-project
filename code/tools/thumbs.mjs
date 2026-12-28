@@ -1,0 +1,9 @@
+// real pictures of each entrance, taken from the 3D stage
+import {chromium} from 'playwright';import fs from 'fs';
+const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox']});
+const p=await b.newPage({viewport:{width:1200,height:900}});p.on('pageerror',e=>console.log('ERR',e.message.slice(0,600)));
+await p.goto('http://localhost:8123/t.html');for(const u of['data.js','show.js'])await p.addScriptTag({url:u});
+const out=await p.evaluate(async()=>{const S=STAGE,r={},bits=atob(LAND),land=[];for(let i=0;i<5200;i++){const y=1-2*(i+.5)/5200,la=Math.asin(y),lo=(i*2.399963)%(2*Math.PI)-Math.PI,q=Math.min(89,Math.floor((90-la*57.2958)/2)),c=Math.min(179,Math.floor((lo*57.2958+180)/2)),k=q*180+c;if(bits.charCodeAt(k>>3)>>(k&7)&1)land.push([la,lo])}SHOW.land=land;SHOW.city=CITY.map(c=>[c[2]/57.2958,c[3]/57.2958,c[4]/80]);
+ S.attach(document.getElementById('s'));S.run(false);const P=await S.load(12);P.look(FITS[0][3]);
+ for(const[ty,T,dy,z]of[['walk',2.2,1.0,3.9],['glitch',1.42,1.05,3.6],['portal',2.25,1.1,4.3],['swarm',1.75,1.0,3.5],['meteor',1.95,.8,3.3],['aurora',2.9,1.35,4.6],['orbit',2.05,1.3,4.4],['crown',4.9,1.3,5.2]]){SHOW.enter(P,ty,['#00e5ff','#ff2e88','#ffd21f']);S.size(520,300);let t=0;while(t+1/30<T){S.step(1/30,true);t+=1/30}const f=S.frame;S.frame=d=>{f(d);SHOW.shot(.35,dy-.1,z,0,dy,0,30);S.F.fl=0;S.F.gy=S.feet(0,P.root.position.z)};S.step(1/30);const c=document.createElement('canvas');c.width=520;c.height=300;const g=c.getContext('2d');g.fillStyle='#07060b';g.fillRect(0,0,520,300);g.drawImage(document.querySelector('canvas'),0,0);r[ty]=c.toDataURL('image/png').split(',')[1]}return r});
+fs.mkdirSync('th',{recursive:true});for(const k in out)fs.writeFileSync(`th/${k}.png`,Buffer.from(out[k],'base64'));await b.close();

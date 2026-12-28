@@ -1,0 +1,21 @@
+// every vote is a light: strips that fly across the screen into the person they are for
+const LIGHTS=(()=>{
+const c=document.getElementById('fx'),g=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let L=[],K=[],raf=0,last=0,q=1,W=0,H=0;const SP={};
+const sprite=k=>SP[k]??=(()=>{const s=document.createElement('canvas');s.width=s.height=96;const x=s.getContext('2d'),G=x.createRadialGradient(48,48,0,48,48,48);G.addColorStop(0,'#ffffff');G.addColorStop(.12,'#ffffff');G.addColorStop(.24,k);G.addColorStop(.5,k+'50');G.addColorStop(1,k+'00');x.fillStyle=G;x.fillRect(0,0,96,96);return s})();
+const ST={},strip=k=>ST[k]??=(()=>{const s=document.createElement('canvas'),w=256,h=64;s.width=w;s.height=h;const x=s.getContext('2d'),I=x.createImageData(w,h),c=[1,3,5].map(i=>parseInt(k.slice(i,i+2),16));for(let j=0;j<h;j++)for(let i=0;i<w;i++){const u=i/255,v=(j-31.5)/31.5,e=Math.min(1,(1-u)/.05),wd=.10+.05*u,co=Math.exp(-((v/wd)**2))*u*u*e,gl=Math.exp(-((v/.42)**2))*u**1.6*.55*Math.min(1,(1-u)/.12),a=Math.min(1,co+gl),q=Math.min(1,co*1.1),p=(j*w+i)*4;for(let n=0;n<3;n++)I.data[p+n]=c[n]+(255-c[n])*q;I.data[p+3]=a*255}x.putImageData(I,0,0);return s})();
+const size=()=>{q=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;if(c.width!=Math.round(W*q)||c.height!=Math.round(H*q)){c.width=Math.round(W*q);c.height=Math.round(H*q)}};
+const wake=()=>{if(!raf){last=0;raf=requestAnimationFrame(draw)}};
+const pt=(o,u)=>{const v=1-u;return[v*v*o.x+2*v*u*o.cx+u*u*o.tx,v*v*o.y+2*v*u*o.cy+u*u*o.ty]};
+const draw=n=>{const dt=Math.min(.05,last?(n-last)/1e3:.016);last=n;size();g.setTransform(q,0,0,q,0,0);g.clearRect(0,0,W,H);g.globalCompositeOperation='lighter';
+ L=L.filter(o=>{o.t+=dt;if(o.t<0)return 1;const u=o.t/o.d;if(u>=1){K.push({x:o.tx,y:o.ty,k:o.k,t:0,w:o.w});o.hit?.();return 0}
+  if(o.to&&typeof o.to=='function'){const p=o.to();o.tx=p[0]+o.jx;o.ty=p[1]+o.jy}const e=u*u*(1.7-.7*u),a=Math.max(0,e-.48*Math.sin(Math.PI*Math.min(1,u*1.05))-.06),N=11,A=[],B=[];for(let i=0;i<=N;i++){const s=a+(e-a)*i/N,p=pt(o,s),r=pt(o,Math.min(1,s+.01)),dx=r[0]-p[0],dy=r[1]-p[1],m=Math.hypot(dx,dy)||1,w=o.w*(i/N)**1.4;A.push([p[0]-dy/m*w,p[1]+dx/m*w]);B.push([p[0]+dy/m*w,p[1]-dx/m*w])}
+  const h=pt(o,e),z=pt(o,a),G=g.createLinearGradient(z[0],z[1],h[0],h[1]);G.addColorStop(0,o.k+'00');G.addColorStop(.6,o.k+'aa');G.addColorStop(1,'#ffffff');g.fillStyle=G;g.globalAlpha=1;g.beginPath();A.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));for(let i=N;i>=0;i--)g.lineTo(B[i][0],B[i][1]);g.fill();const s=o.w*15;g.drawImage(sprite(o.k),h[0]-s/2,h[1]-s/2,s,s);return 1});
+ K=K.filter(o=>{o.t+=dt;if(o.f){const u=o.t/o.d;if(u<0)return 1;if(u>=1)return 0;const x=o.s>0?-W*.3+u*W*2:W*1.3-u*W*2,l=Math.max(W,420)*(.8+.5*Math.sin(Math.PI*u));g.save();g.translate(x,o.y);g.rotate(o.s>0?-.42:.42);g.scale(o.s>0?1:-1,1);g.globalAlpha=Math.sin(Math.PI*u)**.6;g.drawImage(strip(o.k),-l,-o.w*4,l,o.w*8);g.restore();return 1}
+  const u=o.t/.42;if(u>=1)return 0;const r=(14+o.w*13)*(1-(1-u)**3);g.globalAlpha=(1-u)*.9;g.strokeStyle=o.k;g.lineWidth=3*(1-u)+.5;g.beginPath();g.arc(o.x,o.y,r,0,7);g.stroke();const s=o.w*26*(1-u);g.drawImage(sprite(o.k),o.x-s/2,o.y-s/2,s,s);return 1});
+ g.globalAlpha=1;if(L.length||K.length)raf=requestAnimationFrame(draw);else{raf=0;g.clearRect(0,0,W,H)}};
+return{
+ // side -1 comes from the left, 1 from the right, 0 from both; to is a point or a function that returns one
+ vote(o){size();const s=o.side||(Math.random()<.5?-1:1),x=o.from?o.from[0]:s<0?-30:W+30,y=o.from?o.from[1]:H*(.02+Math.random()*.9),p=typeof o.to=='function'?o.to():o.to,jx=(Math.random()-.5)*(o.spread??46),jy=(Math.random()-.5)*(o.spread??46)*1.5;if(still){setTimeout(()=>{K.push({x:p[0],y:p[1],k:o.color,t:0,w:o.w||3});o.hit?.();wake()},(o.delay||0)*1e3);return}
+  L.push({x,y,to:o.to,jx,jy,tx:p[0]+jx,ty:p[1]+jy,cx:(x+p[0])/2+(Math.random()-.5)*W*.35,cy:(y+p[1])/2-H*(.05+Math.random()*.22),k:o.color,t:-(o.delay||0),d:o.dur||(.62+Math.random()*.3),w:o.w||(2.2+Math.random()*2.6),hit:o.hit});wake()},
+ flood(side,cols){if(still)return;size();for(let i=0;i<9;i++)K.push({f:1,s:side<0?1:-1,k:cols[i%cols.length],y:H*(.02+.12*i+Math.random()*.05),t:-i*.035-Math.random()*.05,d:.75+Math.random()*.3,w:4+Math.random()*13});wake()},
+ clear(){L.forEach(o=>o.hit?.());L=[];K=[];wake()},get busy(){return L.length}}})();
