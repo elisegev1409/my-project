@@ -1,0 +1,4 @@
+import {open} from './ap.mjs';const p=await open(412,849,{dpr:1});await p.w(1200);await p.still();await p.ev(()=>{show('you')});await p.w(2500);await p.step(.5);await p.ev(()=>Yv('closet'));let n=0;
+for(const f of['pics/ex_a.webp','pics/zz_flat.jpg']){const c0=await p.ev(()=>S.closet.length);await p.ev(async f=>{addPhotos([await toC(f)])},f);for(let i=0;i<60;i++){await p.w(400);if(await p.ev(c=>!BQ.on&&S.closet.length>c,c0))break}console.log(await p.ev(()=>S.closet.slice(0,3).map(x=>[x.id,x.n,x.k,x.c,x.sc])));
+await p.ev(k=>{S.look=null;const l=k?S.closet.slice(0,1).concat(S.closet.find(x=>x.id=='e10')):S.closet.slice(0,3);for(const it of l)putItem(it);restyle(1)},n);await p.w(1800);await p.step(1.2);await p.pic('a_k'+n);await p.ev(()=>STAGE.yaw(1.2));await p.step(.1);await p.pic('a_k'+n+'s');await p.ev(()=>STAGE.yaw(0));n++}
+await p.ev(()=>{S.see.face=0;hideMe(STAGE.cast[0])});await p.step(.1);await p.pic('a_k4');console.log(p.errs.length,'errors');await p.shut();

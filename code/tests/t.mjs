@@ -1,0 +1,2 @@
+// node t.mjs name w h "query" [seconds] ["js"]
+import {open} from './ap.mjs';const[,,n,w,h,q,s='3',js='']=process.argv;const p=await open(+w,+h,{dpr:1,url:'http://localhost:8126/w.html?'+q,long:1800});try{console.log(await p.ev(()=>window.go))}catch(e){console.log('ERR',e.message.slice(0,1500))}const t0=Date.now();await p.ev(s=>adv(s),+s).catch(e=>console.log(e.message.slice(0,1500)));if(js)console.log(await p.ev(js));await p.ev(()=>STAGE.step(.03));console.log('ms',Date.now()-t0);await p.pic(n);await p.shut();

@@ -1,0 +1,4 @@
+// every tab in real time and at full size on a machine without a graphics chip
+import {open} from './ap.mjs';const p=await open(412,849,{dpr:+process.argv[2]||2});await p.w(3500);await p.ev(()=>{window.fc=()=>STAGE.R.info.render.frame});
+for(const t of['feed','battle','friends','you','world','feed']){const t0=Date.now();const b=await p.locator(`#bar [data-v=${t}]`).boundingBox();await p.touchscreen.tap(b.x+b.width/2,b.y+20);while(!await p.ev(t=>tab==t,t)&&Date.now()-t0<20000)await p.w(15);const ms=Date.now()-t0;await p.w(5000);const f=await p.ev(()=>[STAGE.t,performance.now()]);let n=await p.ev(()=>new Promise(r=>{let n=0;const s=performance.now(),k=()=>{n++;performance.now()-s<4000?requestAnimationFrame(k):r(n/4)};requestAnimationFrame(k)}));console.log(t,'opened after',ms,'ms, fps',n.toFixed(1),'q',await p.ev(()=>STAGE.q.toFixed(2)+' thrift '+STAGE.thrift))}
+console.log(p.errs.length,'errors');await p.shut();

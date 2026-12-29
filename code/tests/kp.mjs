@@ -1,0 +1,5 @@
+// body points for every studio photo
+import {open} from './ap.mjs';import fs from 'fs';const D='/home/claude/assets/lcut/';const p=await open(412,849,{dpr:1,long:900});await p.w(2000);await p.ev(()=>{show('you');$('you')});await p.w(1000);await p.still();
+const O=fs.existsSync(D+'kp.json')?JSON.parse(fs.readFileSync(D+'kp.json')):{};const F=fs.readdirSync(D).filter(f=>f.endsWith('.png')&&!O[f.slice(0,-4)]);let n=0;
+for(const f of F){const b='data:image/png;base64,'+fs.readFileSync(D+f).toString('base64');const r=await p.ev(async b=>{const i=new Image;i.src=b;await i.decode();const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;const g=c.getContext('2d',{willReadFrequently:true});g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(i,0,0);const o=await SCAN.find(c);return{w:c.width,h:c.height,s:o.score,k:o.k}},b).catch(e=>null);if(r)O[f.slice(0,-4)]=r;if(++n%25==0)console.log(n,'of',F.length)}
+fs.writeFileSync(D+'kp.json',JSON.stringify(O));console.log(Object.keys(O).length);await p.shut();

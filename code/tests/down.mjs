@@ -1,0 +1,5 @@
+// the exact complaint: going down and down in the feed, really drawn, in real time. then everything must still answer
+import {open} from './ap.mjs';import {mem} from './mem.mjs';const N=+process.argv[2]||250;const p=await open(412,849,{dpr:2});await p.w(3000);console.log('start',mem());const t0=Date.now();
+for(let i=1;i<=N;i++){await p.go(i);await p.w(i%10?350:1500);if(i%50==0){const b=await p.locator('.card.live [data-a=like], .card [data-a=like]').first();console.log(i,'cards',((Date.now()-t0)/1e3).toFixed(0)+'s',mem(),JSON.stringify(await p.ev(()=>({cards:cards.size,people:Object.keys(STAGE.people).length,tex:STAGE.R.info.memory.textures,heap:Math.round(performance.memory.usedJSHeapSize/1048576),q:+STAGE.q.toFixed(2)}))),'errors',p.errs.length)}}
+for(const t of['battle','world','friends','you','feed']){const a=Date.now(),b=await p.locator(`#bar [data-v=${t}]`).boundingBox();await p.touchscreen.tap(b.x+b.width/2,b.y+20);while(!await p.ev(t=>tab==t,t)&&Date.now()-a<20000)await p.w(15);console.log('tap',t,Date.now()-a,'ms')}
+console.log(p.errs.length,'errors');await p.shut();

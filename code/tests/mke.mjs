@@ -1,0 +1,4 @@
+import {open} from './ap.mjs';const p=await open(412,849,{dpr:1});await p.w(1200);await p.still();
+const T={walk:['runway',17,2.3],fire:['street',3,2.0],strike:['night',14,1.9],orb:['hall',13,1.95],glitch:['arena',2,.55],portal:['garden',8,1.35],swarm:['studio',15,1.15],meteor:['pitch',1,.62],city:['terrace',16,2.2],aurora:['ocean',0,2.6],orbit:['hall',6,1.7],crown:['runway',4,3.6]};
+for(const id of(process.argv[2]||Object.keys(T).join()).split(',')){const[pl,b,t]=T[id];await p.ev(async([id,pl,b])=>{SHOW.reset();const box=showBox('',pl);$('show').querySelector('[data-skip]').hidden=true;const c=CAST.find(c=>c.body==b),P=await STAGE.load(b,'e');P.look(null);onStage(box,pl,[.13,.78],[P],{c:c.pal,led:.6});await P.sharp();SHOW.enter(P,{a:id,c:c.pal.slice(0,3)},{pose:'hip'})},[id,pl,b]);await p.w(1800);await p.step(t,.033);await p.w(80);await p.screenshot({path:`s/e_${id}.png`,clip:{x:46,y:130,width:320,height:640}})}
+console.log(p.errs.length,'errors');await p.shut();

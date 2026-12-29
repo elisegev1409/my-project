@@ -1,0 +1,2 @@
+// one card of the feed, big and sharp like on a real phone. node f7.mjs out card dpr "js before"
+import {open} from './ap.mjs';const[,,out='z',card='1',dpr='2',js='']=process.argv;const p=await open(412,849,{dpr:+dpr,long:900});await p.w(4500);await p.ev(i=>{S.seen.f=1;$('hint').hidden=true;$('fs').scrollTop=FH*i},+card);await p.w(3500);if(js)console.log(await p.ev(js));await p.still?.();await p.step(2);await p.pic(out);console.log(p.errs.length,'errors',p.errs.slice(0,3).join('|').slice(0,600));await p.shut();
