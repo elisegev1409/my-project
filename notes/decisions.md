@@ -84,7 +84,7 @@ Elliot tried version 4 and sent a long list. Version 5 is the answer to it.
 - A name for the driving part, instead of Waze.
 - Selling extra poses: yes or no?
 - A song on every post: yes or no?
-- The real streets of the other 17 cities: a map service, or allowing one map site for Claude.
+- **The map of the whole world.** Elliot asked on 29 December 2026 whether every city and street is in, because a lot of what comes next needs it. The answer is no: only Tel Aviv is complete. How it can be done is in [what is possible](possible-or-not.md). Claude suggests doing it before anything else that needs places, such as stores and driving.
 - Do people also have to show their room before they post, or only for clothes?
 - Ideas 7 to 10, and which [mini-games](../plans/mini-games.md) to build.
 - How shops pay, and how much.

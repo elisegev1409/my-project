@@ -131,7 +131,16 @@ Clothes from your own closet are always allowed, because they were checked when 
 
 ### A map with every street and house
 
-**Yes. Tel Aviv has it now:** 16,489 streets and paths, 26,954 houses in their real shape, parks and the coast, from [OpenStreetMap](https://www.openstreetmap.org/copyright), which is free to use when we name it. In the other 17 cities the water, main streets, shop streets and known buildings are right, and the small streets and houses are a sketch. For the whole world we need a map service, for a price per visit, or our own copy of OpenStreetMap on a server.
+**For one city, yes. For the whole world, not yet.** This is what the app has today:
+
+- **The globe** shows the whole Earth, with lights on the 3,600 biggest cities. You can go into 18 of them.
+- **Tel Aviv is complete:** 16,489 streets and paths, 26,954 houses in their real shape, parks and the coast, from [OpenStreetMap](https://www.openstreetmap.org/copyright), which is free to use when we name it. Most heights are an estimate.
+- **The other 17 cities are only the middle of the city,** about 5 by 5 kilometers. The water, main streets, shop streets and known buildings are right, to about a block. The small streets and houses are a sketch.
+- **Everywhere else is empty:** no towns, no villages, no roads between cities.
+
+**The whole world is possible in the finished app.** The map data exists: [Overture](https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit), an open map of the world, lists 2.5 billion buildings and 94 million kilometers of roads. The app would load only the part you are looking at, from our own server or from a map service. The demo can't do that, because its page is not allowed to load maps from outside.
+
+**What nobody has:** every single place looking exactly like in real life. Even Google has photo-like 3D buildings [only in some areas](https://developers.google.com/maps/documentation/javascript/3d/coverage). Elsewhere we get the real streets and house shapes, in our own colors.
 
 ### "If I tell you in one command to build it, can you bring me an app right away?"
 
