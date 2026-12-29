@@ -6,7 +6,7 @@ Elliot asked on 29 December 2026, late evening: "Let's say I lose the idea of th
 
 **His answers, 29 December, 23:29:**
 
-- **24, Style storms: yes, he likes it.** He wants it to go through the feed. Not built yet, he wants to hear first how it would work. See [below](#style-storms-through-the-feed).
+- **24, Style storms: YES. It goes in when Elliot says so, not before.** Through the feed, and a similar outfit is enough, it doesn't have to be the same one. See [below](#style-storms-through-the-feed).
 - **19, City on fire:** not clear to him, so it is left alone.
 - **20, 21, 22 and 23** (The Drop, The Giant, Light up the streets, The Night Wave): left alone for now.
 - **25, 26 and 27:** no answer yet.
@@ -48,7 +48,7 @@ Elliot's idea: you post yourself in the feed, and when enough people post the sa
 
 **The rules**
 
-- Similar is enough, not exactly the same. Otherwise only people with money for the same jacket can join.
+- **Similar is enough, not exactly the same. Decided by Elliot, 29 December.**
 - Only your own real clothes count, with the same check as now. Trying on doesn't count.
 - One person counts once.
 - A look needs something special, such as a color together with a piece. A white shirt with jeans belongs to nobody.
