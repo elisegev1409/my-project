@@ -141,3 +141,5 @@ html,body{background:radial-gradient(60% 60% at 8% 12%,#ff5fae 0,#ff5fae00 70%),
 .slp{position:absolute;left:0;right:0;bottom:44px;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:0 14px}.slp button{width:auto;min-height:52px;padding:10px 22px}
 .fc.zf{filter:saturate(.45) brightness(.8);box-shadow:0 0 0 3px #8f7bff}
 #n-tip{background:var(--mesh);color:#fff;box-shadow:inset 0 1.5px 0 #ffffff80,0 14px 34px -14px #0a0445e0}#n-tip small{color:#e3d9ff}#n-tip>:first-child{width:52px;height:52px;flex:none;overflow:hidden;display:grid;place-items:center;font-size:18px}#n-tip>img,#n-tip>.sw{background:#fff;border-radius:14px;flex:none}#n-tip button{flex:none;min-height:46px;padding:0 16px;background:var(--sel);color:#2b0f6e;text-shadow:none}
+#hint{top:36%}
+.prt>img.cut,.buy>img.cut{object-fit:cover;object-position:50% 13%;padding:0;background:linear-gradient(180deg,#7a5bff,#ff8fc4)}.prt>img.cut.bot,.buy>img.cut.bot{object-position:50% 88%}
