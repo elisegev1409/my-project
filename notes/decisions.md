@@ -2,6 +2,47 @@
 
 Newest first. Each entry has the date, what was decided, and why.
 
+## 2026-12-29, evening: third list
+
+Elliot tried version 6 and sent the next list. Version 7 is the answer.
+
+**Decided by Elliot**
+
+- **Only friends see where you are.** Strangers never do.
+- **Signals.** One press tells your friends "Party", "Going to the beach", "Coffee" and more, and it pops up on their phones with a lot of lights. It can also be public, as a gathering for everybody.
+- **You can follow people.** The feed has "For you" and "Following", like TikTok.
+- **Clothes are for everybody.** People see what you wear in a battle and on the feed. That is the whole point of the app. This replaces "Close friends only" as something you have to think about.
+- **A ranking system:** who meets whom, the story of a season, and what a person, a city, a country, a part of the world and the globe can win.
+- **Sleeping means "Do not disturb".** People who are offline are asleep, so everybody understands it.
+- **Every battle is a beam on the globe.** The bigger the battle, the bigger the beam. Press it to see the battle, the clothes, and to help. That is the reason to switch your own light on.
+- **More moves, with life in them:** jumping, a turn in the air, landing with a fist on the ground.
+- **Fire out of the eyes,** as a choice, smooth and like real.
+- **A shop feed** with only clothes that can be sent to you. Stores can pay to be there.
+- **The friends' place has to be fun,** with things to do together.
+- **Trending outfits,** and who wears them.
+- **Our own algorithm** that decides what is shown more and what is shown less.
+- **From a post you can go and help that person's battle.**
+- **The hug is new and looks real.** The other person has to say yes first. There is also a fist bump, and everyone chooses what they like.
+- **Our own driving app stays the goal,** better than Waze and with AI. What it needs: [our own map](../plans/our-own-map.md).
+- **The people we want:** from 14 or 15 up to 50 or 60.
+
+**Asked first, not built:** the running battle. Elliot wants an opinion first. It is in [ideas](../plans/ideas.md#the-running-battle).
+
+**Chosen by Claude. Elliot can change any of it**
+
+- **"Buy me" is in the caption, not behind a long press.** A yellow button says what it is, what it costs and if it ships. Nobody finds a hidden long press, and holding the person already turns them.
+- **Everybody sees a post.** "Only for some people" is one small switch for a single post, such as a party that is a surprise.
+- **Under 18 is safer by itself:** strangers never see where they are, can't ask them for a hug, can't meet them in public gatherings, and battles are only against people under 18.
+- **Public gatherings only stand at public places.** The app refuses homes and addresses, and only adults can make one.
+- **Countries never fight each other by name.** There are tables for countries and parts of the world. Against each other there is only a friendly match of two cities from different parts of the world. Reason: "no discriminating no one else".
+- **A place counts with the average of its best 100 players,** so a small country can beat a big one.
+- **Nobody loses points in the first ten battles.**
+- **The rules of the feed are open.** Every post has "Why this?", and one page explains everything. It never uses religion, body or origin.
+- **The greetings:** hug, fist bump, high five and wave.
+- **The numbers** of the ranking, the prizes and the five chapters of the season. See [game design](../plans/game-design.md#the-climb).
+
+**A mistake of ours, now fixed:** in version 6 no store offered to ship, because of an error in the numbers. Now 44 of the 54 example stores do.
+
 ## 2026-12-29, second list
 
 Elliot tried version 5 and said it looks cheap. Version 6 is the answer: the look was built new, and these parts were added.
@@ -84,9 +125,11 @@ Elliot tried version 4 and sent a long list. Version 5 is the answer to it.
 - A name for the driving part, instead of Waze.
 - Selling extra poses: yes or no?
 - A song on every post: yes or no?
-- **The map of the whole world.** Elliot asked on 29 December 2026 whether every city and street is in, because a lot of what comes next needs it. The answer is no: only Tel Aviv is complete. How it can be done is in [what is possible](possible-or-not.md). Claude suggests doing it before anything else that needs places, such as stores and driving.
+- **The map of the whole world.** The demo now has the middle of 1,000 cities with their real streets. The rest comes with the real app, see [our own map](../plans/our-own-map.md).
+- The running battle: leave it out, or a small extra later?
+- **People under 16.** More and more countries don't allow them on social apps. Which countries do we start in, and from what age? See [what is possible](possible-or-not.md#the-age-of-our-players).
 - Do people also have to show their room before they post, or only for clothes?
-- Ideas 7 to 10, and which [mini-games](../plans/mini-games.md) to build.
+- Ideas 7 to 18, and which [mini-games](../plans/mini-games.md) to build.
 - How shops pay, and how much.
 - How players get coins: by winning, with real money, or both. In the demo it is only winning.
 - Who gets punished for a snipe. Suggested: fake accounts and sellers, not the player who received the votes.

@@ -6,5 +6,5 @@ export const open=async(w=412,h=849,o={})=>{const b=await chromium.launch({execu
  p.still=()=>p.evaluate(()=>{const r=STAGE.run;r(false);STAGE.run=()=>{}});
  p.step=(sec,dt=.05)=>p.evaluate(([s,dt])=>{const e=STAGE.el;if(!e||!e.clientWidth)return 'no stage';STAGE.size(Math.round(e.clientWidth*STAGE.q),Math.round(e.clientHeight*STAGE.q));let t=0;while(t<s){STAGE.step(dt,t+dt<s);t+=dt}},[sec,dt]);
  // logic in real time, without drawing
- p.sim=()=>p.evaluate(()=>{let l=performance.now();setInterval(()=>{const n=performance.now(),d=Math.min(.4,(n-l)/1e3);l=n;const e=STAGE.el;if(!e||!e.clientWidth||!STAGE.cast.length&&!STAGE.view||!STAGE.R)return;STAGE.size(60,100);try{for(let k=0;k<Math.ceil(d/.05);k++)STAGE.step(Math.min(.05,d),true)}catch(x){console.error('sim',x.message)}},60)});
+ p.sim=()=>p.evaluate(()=>{let l=performance.now();setInterval(()=>{const n=performance.now(),d=Math.min(.4,(n-l)/1e3);l=n;if(window.__pause)return;const e=STAGE.el;if(!e||!e.clientWidth||!STAGE.cast.length&&!STAGE.view||!STAGE.R)return;STAGE.size(60,100);try{for(let k=0;k<Math.ceil(d/.05);k++)STAGE.step(Math.min(.05,d),true)}catch(x){console.error('sim',x.message)}},60)});
  p.pic=n=>p.screenshot({path:`pictures/${n}.png`});p.ev=(f,a)=>p.evaluate(f,a);p.go=i=>p.evaluate(i=>$('fs').scrollTo({top:FH*i,behavior:'instant'}),i);return p};

@@ -2,6 +2,40 @@
 
 Answers to Elliot's questions. "In the app" means you can try it in the demo now.
 
+## Third list from 29 December 2026, evening
+
+### Every city and every street: did you try?
+
+**Yes, and it went much further than expected.** The demo now has **1,000 cities** instead of 18.
+
+- **The middle of each city,** 3 to 6 kilometers across, with every street that was on the open map on 1 May 2020. You can fly in, walk and drive there.
+- **The houses are not the real ones,** except in Tel Aviv. The app grows them along the real streets, in the style of the country.
+- **Street names** are there in Tel Aviv, and for the main streets of the other big cities.
+- **Missing:** the outer parts of the cities, villages, the roads between cities, Beersheba and Eilat. Cape Town is still a sketch.
+
+**The rest at launch: yes.** Every city, village and street on Earth can be in the real app. What that needs is on its own page: [our own map and driving app](../plans/our-own-map.md).
+
+### The age of our players
+
+**From 14 to 60 is a good target, with two notes.**
+
+1. **Older people do care about clothes.** In Britain, people over 50 paid for [41% of all clothes, shoes and accessories](https://www.marketingweek.com/how-women-aged-over-50-shop-for-fashion/) in a study by Kantar. In the United States, middle-aged people are [more likely than young adults to buy clothes online](https://www.emarketer.com/content/middle-aged-shoppers-more-likely-than-young-adults-buy-clothes-online), a survey from August 2026 says. What they like less is showing off. So they need other reasons to come: dressing for a wedding, shops, family, helping others.
+2. **14 and 15 is a legal problem.** Australia has blocked under-16s from big social apps [since December 2025](https://theprint.in/world/factbox-from-australia-to-europe-countries-move-to-curb-childrens-social-media-access-22/3120829/). In July 2026 more than 20 countries had such laws or plans, [most for people under 15 or 16](https://english.ahram.org.eg/News/572691.aspx). So the age has to depend on the country, and we need a check of the age. A lawyer has to look at it before the launch.
+
+In the app now: people say if they are under 18, and the safe settings switch on by themselves.
+
+### Two people who really hug
+
+**Yes.** Both bodies move at the same time, and every hand is pulled to a real point on the other person's back. So it fits small and tall people. It takes a yes from the other side first. Whoever sleeps gets it in the morning.
+
+### Fire out of the eyes
+
+**Yes.** It starts in the eye, streams back past the temples, follows every turn of the head, and lights up the skin around it. Six colors, or the color of your own light.
+
+### The running battle
+
+It is possible with a real phone app, because a page can't follow someone who runs with the screen off. If it belongs in our app is another question: [ideas](../plans/ideas.md#the-running-battle).
+
 ## Second list from 29 December 2026
 
 ### Can the app tell if a photo, a video or a profile is AI?
@@ -55,10 +89,8 @@ Somebody can still take a shirt home and give it back the next day. No app can s
 
 ### Our own Waze
 
-**The driving works, the live part needs real drivers.** Tel Aviv has every real street, with one-way streets, speed limits, turns and a voice. What makes Waze strong is that millions of people send their speed and tell what they see. We start with that at zero.
+**The driving works, the live part needs real drivers.** Everything it needs is on its own page now: [our own map and driving app](../plans/our-own-map.md).
 
-- **Real position:** a store app may ask for it. The demo can't, so there the trip is played.
-- **The name:** Waze belongs to Google. We need our own name before anyone else sees it.
 - **Looking at the phone while driving is dangerous.** The driving view only shows the way. No feed, no votes and no comments while the car moves.
 
 ### Bikinis, only for close friends
@@ -131,16 +163,10 @@ Clothes from your own closet are always allowed, because they were checked when 
 
 ### A map with every street and house
 
-**For one city, yes. For the whole world, not yet.** This is what the app has today:
+The newer answer is [further up](#every-city-and-every-street-did-you-try).
 
-- **The globe** shows the whole Earth, with lights on the 3,600 biggest cities. You can go into 18 of them.
 - **Tel Aviv is complete:** 16,489 streets and paths, 26,954 houses in their real shape, parks and the coast, from [OpenStreetMap](https://www.openstreetmap.org/copyright), which is free to use when we name it. Most heights are an estimate.
-- **The other 17 cities are only the middle of the city,** about 5 by 5 kilometers. The water, main streets, shop streets and known buildings are right, to about a block. The small streets and houses are a sketch.
-- **Everywhere else is empty:** no towns, no villages, no roads between cities.
-
-**The whole world is possible in the finished app.** The map data exists: [Overture](https://www.linuxfoundation.org/press/overture-maps-foundation-brings-planetary-scale-trusted-geospatial-data-to-new-nvidia-geonemo-agentic-ai-toolkit), an open map of the world, lists 2.5 billion buildings and 94 million kilometers of roads. The app would load only the part you are looking at, from our own server or from a map service. The demo can't do that, because its page is not allowed to load maps from outside.
-
-**What nobody has:** every single place looking exactly like in real life. Even Google has photo-like 3D buildings [only in some areas](https://developers.google.com/maps/documentation/javascript/3d/coverage). Elsewhere we get the real streets and house shapes, in our own colors.
+- **What nobody has:** every single place looking exactly like in real life. Even Google has photo-like 3D buildings [only in some areas](https://developers.google.com/maps/documentation/javascript/3d/coverage). Elsewhere we get the real streets and house shapes, in our own colors.
 
 ### "If I tell you in one command to build it, can you bring me an app right away?"
 
@@ -171,7 +197,7 @@ Clothes from your own closet are always allowed, because they were checked when 
 | Live video with Meta glasses | Yes, in a phone app | No | Meta lets phone apps receive video from its glasses. ([UploadVR](https://www.uploadvr.com/meta-wearables-device-access-toolkit-public-preview/), [Meta](https://developers.meta.com/wearables/faq/)) A web page can't do it, so this comes with the store app. |
 | Stop screenshots | Half | No | Android apps can block them. ([Android](https://developer.android.com/security/fraud-prevention/activities)) An iPhone app is only told after it happened. ([Apple forum](https://developer.apple.com/forums/thread/824922)) A web page can't block them, and another phone can always take a photo of the screen. |
 | A safe way to share outside the app | Yes | Yes | "Share outside" makes a picture of your own look only. The guard reads your words first. If you talk about someone else, it stays inside. |
-| Everyone as a light on the globe, and going into a city | Yes | Yes, with pretend people | 18 cities. Tel Aviv with every real street and house, the others with the real coast, main streets and known buildings. |
+| Everyone as a light on the globe, and going into a city | Yes | Yes, with pretend people | 1,000 cities with their real streets. Tel Aviv also with its real houses. |
 | Shops with logo, address, clothes, and a button to Google Maps or Waze | Yes | Yes, with pretend shops | 54 made-up shops on real streets. Everything from a shop is marked "Paid". |
 
 ## The scanner
@@ -204,7 +230,7 @@ No guard is perfect. The finished app also needs a report button, a block button
 
 ## Location, kept safe
 
-- Off, or on. When it is on, your light stands a few streets away from where you really are, and never at your home.
+- Off, or on. **Only your friends see your area.** Strangers see at most your city: your light stands on a random street there, and only while your beam is on. Never at your home.
 - Exact places are for shops, not for people.
 - Friends can see your area, or your street if you choose that. Never a house, and never its name or number.
 - "Meet friends here" sends the street of the shop, not where you are.

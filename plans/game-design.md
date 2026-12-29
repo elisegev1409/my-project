@@ -1,6 +1,6 @@
 # Game design: Popularity Battles
 
-This is the main design now, updated on 29 December 2026. Numbers marked * are starting guesses to test with real players.
+This is the main design now, updated on 29 December 2026, evening (version 7). Numbers marked * are starting guesses to test with real players.
 
 ## In one sentence
 
@@ -27,6 +27,9 @@ Dress a character that looks like you, get matched against someone of your rank 
 - **A very detailed world** you can fly into, walk through and drive through in your own car.
 - **Stores you walk into** with your character, together with everyone else who is there.
 - **Your own room** and up to two cars.
+- **Signals to your friends,** public gatherings, and a friends' place full of things to do.
+- **Following people,** and an algorithm of our own.
+- **Every battle is a beam on the globe** that anybody can open to help.
 - **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
 - **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups to help each other. Stories grow out of that inside the app.
 - **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. See [Snipes](#snipes).
@@ -45,7 +48,7 @@ You can play quick battles while your big battle runs. Checking your big battle 
 
 ## How a big battle works
 
-1. **Match.** Same rank, and a similar number of votes usually brought. Someone with 100,000 followers meets someone like them, not you.
+1. **Match.** The app searches in rings: your city, your country, your part of the world, the globe. Who fits: [who do I meet](#who-do-i-meet).
 2. **Campaign.** You share a vote link anywhere. It opens in the browser, with no download, so every battle also brings in new players.
 3. **Crews.** Groups inside the app that help each other get votes. A vote counts the moment it is given. The app has no way to store votes for later.
 4. **Blackout.** In the last hours the score is hidden, only for suspense.
@@ -71,10 +74,46 @@ The app writes a headline from what really happened, and makes it a card to shar
 ## The feed
 
 - One person fills the screen, in a tunnel of light in their colors. The tunnel never stops moving, and people ride past in it when you swipe up. Hold and move sideways to see the back.
-- Four lists: For you, Theme, Trending, Near.
-- **Like, Say, Battle, Try on.** Press the line with the clothes to see where they are from, or to ask.
+- Six lists: **Following, For you, Shop, Trending, Theme, Near.**
+- **Like, Say, Battle, Try on.**
+- **Buy me.** The yellow button in the caption says what the clothes are, what they cost and if they ship. Press it for every piece: the store, the price, how long it takes, or "Ask" when the person didn't say it yet.
+- **Help.** If the person is in a battle right now, a small card at the side shows both faces and who leads. One press, and you stand in that battle and can vote.
+- Everybody sees a post. For one single post you can switch on "Only for some people", such as an outfit for a surprise party.
 - Shops can appear between the posts, and people who asked for help with their look.
 - When you have seen everything new, it says so. After that it starts again in a new order.
+
+## The algorithm: what is shown more, and what less
+
+The rules are open. Every post has "Why this?", and Me has a page "How the feed works".
+
+| What counts for "For you" | How much* |
+| --- | --- |
+| **Your taste:** what you look at to the end, like, try on and buy | 34% |
+| **How others react:** how many of a hundred people look to the end, try it on or share it. Not how many followers somebody has | 26% |
+| **People you like** and follow | 15% |
+| **New today** | 13% |
+| **Close to you** | 9% |
+| **In a battle** right now | 5% |
+
+- **Every sixth place is for somebody new.** Everybody's first posts are shown to 200 people*, no matter who they are.
+- **Never** the same person twice in a row, never the same style three times.
+- **Goes down:** posts people swipe away at once, copied outfits, begging for likes.
+- **Never gets in:** AI pictures, clothes that aren't yours, insults, nudity, hidden ads.
+- **It never uses** your religion, your body or where your family is from.
+- **Your taste stays on your phone,** and you can wipe it with one press.
+- **Following** has no algorithm. It is the people you follow, newest first.
+- **Trending** means faster than on a normal day, not simply big. Ten posts of one person count once. Nobody can pay to be in it.
+
+## The shop feed
+
+- Only clothes that can be **sent to you**. One piece fills the screen, on a person, with the price, the shipping and the days.
+- **Buy, Keep** (it stays on your character for trying), **Save,** or walk **Inside** the store.
+- Sorted by your taste and by distance. Stores can pay for a place. Then it says "Paid", and at most one of eight* is paid.
+
+## Trending outfits
+
+- Whole outfits, such as "Quiet colors" or "Track jacket": how many people wear it today, how fast it grows, and **who wears it**.
+- Wear it too and post it, and you stand in that list with the others.
 
 ## Hashtags, trending and walls
 
@@ -140,10 +179,18 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 
 ## Friends: your beach
 
-- The beach of Tel Aviv at sunset, where the characters of your friends walk around together. You can clap, cheer, spin, bow and show your outfit, and do it together.
-- **Who's where:** the area or the street, if that friend allows it. Never a house.
-- **Talk,** and **meet up:** pick a place, a time and what to wear.
+- The beach of Tel Aviv, where the characters of your friends walk around together.
+- **Things to do:** dance on a floor of light where everybody follows your moves, keep a ball in the air, light fireworks over the sea, take a group photo, change the time of day, and show your big moves.
+- **Hello, for real:** a hug, a fist bump, a high five or a wave. You ask, and it only happens when the other person says yes. Everyone chooses what they like best, and who may ask.
+- **Who's where:** the area or the street, only for friends. Never a house.
+- **Talk,** and **plans:** pick a place, a time and what to wear.
 - Everyone has a small house in their own colors, with a room and a closet inside. They decide who may come in: everyone, friends, best friends or nobody.
+
+## Signals
+
+- One press: Party, Going to the beach, Coffee, Something to eat, Shopping, Playing ball, A walk, Music tonight, Movie night, Going for a drive, or your own words. Now, in an hour, tonight or tomorrow.
+- It pops up on your friends' phones with beams of light all over the screen. They press "I'm coming" or "Not now".
+- **For everybody:** a public gathering stands on the map of the city as a fountain of light. Only at public places, only made by adults, only for adults. The app refuses homes and addresses.
 
 ## Your room
 
@@ -168,7 +215,8 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 ## What I'm doing
 
 - 17 choices, such as "Going to play soccer", "On a date" or "Getting coffee". It floats above your head, and the place around you changes with it.
-- **Sleeping:** people who open your page find you asleep in bed, in your pajamas.
+- **Sleeping:** people who open your page find you asleep in bed, in your pajamas. It is also the sign for **"Do not disturb"**. Nothing rings. Battles, hugs and signals wait, and in the morning you get it all at once.
+- **Offline is asleep too.** So everybody understands at once why somebody doesn't answer.
 
 ## Light trail (was: Follow me)
 
@@ -181,7 +229,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - **Scan all day.** One piece, a pile, or a photo of yourself. The app cuts every piece out, names it and hangs it up.
 - **Mix an outfit** from what you own. Save it, and it hangs in the closet too.
 - **My days** is a calendar of what you wore: by month, by year, and what people like on you.
-- **Who sees it** is up to you: everyone, friends, close friends or nobody. You pick your close friends yourself. The same choice is there for every outfit you post. For the closet, for the days, and how far back. Single pieces and single days can be hidden.
+- **Who sees it** is up to you: everyone, friends, best friends or nobody. For the closet, for the days, and how far back. Single pieces and single days can be hidden.
 - **At the top of the globe** the outfits stay visible to everyone. The face, the place and the closet can still be hidden. Without a face the character becomes a mannequin.
 
 ## Dress me
@@ -239,6 +287,12 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 
 19 ways to stand, from natural to "Couture turn", "Vogue" and "Hands in pockets". They are free. Selling extra ones is possible, see [what is possible](../notes/possible-or-not.md).
 
+## Moves
+
+- **Big ones,** made from recordings of real people: jump up, spin in the air and land with a fist on the ground, a flip, a side flip, a twist, spin kicks, dances, a wheel. The ground cracks, dust flies, light runs out in a ring.
+- One of them can be **your win move** after a battle, and "Hero landing" is also an arrival.
+- **Fire out of the eyes:** six colors, or your own light. It streams back past the temples and follows your head.
+
 ## The climb
 
 | League | You play against | What the top 100 earn |
@@ -248,8 +302,36 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 | 3. Continent | Africa, Asia, Middle East, Europe, North America, South America, Oceania | Zero gravity |
 | 4. Globe | Everyone on Earth | Crown of light |
 
-- **Matching:** same rank, or one step away at most. If nobody is free, wait for the next round rather than make an unfair match.
-- **Points:** the winner takes some of the loser's points. Beating someone above you earns more.
+
+### Who do I meet
+
+1. **Somebody as strong as you.** The same light or the one next to it, and never more than 130 points* apart. A high rank never meets a low rank.
+2. **Somebody who brings as many votes.** If you usually get 60, you meet people around 60, not around 5,000. Famous people meet famous people.
+3. **Close first, then far.** City, country, your part of the world, the globe. The first ring where somebody fits.
+4. **Always somebody new.** Not the same person twice in a week, and never somebody you hid.
+5. **By age.** Under 18 only meets under 18.
+6. **A way back.** After three losses in a row you meet somebody a little weaker. It says "Comeback match", so it is no secret.
+
+Friends can always battle for fun, without points.
+
+### What a battle is worth
+
+- You win more against somebody stronger, and less against somebody weaker: from about 5 to 45 points*.
+- You lose less than you win. In your first ten battles, and below 950 points, you lose nothing.
+- **Every win also counts for your city, your country and your part of the world.**
+
+### Who wins what
+
+| | The top 100 people | Everybody who lives there |
+| --- | --- | --- |
+| City | City lights | The best city of the country glows gold on the globe for a week |
+| Country | Aurora | The country is drawn in light, and its people pick the next theme |
+| Part of the world | Zero gravity | A ring of light around it until the next cup |
+| Globe | Crown of light, and the Legend light | Number 1 stands on the globe as a giant hologram for a week |
+
+- **A place counts with the average of its best 100 players,** not with how many people live there. So a small country can beat a big one.
+- **Inside a country** its cities compete in a table. **Between countries** there are tables too, but no country is set against another one by name.
+- **City match of the week:** two cities from different parts of the world, friendly, with a gold light for the winner.
 
 ### Your light shows your rank
 
@@ -274,18 +356,27 @@ Crown and Legend are made new every season. The old ones never come back, so peo
 ## The live globe
 
 - The real Earth from space, with day and night where they really are, and a light where people are.
-- Fly into one of 18 cities: streets, houses with balconies and shops, trees, traffic, known buildings, and people as beams of light. Morning, sunset and night are like they are there right now.
+- **Every battle is a beam** made of the two colors of the players. The bigger the battle, the higher and thicker the beam. Press it, and you see both people, what they wear and who leads, and you can help. That is why it is worth having your own beam on.
+- Fly into one of 1,000 cities: streets, houses with balconies and shops, trees, traffic, known buildings, and people as beams of light. Morning, sunset and night are like they are there right now.
 - **Tap a light** to see who it is and what they are doing. If they are in a battle, you can vote right there.
 - **Double tap a spot** and walk or drive there inside the app, or open the real way in Google Maps or Waze.
 - **Shops are inside their city.** "Closest to you" only shows when your own light is on.
-- **People are never shown at their exact place.** Your light stands a few streets away, and you can switch it off.
-- **What is real:** in Tel Aviv every street, house, park and the coast. In the other cities the water, main streets, shop streets and known buildings. Their small streets and houses are a sketch until we have the data.
+- **People are never shown at their exact place.** Only friends see the area. For everybody else your light stands on a random street of your city, and you can switch it off.
+- **What is real:** in Tel Aviv every street, house, park and the coast. In the other cities every street in the middle of the city, as it was in May 2020. Their houses are made up. The rest of the world comes with the real app: [our own map](our-own-map.md).
 
 ## Seasons (2 months*)
 
-- **Climb** for most of the season.
-- **Last week:** World Finals. The last eight battle live on the globe while everyone votes.
-- **Restart:** everyone's rank goes back to the start. You keep your character, your clothes and a badge for the highest place you reached.
+The season is a story in five chapters:
+
+| Weeks | Chapter | What happens |
+| --- | --- | --- |
+| 1 | **First lights** | Everybody starts. Ten battles find your rank |
+| 2 and 3 | **City Cup** | Cities of one country compete |
+| 4 and 5 | **Country Cup** | The best city carries its country |
+| 6 and 7 | **Continent Cup** | Rivals become one team |
+| 8 and 9 | **The last hundred** | The top 100 of the globe only meet each other. Everybody else decides with votes, until the last night |
+
+- **Restart:** everyone falls halfway back to 1,000 points. So a good player starts higher, but nobody is out of reach. You keep your character, your clothes, your lights and your prizes.
 - Each season has its own look and its own Crown and Legend lights. Season 1 is "Glass garden".
 
 ## Lines we do not cross
@@ -298,7 +389,7 @@ Crown and Legend are made new every season. The old ones never come back, so peo
 6. **One person, one vote per battle.** Votes count only from a confirmed phone number. Fake votes are the biggest threat to this game.
 7. **Only your own face, and always dressed.** A live selfie check, so nobody uses someone else's face. No bikinis or underwear on characters that can carry a real face, also not for close friends only. The photo is deleted once the character is made. Face scans count as highly sensitive data under Israel's privacy law. ([ASIS](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/january/Israel-amenment-13-IPPL/))
 8. **No brand logos on clothes we make or sell.** What to do with logos on scanned clothes is still open, and needs a lawyer. Hermes won a US case over digital versions of its bag. ([Loyola](https://blogs.luc.edu/ipbytes/?p=3209)) Official brand clothes could be a way to earn money later.
-9. **Every character is checked** before anyone sees it, with report and block buttons. Adults only at first.
+9. **Every character is checked** before anyone sees it, with report and block buttons. Young people have safer settings that switch on by themselves. From what age people can join depends on the law of each country.
 10. **Nobody is shown at their home or at their exact place.** Friends can see an area or a street, if you allow it.
 11. **Nobody is put down for who they are:** body, skin, age, religion, country, gender or anything else. The guard removes it, and people who keep doing it lose their account.
 
@@ -323,6 +414,7 @@ Sources: [PUBG Mobile 4.0 notes](https://liquipedia.net/pubgmobile/Version_4.0),
 
 New suggestions are in [ideas](ideas.md), [mini-games](mini-games.md) and [communication ideas](communication-ideas.md). None of them is built until Elliot says yes.
 
+- **The running battle:** not in our app for now, the reasons are in [ideas](ideas.md#the-running-battle).
 - **Crews of eight** (from "The Eight"): a small team that backs you and battles other teams.
 - **World moment:** once a week the whole planet plays one round together.
 - **Photo rounds:** the same prompt for the whole world, with people voting on photos.

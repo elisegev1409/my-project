@@ -1,6 +1,6 @@
 # Ideas and answers
 
-Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 to 6 are in the app, with his changes. 7 to 10 have no answer yet.** Updated on 29 December.
+Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 to 6 are in the app, with his changes. 7 to 18 have no answer yet.** Updated on 29 December, evening.
 
 ## In the app
 
@@ -19,6 +19,8 @@ Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 t
 
 Closet, calendar, companion, fashion library, richer lights by rank, promotion for shops and creators, tapping someone's light to help in a battle, walking and driving there, hashtag pages, What I'm doing, trending, comment walls, translating, and Light trail. Since version 6 also: stores you walk into, buying, your own room, your own cars, the check for AI pictures, the check that clothes are yours, and Close friends only. How they work is in the [game design](game-design.md).
 
+Since version 7 also: signals and gatherings, following, the ranking system with its season story, battles as beams on the globe, trending outfits, the shop feed, "Buy me", the open algorithm, big moves, fire from the eyes, real hugs, and games on the beach of your friends.
+
 ## Waiting for a yes or no
 
 | Idea | Claude's advice |
@@ -35,7 +37,31 @@ The reasons and prices are in [what is possible](../notes/possible-or-not.md).
 | 7 | **Rivals** | Battle the same person twice and you become rivals with a running score, like 3-2. You are told when they post a new look. | It turns battles into a story. |
 | 8 | **Bounty** | Win five in a row and there is a bounty of points on you. Whoever beats you takes it. | Winning gets more dangerous, and more exciting. |
 | 9 | **Call the winner** | People who are not in a battle guess who will win. Good guessers climb their own ranking. Points only, never money. | Something to do between battles, also for people who never battle. |
-| 10 | **City against city** | For one weekend two cities face each other, and every like counts for your side. | People bring their friends to help their city. |
+| 10 | **City against city** | For one weekend two cities face each other, and every like counts for your side. | People bring their friends to help their city. A small version is in the season page now: the city match of the week. |
+| 11 | **Clothes that level up** | Every piece in your closet remembers its battles. "This red jacket won 7 times." After 10 wins it glows on the hanger. | Your lucky jacket becomes a real thing, and old clothes become worth something. |
+| 12 | **Dress code rooms** | You make a room for a wedding, a birthday or a night out and set the dress code. Guests show what they will wear before the day. | No two people come in the same dress. A reason to use the app for people of 30, 45 and 60. |
+| 13 | **What my city wears today** | One look in the morning: the weather, what people near you wear, and one outfit from your own closet. | Useful every single day, also for people who never battle. |
+| 14 | **Helpers' league** | A ranking for people who help others win: votes, ideas, kind comments. The best ones get wings of light. | Not everybody wants to be looked at. Helpers get their own fame. |
+| 15 | **Golden hour** | Every day one city in the world turns gold for one hour. Whoever posts from there is shown to the whole globe. | Small cities get their moment too, and everybody waits for theirs. |
+| 16 | **Pass it on** | You wear something yellow and send the light to a friend. They answer with something yellow within a day. The chain draws a line around the globe. | Brings friends in, and the longest chain of the week is seen by everybody. |
+| 17 | **Then and now** | Two generations, one piece: you and your mother, your grandfather and you, in the same jacket. | Warm, easy to share, and it brings families in. |
+| 18 | **Second life** | Mark a piece in your closet: "You can have it." Friends and people in your city can take it, swap it or buy it. | Saves money, helps the planet, and we can earn a small part. |
+
+**Claude would start with 11, 12 and 13.** 11 makes every battle matter for longer. 12 and 13 bring in people over 30, and give a reason to open the app on a normal Tuesday.
+
+## The running battle
+
+Elliot's idea: two people are matched, a countdown 3, 2, 1, both run for 30 minutes to 2 hours, and whoever ran more wins.
+
+**Claude's opinion: leave it out of this app, at least for the first year.**
+
+- **It goes against your own first rule.** You said the game is played sitting down, and that you don't want the thrill from running.
+- **It is another kind of app.** Ours says: "show your style, and the world votes." Running apps already have millions of runners. Two messages make both weaker.
+- **It is easy to cheat.** On a bike, a scooter or in a bus the phone sees almost the same.
+- **It can hurt people.** Two hours of racing against a stranger, in the dark, in traffic, at 14 or at 60. We would be responsible.
+- **It needs exact positions the whole time,** the thing we promised to be careful with.
+
+**What does fit:** sport as style. #Running outfit already has its own page, "Going for a run" is something you can show above your head, and Light trail counts steps without a race. If people ask for more after the launch, a small friendly run between two friends, without points for the ranking, is easy to add. Your idea is kept here, so nothing is lost.
 
 Mini-games have [their own page](mini-games.md). Ideas for talking to each other are in [communication ideas](communication-ideas.md).
 

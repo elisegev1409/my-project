@@ -1,7 +1,7 @@
 What this app borrows, and under which terms
 ============================================
 
-THE 3D PEOPLE (folder people/, files c*.js and r0.js not included)
+THE 3D PEOPLE (folder people/, files c*, r*, x*.js not included)
 The 3D people, the photos on their clothes and some of their movements come from the Microsoft Rocketbox avatar library.
 https://github.com/microsoft/Microsoft-Rocketbox
 
@@ -26,6 +26,12 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+THE BIG MOVES (people/xm.js)
+Jumps, flips, kicks, dances and the landing on the ground: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Free to use. The recordings were moved to our people, cut and joined for this app.
+http://mocap.cs.cmu.edu
 
 ---
 
@@ -69,12 +75,16 @@ All city maps: (c) OpenStreetMap contributors, Open Database License 1.0. The sh
 https://www.openstreetmap.org/copyright  https://opendatacommons.org/licenses/odbl/1-0/
 - Tel Aviv (people/r0.js): every street, path, house, park and the coast, by way of the TLV QGIS project by ishusterman. The heights of well-known towers were entered by hand, all other heights are an estimate. Colors, windows, balconies, trees and shop fronts are made for this app.
   https://github.com/ishusterman/TLV_QGIS_Project
-- The other cities (people/c1.js to c17.js): the coast, rivers and lakes, by way of the geo-maps package (MIT License, Copyright 2017 Simone Primarosa). The main streets, parks and known buildings were entered by hand. Small streets and houses are a sketch.
+- 16 other main cities (people/r1.js to r17.js) and 982 more (people/x0.js to x32.js): every street in the middle of the city as it was on 1 May 2020, by way of the index-large-cities data by Andrei Kashcha. The houses are grown along the streets by this app, they are not the real ones. Street names, parks and known buildings of the main cities were entered by hand. In the middle of London and Los Angeles small parts are missing in the data and were filled with a sketch.
+  https://github.com/anvaka/index-large-cities
+- Cape Town (people/c11.js): the main streets were entered by hand, the small ones are a sketch.
+- The coast, rivers and lakes: by way of the geo-maps package (MIT License, Copyright 2017 Simone Primarosa).
+  https://github.com/simonepri/geo-maps
 
 Earth from space, the night lights and the mountains (places/earth*.webp): NASA, taken from the example pictures of the three-globe package (MIT License, Copyright 2019 Vasco Asturiano).
 https://visibleearth.nasa.gov  https://github.com/vasturiano/three-globe
 
-City sizes and positions (lights-world.js): GeoNames, Creative Commons Attribution 4.0, by way of the all-the-cities package (MIT License).
+City names, sizes, positions and time zones (lights-world.js, cities.js): GeoNames, Creative Commons Attribution 4.0, by way of the all-the-cities package (MIT License).
 https://www.geonames.org  https://creativecommons.org/licenses/by/4.0/
 
 ---

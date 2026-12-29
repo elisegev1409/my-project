@@ -2,8 +2,8 @@
 
 | Folder | What it is |
 | --- | --- |
-| [app](app/index.html) | The app, version 6 |
-| [tools](tools) | Scripts that prepare the people, clothes, places, cities, cars and pictures. `tools/v6` has the newest ones |
+| [app](app/index.html) | The app, version 7 |
+| [tools](tools) | Scripts that prepare the people, clothes, places, cities, cars and pictures. `tools/v7` has the newest ones |
 | [tests](tests/press-everything.mjs) | Scripts that play through the app and look for errors |
 | [demo](demo/index.html) | The first cartoon demo. Kept for history. |
 
@@ -18,14 +18,21 @@ To run the app on a computer, open a terminal in `code/app`, run `python3 -m htt
 | `tunnel.js` | The tunnel of light behind the people. It never stops moving and takes over each person's colors |
 | `set.js`, `furn.js`, `room.js`, `store.js`, `garage.js` | Places that are really built in 3D: a bedroom, a store, a garage, with their furniture |
 | `core.js`, `start.js` | What the app remembers, windows, tabs, starting up, meeting people who are here right now |
-| `feed.js`, `page.js`, `battle.js` | The feed, a person's page with closet and days, the battle |
+| `feed.js`, `page.js`, `battle.js` | The feed with its six lists, a person's page with closet and days, the battle |
+| `algo.js` | The algorithm: the order of the feed, "Why this?", trending outfits, the shop feed, "Buy me" |
+| `rank.js` | The ranking: who meets whom, what a battle is worth, the season, the tables of cities and countries |
+| `watch.js` | One live battle seen up close, with help buttons |
+| `signals.js` | Signals, public gatherings, sleeping as "Do not disturb", the question about the age |
+| `together.js` | Two people who really touch: hug, fist bump, high five |
+| `moves.js`, `eyes.js` | The big moves with their effects, and fire out of the eyes |
+| `fun.js` | Things to do with friends: dance, ball, fireworks, photo |
 | `show.js`, `fx.js`, `lights.js` | How people arrive, fire that is really calculated, other trails, votes as light |
 | `talk.js` | Comments on lines of light above the head, and the comment guard |
 | `live.js` | Live battles to help in, hashtag pages, trending, comment walls, news |
-| `world.js`, `world3d.js`, `city3.js`, `marks.js`, `lights-world.js` | The globe, the 18 cities, traffic, known buildings, walking and driving there |
+| `world.js`, `world3d.js`, `city3.js`, `cities.js`, `marks.js`, `lights-world.js` | The globe with the beams of the battles, 1,000 cities, traffic, known buildings, walking and driving there. `city3.js` grows the houses along the real streets |
 | `cars.js`, `drive.js` | Cars, your garage, the way with directions and voice, other drivers |
 | `shopin.js` | Walking into a store, trying on, ordering |
-| `friends.js` | The beach, who's where, talking, meeting up |
+| `friends.js` | The beach, who's where, talking, plans |
 | `me.js`, `closet.js`, `days.js`, `rooms.js` | The Me tab, the closet, the calendar, your own room |
 | `real.js`, `art.js`, `cloth.js` | Real clothes on the body, pictures of clothes, fabrics |
 | `scan.js`, `scanui.js`, `faces.js` | Reads a photo: finds the body, face and clothes, and puts them on the character |
@@ -34,7 +41,7 @@ To run the app on a computer, open a terminal in `code/app`, run `python3 -m htt
 | `lib.js`, `libdata.js` | The fashion library: 228 styles in 20 groups |
 | `pal.js` | The companion: talks, listens, stops when you speak, dresses you and designs your room |
 | `poses.js`, `places.js`, `song.js`, `data.js`, `data6.js`, `meta.js` | Poses, old still places, songs, demo people, clothes and shops, facts about the 3D people |
-| `people`, `wear`, `places`, `pics` | 21 people with their movements and the 18 cities, 186 real pieces of clothing, places and house fronts, small pictures |
+| `people`, `wear`, `places`, `pics` | 21 people with their movements and the streets of 1,000 cities, 186 real pieces of clothing, places and house fronts, small pictures |
 | `m_*.js`, `tf-bundle.js`, `car.js`, `garb.js` | The scanner, the AI detector, the car and the sewn clothes. They load only when somebody needs them |
 
 Colors and buttons are in `skin.css`. `style.css` and `more.css` hold the layout.
@@ -52,7 +59,13 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `no-3d.mjs`, `no-3d-new-places.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
 | `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
-| `from-the-old-version.mjs` | Does somebody who used version 5 find everything again in version 6? Needs version 5 on port 8124 |
+| `from-the-old-version.mjs` | Does somebody who used version 6 find everything again in version 7? Needs version 6 on port 8126 |
+| `new-parts-without-3d.mjs` | Do the new parts of version 7 work on a phone without 3D? |
+| `drive-anywhere.mjs out "New York:car:15"` | Drive or walk in any city, with pictures |
+| `trees-on-the-road.mjs Paris` | Does any tree stand on a lane? |
+| `standing-still.mjs Tokyo` | How long does the phone stand still while a city is built? |
+| `where-the-time-goes.mjs Tokyo` | Which part of the code takes the time? |
+| `hug.mjs`, `moves.mjs`, `eyes.mjs`, `friends-fun.mjs`, `globe.mjs` | Pictures of hugs, moves, eye fire, the beach and the globe, to look at |
 | `driving.mjs` | Does the car stop at a red light? With pictures from all four cameras |
 | `real-or-ai.mjs 30 folder` | How many pictures in a folder does the detector refuse? |
 | `tab-speed.mjs`, `city-speed.mjs`, `sharpness.mjs` | How fast is it on a weak machine, and does it help itself? |
@@ -65,9 +78,9 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 
 They need Blender as a Python module and the Rocketbox library. The folders at the top of each script are those of the computer they were made on.
 
-- **People and movements:** `rb.py`, `limb.py`, `pack.py`, `meta5.py`, `moves6.py`, `packsmall.py`
+- **People and movements:** `cmu.py` and `emotes.py` move recordings from Carnegie Mellon University to our people. `rb.py`, `limb.py`, `pack.py`, `meta5.py`, `moves6.py`, `packsmall.py`
 - **Clothes:** `packwear.py` packs photos of real pieces. `garb.py` sews the robe, turban and others with its own cloth simulation, `packgarb.py` packs them
-- **Cities:** `tlv.py` turns the open map data of Tel Aviv into streets and houses. `facade.py` and `packfac.py` make the house fronts, `leaf.py` the leaves. `streets.py`, `water.py` and `city5.py` are for the other 17 cities
+- **Cities:** `v7/streets` cuts 1,000 cities out of the open street data: `idx.cc` and `cut.cc` read it, `real.py` and `extra.py` make the streets, `water7.py` the coast, `packx.py` packs them. `tlv.py` turns the open map data of Tel Aviv into streets and houses. `facade.py` and `packfac.py` make the house fronts, `leaf.py` the leaves. `streets.py`, `water.py` and `city5.py` are for the other 17 cities
 - **Cars:** `car6.py`, `carlod.py`
 - **The detector:** `packsafe.py` packs the network, `safe_eval.py` measures it
 - **Pictures:** `people-pictures.mjs`, `arrivals.mjs`, `place-pictures.mjs`. **Rank lights:** `emblems.py`

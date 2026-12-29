@@ -85,4 +85,17 @@ The answers built on these are in [what is possible](possible-or-not.md).
 | Google Play | New personal accounts need a closed test with 12 people for 14 days. | [Google](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en) |
 | Building the real app | Claude Code can write one app for iPhone and Android. | [MobiLoud](https://www.mobiloud.com/blog/how-to-build-a-mobile-app-with-claude/), [Expo](https://expo.dev/articles/building-with-ai-agents/build-mobile-app-with-ai-coding-agents) |
 
+## Added on 29 December 2026, evening
+
+| Subject | Fact | Source |
+| --- | --- | --- |
+| Waze with AI | Since 13 July 2026 you can talk to Waze to find a place or report a closed road. It also got a motorcycle mode and a "less chatty" mode. | [Google](https://blog.google/waze/waze-updates-gemini-motorcycle-mode/), [The Next Web](https://thenextweb.com/news/waze-gemini-less-chatty-motorcycle-mode) |
+| Google Maps with AI | Since 12 March 2026 it shows the way in 3D with houses, lanes and lights, and you can ask it questions. More than 5 million traffic updates every second, more than 10 million driver reports a day. | [Google](https://blog.google/products-and-platforms/products/maps/ask-maps-immersive-navigation/), [IT Brief](https://itbrief.news/story/google-maps-adds-ai-chat-3d-immersive-navigation) |
+| The screen of the car | Apple checks every app before it may use CarPlay. | [Apple](https://developer.apple.com/documentation/carplay/requesting-carplay-entitlements.md) |
+| Price of navigation | Mapbox: 100 drivers and 1,000 trips a month free, then $0.30 per driver and $0.08 per trip, cheaper with more trips. | [Mapbox](https://www.mapbox.com/pricing.md) |
+| Age limits | Australia blocks under-16s since December 2025. More than 20 countries had laws or plans in July 2026, five were in force, most for under 15 or 16. Britain announced a ban for under-16s in June 2026. | [Reuters, 8 December 2026](https://theprint.in/world/factbox-from-australia-to-europe-countries-move-to-curb-childrens-social-media-access-22/3120829/), [AFP](https://english.ahram.org.eg/News/572691.aspx), [Gulf News](https://gulfnews.com/technology/which-countries-are-banning-social-media-for-children-1.500575457) |
+| Older people and fashion | Over-50s paid for 41% of clothes, shoes and accessories in Britain, says Kantar. Trend company Stylus writes that they spend more on fashion than younger people. | [Marketing Week](https://www.marketingweek.com/how-women-aged-over-50-shop-for-fashion/), [Stylus](https://stylus.com/fashion/gen-x-plus-styling-the-big-spenders) |
+| Streets of cities | 3,267 cities with every road, from OpenStreetMap, taken on 1 May 2020. | [index-large-cities](https://github.com/anvaka/index-large-cities) |
+| Movements | 2,548 recorded human movements, free to use, from Carnegie Mellon University. The jumps, flips and dances in the app are made from them. | [CMU](http://mocap.cs.cmu.edu) |
+
 Where the pictures and maps in the app come from is in the [licenses](../code/app/licenses.txt).

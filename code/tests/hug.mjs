@@ -1,0 +1,10 @@
+// pictures of two people at the beach. node two.mjs out kind id "t1,t2,..."  (seconds after the start), env CAM="px,py,pz,lx,ly,lz,f"
+import {open} from './open.mjs';import {execSync} from 'child_process';const[,,out,kind,id,ts]=process.argv;const W=+(process.env.W||412),H=+(process.env.H||849);const DPR=+(process.env.DPR||1);const p=await open(W,H,{dpr:DPR,long:900});await p.w(2500);await p.ev(()=>{S.seen.f=1;S.seen['sg'+iso(now)]=1;S.seen.of=iso(now);show('friends')});for(let i=0;i<90;i++){await p.w(1000);if(await p.ev(()=>PZ.p.length>2&&!document.querySelector('.pzw')))break}
+await p.still();await p.ev(()=>{STAGE.q=devicePixelRatio;const e=STAGE.el;STAGE.size(e.clientWidth*STAGE.q,e.clientHeight*STAGE.q);for(let i=0;i<20;i++)STAGE.step(.05,true)});if(process.env.JS)console.log(await p.ev(process.env.JS).catch(e=>'ERR '+e.message.slice(0,500)));
+if(kind!='-')await p.ev(([k,i])=>{meet(+i,k)},[kind,id]);if(process.env.REL)await p.ev(n=>{for(let i=0;i<400&&TWO.ph<n&&TWO.on;i++)STAGE.step(.04,true)},+process.env.REL);let t=0,k=0;const T=ts.split(',').map(Number);for(const x of T){await p.ev(async([a,c])=>{let s=0;while(s<a-1e-6){STAGE.step(.04,true);s+=.04}if(c){const q=c.split(',').map(Number);PZ.cam={p:STAGE.V(...q.slice(0,3)),l:STAGE.V(...q.slice(3,6)),f:q[6]};for(let i=0;i<1;i++){const d=STAGE.view.cam;d.position.set(...q.slice(0,3));d.fov=q[6];PZ.G.updateMatrixWorld(true);d.lookAt(PZ.G.localToWorld(STAGE.V(...q.slice(3,6))))}}STAGE.render()},[x-t,process.env.CAM]).catch(e=>console.log('step',e.message.slice(0,600)));t=x;await p.pic('tw'+k++)}
+console.log(p.errs.length,'errors',p.errs.slice(0,4).join('\n').slice(0,1500));await p.shut();const c=process.env.CROP?process.env.CROP.split(',').map(v=>v*DPR).join(','):`0,0,${W},${Math.round(H*.56)}`;execSync(`python3 - <<'E'
+from PIL import Image
+n=${T.length};b=tuple(map(int,'${c}'.split(',')));w,h=b[2]-b[0],b[3]-b[1];r=min(n,${process.env.ROW||6});s=Image.new('RGB',(r*(w+3),((n+r-1)//r)*(h+3)),'white')
+for i in range(n):s.paste(Image.open(f'pictures/tw{i}.png').convert('RGB').crop(b),((i%r)*(w+3),(i//r)*(h+3)))
+s.save('pictures/${out}.png')
+E`)
