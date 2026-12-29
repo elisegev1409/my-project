@@ -19,23 +19,25 @@ const float L=3.1,RR=2.08,CY=1.5;
 vec2 bnd(float z){float d=min(0.,z+3.);return uBend*d*d;}
 vec3 pal(float x){x=fract(x)*5.;int i=int(x);float f=x-float(i);f=f*f*(3.-2.*f);return mix(uP[i],uP[(i+1)%5],f);}
 float rI(float k){float a=.5+.5*sin(k*uRg.x+uT*uRg.y),b=.5+.5*sin(k*uRg.x*.37-uT*uRg.y*.6+2.);return uRg.z*(.16+.84*a*a*(.35+.65*b));}
-vec3 rC(float k){return pal(k*.115+uT*.016)*rI(k);}
+// a battle: one half in my color, the other half in theirs
+float gX=0.;vec3 two(float k){return mix(uP[0],uP[2],smoothstep(-.5,.5,gX+.26*sin(k*1.3+uT*.5)));}vec3 fogC(){return uDuo>.5?two(0.)*.26:uFog;}
+vec3 rC(float k){return(uDuo>.5?two(k):pal(k*.115+uT*.016))*rI(k);}
 // what the rings throw on something that stands at z
 vec3 rings(float z,float nz,float s){float k=floor((uS-z)/L);vec3 c=vec3(0.);for(int i=-1;i<=2;i++){float q=k+float(i),d=uS-q*L-z;c+=rC(q)*(.5+.5*clamp(nz*sign(d)*min(1.,abs(d)*1.4)+.35,0.,1.))/(1.+d*d/(s*s));}return c;}
 // what a shiny surface sees when it looks along r: the rings, blurred by how rough it is
-vec3 look(vec3 p,vec3 r,float ro){vec2 o=vec2(p.x,p.y-CY),d=r.xy;float a=dot(d,d)+1e-4,b=dot(o,d),c=dot(o,o)-RR*RR,s=(-b+sqrt(max(0.,b*b-a*c)))/a;s=min(s,90.);float z=p.z+r.z*s,w=.07+ro*ro*1.5+ro*s*.10,k=floor((uS-z)/L+.5);vec3 e=vec3(0.);for(int i=-1;i<=1;i++){float q=k+float(i),h=z-(uS-q*L);e+=rC(q)*exp(-h*h/(w*w));}
- float hy=p.y+r.y*s;vec3 bg=pal(z*.03+.1)*.16*(.6+.5*sin(hy*2.+z));e=e*(.11/w)*3.2+bg;return mix(e,uFog*.7,1.-exp(-max(0.,s-5.)*.035));}
-vec3 air(vec3 c,float d){return mix(c,uFog,1.-exp(-max(0.,d-7.)*uDn));}
+vec3 look(vec3 p,vec3 r,float ro){vec2 o=vec2(p.x,p.y-CY),d=r.xy;float a=dot(d,d)+1e-4,b=dot(o,d),c=dot(o,o)-RR*RR,s=(-b+sqrt(max(0.,b*b-a*c)))/a;s=min(s,90.);float g0=gX;gX=p.x+r.x*s;float z=p.z+r.z*s,w=.07+ro*ro*1.5+ro*s*.10,k=floor((uS-z)/L+.5);vec3 e=vec3(0.);for(int i=-1;i<=1;i++){float q=k+float(i),h=z-(uS-q*L);e+=rC(q)*exp(-h*h/(w*w));}
+ float hy=p.y+r.y*s;vec3 bg=(uDuo>.5?two(z*.2):pal(z*.03+.1))*.16*(.6+.5*sin(hy*2.+z));e=mix(e*(.11/w)*3.2+bg,fogC()*.7,1.-exp(-max(0.,s-5.)*.035));gX=g0;return e;}
+vec3 air(vec3 c,float d){return mix(c,fogC(),1.-exp(-max(0.,d-7.)*uDn));}
 float coc(float d){return clamp(abs(1.-6.4/max(d,.5))*1.12-.02,0.,1.);}
 // how the silk falls: folds that wind around the tunnel and keep flowing
 float fold(vec2 q){float t=uT*uFo.w,a=N2(vec2(q.x*.33+3.,q.y*.15+t*.20)),b=N2(vec2(q.x*.95-7.,q.y*.36+t*.34)),h=q.x*uFo.x+q.y*uFo.z+t*.9+(a-.5)*uFo.y*9.+(b-.5)*1.9,f=.5+.5*sin(h);f=f*f*(1.5-.5*f);return f*.84+.16*(.5+.5*sin(h*2.63+b*9.+q.y*.7))*(.35+.65*a);}
 `;
 const WV=COM+`attribute vec2 pn;attribute vec2 q;varying vec3 w;varying vec2 uq;varying vec2 vn;varying float hh;void main(){uq=q;vn=pn;hh=fold(q);vec3 p=position;p.xy+=pn*(hh*.15);p.xy+=bnd(p.z);w=p;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`;
 const WF=COM+`varying vec3 w;varying vec2 uq;varying vec2 vn;varying float hh;
-void main(){float e=.022,h=fold(uq),hx=fold(uq+vec2(e,0.))-h,hz=fold(uq+vec2(0.,e*2.))-h;vec2 n2=normalize(vn);vec3 n=normalize(vec3(n2,0.)-vec3(n2.y,-n2.x,0.)*hx/e*.17+vec3(0.,0.,1.)*hz/(e*2.)*.17),E=normalize(cameraPosition-w);float dist=length(w-cameraPosition);
+void main(){gX=w.x-bnd(w.z).x;float e=.022,h=fold(uq),hx=fold(uq+vec2(e,0.))-h,hz=fold(uq+vec2(0.,e*2.))-h;vec2 n2=normalize(vn);vec3 n=normalize(vec3(n2,0.)-vec3(n2.y,-n2.x,0.)*hx/e*.17+vec3(0.,0.,1.)*hz/(e*2.)*.17),E=normalize(cameraPosition-w);float dist=length(w-cameraPosition);
  // satin: a very fine weave
  vec2 wv=uq*vec2(210.,170.);float fw=max(fwidth(wv.x),fwidth(wv.y)),wk=smoothstep(1.6,.4,fw);n=normalize(n+.10*wk*(H2(floor(wv))-.5));
- float sd=uDuo>.5?sign(w.x-bnd(w.z).x)*.5+.5:0.;vec3 al=pal(uq.y*.020+uq.x*.030+N2(uq*vec2(.22,.10)+uT*.035)*.26+uT*.010);if(uDuo>.5)al=mix(uP[0],uP[2],sd)*(.75+.5*N2(uq*.8));
+ vec3 al=pal(uq.y*.020+uq.x*.030+N2(uq*vec2(.22,.10)+uT*.035)*.26+uT*.010);if(uDuo>.5)al=two(w.z*.35)*(.72+.56*N2(uq*.8));
  vec3 li=rings(w.z,n.z,1.15)*1.9*(1.-.35*uFi.a)+uFog*.24+uFi.rgb*.75/(1.+.30*dot(w-vec3(0.,1.,0.),w-vec3(0.,1.,0.)));float ao=mix(.24,1.,smoothstep(-.05,.62,h));
  float nv=max(dot(n,E),0.),F=mix(uSi.y,1.,pw(1.-nv,4.)*.8);vec3 r=reflect(-E,n),s=look(w,r,uSi.x),s2=look(w,normalize(r+vec3(0.,0.,.25)),uSi.x*1.9);
  vec3 c=al*li*ao*(1.-uSi.y*.45)+(s*.72+s2*.5)*mix(al*1.25,vec3(1.),pw(1.-nv,4.)*.6)*F*ao*1.5;
@@ -44,12 +46,12 @@ void main(){float e=.022,h=fold(uq),hx=fold(uq+vec2(e,0.))-h,hz=fold(uq+vec2(0.,
  gl_FragColor=vec4(ok(air(c,dist)),coc(dist));}`;
 // the rings: metal arches with a groove and a light in it
 const RV=COM+`attribute vec3 pn;attribute float em;attribute float k;varying vec3 w,N;varying float m,kk;void main(){float kq=k+floor(uS/L);vec3 p=position;p.z+=uS-kq*L;p.xy+=bnd(p.z);w=p;N=pn;m=em;kk=kq;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`;
-const RF=COM+`varying vec3 w,N;varying float m,kk;void main(){float dist=length(w-cameraPosition);vec3 c;if(m>.5){vec3 q=rC(kk);vec3 E=normalize(cameraPosition-w);float f=pw(dot(normalize(N),E),1.5);c=q*(5.+9.*f)+dot(q,vec3(.33))*2.2*f*f;}else{vec3 n=normalize(N),E=normalize(cameraPosition-w);float br=N2(vec2(atan(w.y-CY,w.x)*90.,w.z*400.));n=normalize(n+(br-.5)*.12);float nv=max(dot(n,E),0.),F=.62+.38*pw(1.-nv,5.);vec3 al=mix(vec3(.93,.90,.92),pal(kk*.115+.3),.35);c=al*(look(w,reflect(-E,n),.30)*F*1.25+rings(w.z+.0,n.z,.5)*.32+uFog*.06);}gl_FragColor=vec4(ok(air(c,dist)),coc(dist));}`;
+const RF=COM+`varying vec3 w,N;varying float m,kk;void main(){gX=w.x-bnd(w.z).x;float dist=length(w-cameraPosition);vec3 c;if(m>.5){vec3 q=rC(kk);vec3 E=normalize(cameraPosition-w);float f=pw(dot(normalize(N),E),1.5);c=q*(5.+9.*f)+dot(q,vec3(.33))*2.2*f*f;}else{vec3 n=normalize(N),E=normalize(cameraPosition-w);float br=N2(vec2(atan(w.y-CY,w.x)*90.,w.z*400.));n=normalize(n+(br-.5)*.12);float nv=max(dot(n,E),0.),F=.62+.38*pw(1.-nv,5.);vec3 al=mix(vec3(.93,.90,.92),pal(kk*.115+.3),.35);c=al*(look(w,reflect(-E,n),.30)*F*1.25+rings(w.z+.0,n.z,.5)*.32+uFog*.06);}gl_FragColor=vec4(ok(air(c,dist)),coc(dist));}`;
 // the floor: dark lacquer that mirrors everything, with the shadow of the person
 const FLV=COM+`varying vec3 w;varying vec4 cp;void main(){vec3 p=position;p.xy+=bnd(p.z);w=p;cp=projectionMatrix*viewMatrix*vec4(p,1.);gl_Position=cp;}`;
 const FLF=`#define TAPS 14
 `+COM+STAGE.SHADOW+`varying vec3 w;varying vec4 cp;uniform sampler2D uRe;uniform vec3 uFl,uKC;uniform vec4 uFt[6];uniform float uRfl;
-void main(){vec3 E=normalize(cameraPosition-w);float dist=length(w-cameraPosition),x=w.x-bnd(w.z).x;vec2 u=cp.xy/cp.w*.5+.5;
+void main(){vec3 E=normalize(cameraPosition-w);float dist=length(w-cameraPosition),x=w.x-bnd(w.z).x;gX=x;vec2 u=cp.xy/cp.w*.5+.5;
  // a lacquer floor is never perfectly flat or clean
  vec2 g=w.xz*vec2(1.,1.);float n1=N2(g*3.1),n2=N2(g*38.),wipe=N2(vec2(g.x*2.+g.y*.6,g.y*.35)*4.),ro=.10+.26*n1*wipe+.05*n2;vec2 dn=vec2(N2(g*5.+3.)-.5,N2(g*5.+9.)-.5)*.007;
  float F=.05+.95*pw(1.-max(E.y,0.),5.),l=1.+ro*6.2*smoothstep(0.,6.,dist);vec3 r=(textureLod(uRe,u+dn,l).rgb*.5+textureLod(uRe,u+dn*1.6+vec2(0.,.004),l+1.).rgb*.32+textureLod(uRe,u+dn*.4+vec2(0.,.012),l+2.).rgb*.18);
@@ -62,21 +64,21 @@ void main(){vec3 E=normalize(cameraPosition-w);float dist=length(w-cameraPositio
  gl_FragColor=vec4(ok(air(c,dist)),coc(dist));}`;
 // far away the tunnel opens into light that turns slowly
 const EV='varying vec2 v;'+COM+'void main(){v=position.xy;vec3 p=vec3(position.xy*vec2(7.),0.)+vec3(0.,1.5,-57.);p.xy+=bnd(-57.);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}';
-const EF='varying vec2 v;'+COM+'void main(){float r=length(v)+1e-3,a=atan(v.y,v.x);float s=.5+.5*sin(a*3.+log(r)*4.5+uT*.7),q=N2(vec2(a*1.5+log(r)*2.+uT*.3,log(r)*3.-uT*.5));vec3 c=mix(uFog,uEnd,exp(-r*2.2))*(1.1+1.6*exp(-r*r*7.))+pal(a*.16+log(r)*.3+uT*.05)*s*q*.9;gl_FragColor=vec4(c,.9);}';
+const EF='varying vec2 v;'+COM+'void main(){float r=length(v)+1e-3,a=atan(v.y,v.x);float s=.5+.5*sin(a*3.+log(r)*4.5+uT*.7),q=N2(vec2(a*1.5+log(r)*2.+uT*.3,log(r)*3.-uT*.5));gX=v.x*2.2;vec3 c=mix(fogC(),uEnd,exp(-r*2.2)*(1.-.55*uDuo))*(1.1+1.6*exp(-r*r*7.))+(uDuo>.5?two(log(r)):pal(a*.16+log(r)*.3+uT*.05))*s*q*.9;gl_FragColor=vec4(c,.9);}';
 // dust and sparks drifting through the light
 const DV=COM+`attribute vec4 sd;varying vec2 v;varying vec3 c;varying float al;uniform float uNear,uPx;void main(){v=position.xy;float t=uT*(.05+.08*sd.w)*uSp0();vec3 p;`.replace('*uSp0()','')+`p.z=uNear>.5?mix(.5,4.3,fract(sd.z+t*.8)):mix(-20.,-.4,fract(sd.z+t*.55));float a=sd.x*6.283+uT*(.10+.10*sd.w)+p.z*.12,r=mix(.25,1.75,sqrt(sd.y));p.xy=vec2(cos(a)*r,1.7+sin(a)*r*.92);p.x+=.16*sin(uT*.7+sd.w*40.);p.y+=.14*sin(uT*.5+sd.x*50.);p.xy+=bnd(p.z);
- vec4 q=viewMatrix*vec4(p,1.);float d=-q.z,cc=abs(1.-6.4/d),s0=mix(.006,.017,sd.w*sd.w),s=s0+(uNear>.5?cc*.030:0.);float tw=pow(.5+.5*sin(uT*(1.5+3.*sd.y)+sd.x*60.),6.);al=(s0*s0)/(s*s)*(uNear>.5?.9:1.);float zl=smoothstep(0.,.12,fract(sd.z+t))*1.;c=mix(pal(sd.x+uT*.02),vec3(1.),.35)*(1.2+9.*tw)*(uNear>.5?.55:1.)*(rings(p.z,0.,1.4)*.8+.25);q.xy+=position.xy*s;gl_Position=projectionMatrix*q;}`;
+ vec4 q=viewMatrix*vec4(p,1.);float d=-q.z,cc=abs(1.-6.4/d),s0=mix(.006,.017,sd.w*sd.w),s=s0+(uNear>.5?cc*.030:0.);float tw=pow(.5+.5*sin(uT*(1.5+3.*sd.y)+sd.x*60.),6.);al=(s0*s0)/(s*s)*(uNear>.5?.9:1.);gX=p.x;float zl=smoothstep(0.,.12,fract(sd.z+t))*1.;c=mix(uDuo>.5?two(0.):pal(sd.x+uT*.02),vec3(1.),.35)*(1.2+9.*tw)*(uNear>.5?.55:1.)*(rings(p.z,0.,1.4)*.8+.25);q.xy+=position.xy*s;gl_Position=projectionMatrix*q;}`;
 const DF='varying vec2 v;varying vec3 c;varying float al;void main(){float r=length(v);if(r>1.)discard;float a=smoothstep(1.,.55,r)*(.65+.35*smoothstep(.3,.95,r));gl_FragColor=vec4(c*a*al,0.);}';
 // comets of light that race along the silk, always at the walls, never over the person
 const CV=COM+`attribute vec4 sd;varying vec2 v;varying vec3 c;varying float d0;void main(){v=vec2(position.x,position.y*.5+.5);float sp=mix(2.6,7.5,sd.y*sd.y),len=mix(1.6,5.,sd.w)*(.55+sp*.10),span=44.,z1=5.-mod(sd.z*span-uT*sp-uS*.6,span);z1=5.-(5.-z1);float a=sd.x*6.283+.10*sin(uT*.23+sd.w*30.),rx=mix(1.50,1.82,fract(sd.w*7.3)),ry=rx*1.10;vec2 o=vec2(cos(a)*rx,CY+sin(a)*ry);if(o.y<.10)o.y=.10+.25*fract(sd.x*9.);
  float z=z1-len*(1.-v.y),tw=a+uFo.z*.16*(z-z1);vec3 p=vec3(o+vec2(cos(tw)-cos(a),sin(tw)-sin(a))*rx,z);p.xy+=bnd(z);vec4 q=viewMatrix*vec4(p,1.),q2=viewMatrix*vec4(p+vec3(0.,0.,.05),1.);vec2 sdv=normalize(vec2(-(q2.y/q2.z-q.y/q.z),q2.x/q2.z-q.x/q.z)+1e-6);float w=mix(.010,.024,sd.w)*(1.+.0*sp);q.xy+=sdv*position.x*w*3.2;d0=-q.z;
- float fade=smoothstep(-38.,-26.,z1)*smoothstep(2.4,-.4,z1);c=mix(pal(sd.x*1.7+uT*.02),vec3(1.),.06)*(3.6+7.*sd.y)*fade;gl_Position=projectionMatrix*q;}`;
+ gX=p.x;float fade=smoothstep(-38.,-26.,z1)*smoothstep(2.4,-.4,z1);c=mix(uDuo>.5?two(0.):pal(sd.x*1.7+uT*.02),vec3(1.),.06)*(3.6+7.*sd.y)*fade;gl_Position=projectionMatrix*q;}`;
 const CF='varying vec2 v;varying vec3 c;varying float d0;void main(){float x=abs(v.x),b=exp(-x*x*22.)+exp(-x*x*4.5)*.16,y=clamp(v.y,0.,1.),t=pow(y,2.4)*smoothstep(1.,.965,y);float h=smoothstep(.80,1.,v.y);gl_FragColor=vec4((c+h*h*dot(c,vec3(.33))*vec3(.6))*b*t*exp(-d0*.03),0.);}';
 // the same place as light from every side, for the people in it
 const IF=COM+`varying vec2 v;uniform vec3 uFl,uKC;void main(){float ph=(v.x-.5)*6.28319,th=v.y*3.14159;vec3 d=vec3(sin(ph)*sin(th),cos(th),-cos(ph)*sin(th)),p=vec3(0.,1.05,.0),c;
- float up=1.;if(d.y<-.02){float s=-p.y/d.y;vec3 h=p+d*s;if(abs(h.x)<1.75){vec3 r=vec3(d.x,-d.y,d.z);c=uFl*(rings(h.z,0.,1.5)*.6+.1)+look(h,r,.35)*.38+uKC*.035;gl_FragColor=vec4(c,1.);return;}}
- vec3 r=look(p,d,.22);vec2 o=vec2(p.x,p.y-CY),e=d.xy;float a=dot(e,e)+1e-4,b=dot(o,e),q=dot(o,o)-RR*RR,s=min((-b+sqrt(max(0.,b*b-a*q)))/a,60.);vec3 h=p+d*s;float an=atan(h.y-CY,h.x)*RR;vec3 al=pal(h.z*.020+an*.030+uT*.010);if(uDuo>.5)al=h.x<0.?uP[0]:uP[2];
- c=r*1.5+al*(rings(h.z,0.,.92)*1.1+uFog*.13);c=air(c,s+3.);
+ float up=1.;if(d.y<-.02){float s=-p.y/d.y;vec3 h=p+d*s;if(abs(h.x)<1.75){gX=h.x;vec3 r=vec3(d.x,-d.y,d.z);c=uFl*(rings(h.z,0.,1.5)*.6+.1)+look(h,r,.35)*.38+uKC*.035;gl_FragColor=vec4(c,1.);return;}}
+ vec3 r=look(p,d,.22);vec2 o=vec2(p.x,p.y-CY),e=d.xy;float a=dot(e,e)+1e-4,b=dot(o,e),q=dot(o,o)-RR*RR,s=min((-b+sqrt(max(0.,b*b-a*q)))/a,60.);vec3 h=p+d*s;float an=atan(h.y-CY,h.x)*RR;vec3 al=pal(h.z*.020+an*.030+uT*.010);gX=h.x;if(uDuo>.5)al=two(h.z*.35);
+ c=r*1.5+al*(rings(h.z,0.,.92)*1.1+fogC()*.13);c=air(c,s+3.);
  // two big soft lamps in front, like in a film studio
  float k1=smoothstep(.80,.93,dot(d,normalize(vec3(.75,.42,.62)))),k2=smoothstep(.84,.95,dot(d,normalize(vec3(-.85,.30,.52))));c+=uKC*(k1*1.5+k2*.45);c+=uKC*.25*smoothstep(.90,.97,d.y);c=mix(c,vec3(dot(c,vec3(.3,.55,.15))),.30);gl_FragColor=vec4(ok(c),1.);}`;
 return{LOOKS,make(){

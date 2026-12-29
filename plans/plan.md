@@ -18,13 +18,14 @@ You dress a character that looks like you, with clothes taken from your own phot
 ## Steps
 
 1. **Pick the game.** Done: Popularity Battles, with characters.
-2. **Playable app, version 5.** Done: [code/app](../code/app/index.html). Closet and calendar, a companion that talks, a fashion library, new places, more realistic people, a detailed world to walk and drive in, hashtag pages, and a test that nothing fills up the phone's memory. The other people are pretend.
+2. **Playable app, version 6.** Done: [code/app](../code/app/index.html). New look, real clothes, stores to walk into, your own room, your own cars, the real streets of Tel Aviv, a check for AI pictures, and the first two places where real people see each other. Most other people are still pretend.
 3. **Real accounts.** Real votes, comments and friends between real people. This is the biggest step, because until then everyone else is pretend.
 4. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 5. **Fix the fun.** Change the game until the answer is yes.
 6. **Safety and legal check.** Privacy, age limit, reporting, lawyer.
-7. **Small public launch.** One community at a fixed time, so the globe is not empty.
-8. **Phone app.** App Store and Google Play, once people keep coming back. Meta glasses and blocking screenshots on Android need this step.
+7. **The first real stores.** They bring their own photos, and a payment company handles the money.
+8. **Small public launch.** One community at a fixed time, so the globe is not empty.
+9. **Phone app.** App Store and Google Play, once people keep coming back. Meta glasses and blocking screenshots on Android need this step.
 
 ## Biggest risks
 

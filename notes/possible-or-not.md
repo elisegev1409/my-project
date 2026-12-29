@@ -2,7 +2,70 @@
 
 Answers to Elliot's questions. "In the app" means you can try it in the demo now.
 
-## Questions from 29 December 2026
+## Second list from 29 December 2026
+
+### Can the app tell if a photo, a video or a profile is AI?
+
+**Often, not always. Nobody in the world can do it always.** That is why the app checks four things, one after the other:
+
+| Step | What it finds | How long it takes |
+| --- | --- | --- |
+| 1. Marks in the file | Many AI programs write into the file that they made it | A few milliseconds |
+| 2. Traces | A small network looks for the pattern that picture generators leave between the dots. It runs on the phone itself, the photo goes nowhere. | About a second on our test computer, which has no graphics chip. A phone should be much faster. Not measured yet. |
+| 3. Flat or real | When you film, near things move more than far things. A picture on a screen or on paper moves as one flat piece. | A tenth of a second |
+| 4. A second look | AI looks at the picture for things that can't be real | A few seconds |
+
+**How good step 2 is alone, measured by us:**
+
+| Pictures | Refused | Refused or "not sure" |
+| --- | --- | --- |
+| 600 real photos | 1 (0.2%) | |
+| Pictures straight from ChatGPT | 64% | 80% |
+| A mixed collection from Google's AI | About 5% | |
+| AI pictures made smaller and saved again, the way chat apps do | Almost none | |
+
+So the safest way is to **film live instead of sending an old photo.** The app asks for that when it matters: your face, your room, your car, and clothes it isn't sure about. For the finished app we should also pay a company that does nothing else, because new AI programs appear every month.
+
+The network is called SAFE. It was made by researchers and is free to use, also for a business. ([SAFE](https://github.com/Ouxiang-Li/SAFE))
+
+### How do we know that clothes are yours, and not from a dressing room?
+
+1. **You show your room once,** live. From that the app remembers how it looks: colors, walls, floor.
+2. **New clothes are photographed there.** If the room behind them fits, they go into the closet.
+3. **If it doesn't fit, they wait.** Only you see them, they can't be posted and can't enter a theme. When you show them at home, they are free.
+4. **AI looks for a store:** price tags, a row of the same shirt, a dressing room.
+5. **The same photo twice** is noticed. In the finished app also when somebody else used it.
+6. **What you buy in the app is always yours.** It says Original.
+
+In our test, photos from the same room went in and most photos from another home were held back. The phone compares colors and light, so two rooms that look alike can be mixed up. That is why the AI looks too.
+
+Somebody can still take a shirt home and give it back the next day. No app can see that.
+
+### Buying clothes through us
+
+**Yes.** In the demo you pick a size, order and follow the parcel, but no money moves. For the real app we need three things: stores that connect their online shop, a payment company that handles the cards so we never see them, and rules for sending things back. We can earn a part of every sale.
+
+### Everybody sees everybody in the store
+
+**Yes, in the demo now.** Everyone who has the page open and walks into the same store sees the others, with what they try on, live. The same works on the road, for people who drive in the same city. When nobody else is there, pretend people walk around. For thousands of people at once we need our own server, and a limit for how many fit into one store.
+
+### Your room from a photo or a video
+
+**Yes, as a likeness.** The app takes over the colors of the walls, floor, bed and curtains, the kind of floor, the size of the bed, what is outside the window, and whether there are plants, pictures and a mirror. It does not copy the exact furniture. You can change everything by hand, or ask your companion.
+
+### Our own Waze
+
+**The driving works, the live part needs real drivers.** Tel Aviv has every real street, with one-way streets, speed limits, turns and a voice. What makes Waze strong is that millions of people send their speed and tell what they see. We start with that at zero.
+
+- **Real position:** a store app may ask for it. The demo can't, so there the trip is played.
+- **The name:** Waze belongs to Google. We need our own name before anyone else sees it.
+- **Looking at the phone while driving is dangerous.** The driving view only shows the way. No feed, no votes and no comments while the car moves.
+
+### Bikinis, only for close friends
+
+**No, and we should keep it that way.** The characters look real and can carry a real face. One bad friend would be enough to make a picture of someone who never wanted that. What is there: covered beachwear, and "Close friends only" for any outfit.
+
+## First list from 29 December 2026
 
 ### Is every piece of clothing online? Do we have a copy of every one?
 
@@ -23,12 +86,14 @@ A stripe or a print may not line up exactly at the side. For a perfect copy we w
 
 ### Cars on your page, up to two
 
+**Elliot said yes, and it is built.** This was the advice before:
+
 **Possible, and it fits as a background. But it is not what the app is about.** People vote on style, and a car shows money. That can make people without one feel smaller, which goes against "nobody is put down".
 
 - **Suggested:** cars are only a background on your page, never in a battle, and never worth points.
 - **How to know it is their car:** for newer cars the owner signs in to the car's own account and says yes, for example through [Smartcar](https://smartcar.com/docs/connect). The app then gets the [make, model and number of the car](https://smartcar.com/docs/api-reference/permissions.md). For other cars: a photo of the registration next to a live photo of the car.
 - **Never shown:** the license plate, and where the car is.
-- **Not built.** Waiting for Elliot's yes or no.
+- **How it is now:** you film the car live, walk around it once and do what the app asks, such as unlocking it so the lights flash. The other two ways can come later.
 
 ### Poses from fashion shows, and selling them
 
@@ -49,6 +114,8 @@ Suggested: the natural ones stay free, and special walks and turns cost coins.
 
 ### How do we know a photo is real, and not AI or a green screen?
 
+The newer answer, with our own numbers, is [further up](#can-the-app-tell-if-a-photo-a-video-or-a-profile-is-ai).
+
 No program can tell for sure from one picture. Meta's own detector [missed 55%](https://cybernews.com/ai-news/metas-ai-detector-misses-some-cropped-images/) of its AI pictures after they were cropped. So we use several checks together:
 
 1. **Live camera instead of an old photo,** with two small moves the app picks at random, such as "turn to the left". In the app now.
@@ -64,7 +131,7 @@ Clothes from your own closet are always allowed, because they were checked when 
 
 ### A map with every street and house
 
-**Yes, with a map service.** Now the water, main streets, shop streets and known buildings are where they really are, and the small streets and houses are a sketch. A map service such as Google Maps or Mapbox has the real streets and very many real buildings, for a price per visit.
+**Yes. Tel Aviv has it now:** 16,489 streets and paths, 26,954 houses in their real shape, parks and the coast, from [OpenStreetMap](https://www.openstreetmap.org/copyright), which is free to use when we name it. In the other 17 cities the water, main streets, shop streets and known buildings are right, and the small streets and houses are a sketch. For the whole world we need a map service, for a price per visit, or our own copy of OpenStreetMap on a server.
 
 ### "If I tell you in one command to build it, can you bring me an app right away?"
 
@@ -95,7 +162,7 @@ Clothes from your own closet are always allowed, because they were checked when 
 | Live video with Meta glasses | Yes, in a phone app | No | Meta lets phone apps receive video from its glasses. ([UploadVR](https://www.uploadvr.com/meta-wearables-device-access-toolkit-public-preview/), [Meta](https://developers.meta.com/wearables/faq/)) A web page can't do it, so this comes with the store app. |
 | Stop screenshots | Half | No | Android apps can block them. ([Android](https://developer.android.com/security/fraud-prevention/activities)) An iPhone app is only told after it happened. ([Apple forum](https://developer.apple.com/forums/thread/824922)) A web page can't block them, and another phone can always take a photo of the screen. |
 | A safe way to share outside the app | Yes | Yes | "Share outside" makes a picture of your own look only. The guard reads your words first. If you talk about someone else, it stays inside. |
-| Everyone as a light on the globe, and going into a city | Yes | Yes, with pretend people | 18 cities with the real coast, main streets and known buildings. Small streets and houses are a sketch. |
+| Everyone as a light on the globe, and going into a city | Yes | Yes, with pretend people | 18 cities. Tel Aviv with every real street and house, the others with the real coast, main streets and known buildings. |
 | Shops with logo, address, clothes, and a button to Google Maps or Waze | Yes | Yes, with pretend shops | 54 made-up shops on real streets. Everything from a shop is marked "Paid". |
 
 ## The scanner

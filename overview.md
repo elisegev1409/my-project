@@ -10,21 +10,25 @@ Think of TikTok, a dress-up game and the popularity battles from PUBG Mobile in 
 
 Films already showed it. *Nerve* is about a phone game that splits everyone into players and an audience. *Summer Wars* ends with strangers everywhere backing one girl in a single game. We want to make that real.
 
-You play it sitting down, in short visits. The thrill is the one people know from posting something and waiting for the reactions, but here you also win or lose, and your city rises with you. The clothes are real. The places around them are a bright, happy future.
+You play it sitting down, in short visits. The thrill is the one people know from posting something and waiting for the reactions, but here you also win or lose, and your city rises with you. The clothes are real, and so are the people: nothing made by AI is allowed. The places around them are a colorful, moving future.
 
 ## How it works
 
 The app has five tabs.
 
-1. **Feed: everyone's outfits.** One person fills the screen, in a place that fits them. Swipe up for the next. Turn the person around, like them, try their look on, or challenge them. Every week the whole world gets one **theme**, such as "One color, head to toe".
+1. **Feed: everyone's outfits.** One person fills the screen, walking or standing in a tunnel of light in their own colors. Swipe up for the next. Turn the person around, like them, try their look on, or challenge them. Every week the whole world gets one **theme**, such as "One color, head to toe".
 2. **Battle: the heart of the game.** Two people of the same rank come in, stand side by side, and the one with the most votes wins. **Every vote is a light** that lands on that person. The skill is getting people to vote: post stories, message your groups, or swap votes with someone.
-3. **World: the live globe.** The real Earth, with a light where people are. Press a city, or a hashtag such as #Tokyo, and you fly there. You see streets, houses, shops, people, and what is trending and who is battling. Double tap a spot and you walk or drive there inside the app. This is also where you climb: **city, country, continent, globe**.
-4. **Friends: your square.** Your friends' characters stand around together, talk, dance and cheer. Everyone has a house with a closet, and decides who may come in.
+3. **World: the live globe.** The real Earth, with a light where people are. Press a city, or a hashtag such as #Tokyo, and you fly there. You see streets, houses, shops, people, and what is trending and who is battling. This is also where you climb: **city, country, continent, globe**.
+   - **Walk into a store** with your character. You see everyone else who is in there, try real pieces on, and order them if the store ships. What you try on stays in the store.
+   - **Drive.** Pick a place and drive there in your own car, with directions, red lights and a voice. Other people who drive with the app see your car, and you see theirs.
+4. **Friends: your beach.** Your friends' characters walk around together, talk, dance and cheer. Everyone has a small house there, and decides who may come in.
 5. **Me: your character.** Everything about you:
    - **Closet.** Take a photo of every piece you own, all day if you like. The app cuts each one out and hangs it up. Then you mix outfits, or let the app do it.
    - **My days.** A calendar of what you wore every day, what people liked, and who may see it.
    - **Body and face.** 21 people to start from, with body shape, skin, hair and eyes you can change, and your own face from a photo.
    - **My light.** It gets richer with your rank, from a small spark to a crown, and new ones come every season.
+   - **My room.** Film your real room and the app builds it: walls, bed, floor, colors. When you say you're going to sleep, your character lies in that bed.
+   - **My cars.** Up to two. You show that a car is yours by filming it live. It stands behind you on your page, and it is the car you drive.
 
 **Your companion.** Someone who knows your closet and talks with you, out loud if you want: a bestie, a bro, a big sister, a coach, or whoever you describe. Ask "what do I wear to a wedding?" and it dresses you from the clothes you own.
 
@@ -32,7 +36,9 @@ The app has five tabs.
 
 **What you are doing.** "Going to play soccer", "On a date", "Sleeping". It floats above your head, and the place around you changes with it. If you sleep, people find you in bed in your pajamas.
 
-**Talking is different here too.** Comments hang on soft lines of light above a person. You swipe through them, and the ones people like come to the front. Hold one to translate it. A **guard** stops insults and shaming before anyone sees them.
+**Only real things.** Every photo and video is checked: marks in the file, traces that picture generators leave, whether the camera sees a real place or a screen, and a second look by AI. New clothes also have to be photographed in your own room, so nobody can borrow them from a dressing room.
+
+**Talking is different here too.** Comments hang on lines of light above a person's head. You swipe through them, and the ones people like come to the front. Hold one to translate it. A **guard** stops insults and shaming before anyone sees them.
 
 ## One day in the game
 
@@ -47,20 +53,24 @@ An example. Maya in Haifa takes a photo of her red jacket and hangs it in her cl
 
 ## What works today
 
-It is a working demo, version 5. All five tabs work, and you can really put your clothes and your face on the character.
+It is a working demo, version 6. All five tabs work, and you can really put your clothes, your face and your room into it.
 
-- The other people, votes, comments, shops, coins and numbers are pretend. The AI is real when the app is open inside Claude. There are no accounts yet, so two real people cannot battle each other.
+- **Real people can meet, in two places.** Everyone who has the demo open and walks into the same store, or drives in the same city, sees the others. It works in our test with two pages. It has not been tried between two real phones yet.
+- **The rest of the crowd is pretend:** the other players, votes, comments, shops, prices and numbers. There are no accounts yet, and no money moves when you order something.
+- **Tel Aviv is real:** all streets, almost 27,000 houses, parks and the beach. Most heights are an estimate, and colors, windows and trees are made up. In the other 17 cities the water, main streets and known buildings are right, and the small streets and houses are a sketch.
+- **Driving is a trip inside the app.** The finished app follows where you really are.
+- **The check for AI pictures helps, but it doesn't catch everything.** The numbers are in [what is possible](notes/possible-or-not.md).
 - The scanner copies colors, prints, logos and where each piece ends. A very different shape, such as a wide coat, keeps the shape of the body.
-- In the 18 cities the water, main streets, shop streets and known buildings are where they really are. The small streets and houses are a sketch.
 - A battle that lasts a day takes 50 seconds in the demo.
 
 ## What comes next
 
-1. Real accounts, so friends can battle, comment and meet in the square for real.
+1. Real accounts, so friends can battle, comment and vote for real.
 2. A test with 10 to 20 people. Do they open it again the next day without being asked?
-3. A safety and legal check, then a small launch.
-4. The App Store and Google Play.
+3. The first real stores, with their own photos and a payment company.
+4. A safety and legal check, then a small launch.
+5. The App Store and Google Play.
 
-**Still to decide:** cars on your page, selling extra poses, a song on every post, which [mini-games](plans/mini-games.md) and [other ideas](plans/ideas.md) to add, whether players may charge each other for votes, and how much shops pay. Votes would never be for sale.
+**Still to decide:** selling extra poses, a song on every post, a name for the driving part, which [mini-games](plans/mini-games.md) and [other ideas](plans/ideas.md) to add, whether players may charge each other for votes, and how much shops pay. Votes would never be for sale.
 
 More detail: [game design](plans/game-design.md), [plan](plans/plan.md), [what is possible](notes/possible-or-not.md), [decisions](notes/decisions.md).

@@ -16,5 +16,5 @@ const make=async(o={})=>{const cars=o.cars.slice(0,2),A=o.light||cars[0]?.g||'#2
   // a flat ring of light on the floor around it
   });
  const kc=lin(A).map(v=>v*.35+.65),s=SET.make({box:B,shell:sh,props:pr,soft:so,floor:fl,lights:L,key:{p:[-3.0,4.0,4.2],at:[.2,.6,-1.2],d:[-.45,.72,1.0],fov:64,c:[1,.96,.9],k:2.5,soft:.004,edge:1},c2:C2,ao:44,probe:[0,1.2,.8],fill:[1.9,1.85,1.8],amb:1.2,people:{d:[-.42,.62,.72],c:[2.4,2.28,2.12],s1:lin(A).map(v=>v*.8+.2),s2:lin(C2).map(v=>v*.7+.2)},coc:.18,spot:solo?[0,0,9]:[n>1?0:-.72,0,1.0],look:{dof:1.5,air:.03,glow:.06,exp:.56,sat:1.22,con:.40,vig:.28,lo:[.0,-.01,.07],hi:[.03,.01,-.01],beams:[]},shot:solo?(a=>({p:[1.2,1.35,6.1],a:[0,.62,-.6],f:a>1.1?34:52})):(a=>({p:[.10,1.45,5.9],a:[0,1.05,-1.0],f:a>1.2?36:46}))});
- s.spot=solo?[0,0,9]:[n>1?0:-.72,0,1.0];return s};
+ s.spot=solo?[0,0,9]:[n>1?0:-.72,0,1.0];s.quiet=1;return s};
 return{make,B}})();

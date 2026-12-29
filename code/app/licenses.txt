@@ -1,7 +1,7 @@
 What this app borrows, and under which terms
 ============================================
 
-THE 3D PEOPLE (folder people/, c*.js files not included)
+THE 3D PEOPLE (folder people/, files c*.js and r0.js not included)
 The 3D people, the photos on their clothes and some of their movements come from the Microsoft Rocketbox avatar library.
 https://github.com/microsoft/Microsoft-Rocketbox
 
@@ -43,16 +43,39 @@ https://github.com/vladmandic/human-models
 
 ---
 
+THE DETECTOR (m_real.js)
+The network that looks for traces of picture generators is SAFE, by Ouxiang Li and others ("Improving Synthetic Image Detection Towards Generalization: An Image Transformation Perspective", KDD 2025), Apache License 2.0. The numbers were packed smaller for the phone; the result is the same to three digits.
+https://github.com/Ouxiang-Li/SAFE  https://www.apache.org/licenses/LICENSE-2.0
+
+---
+
+THE CLOTHES (folder wear/)
+Photos of clothes from a sample store called Luma: Magento sample data, Copyright Magento, Inc., an Adobe company, Open Software License 3.0 / Academic Free License 3.0. The people in the photos and the background were cut away, only the clothes are left.
+https://github.com/magento/magento2-sample-data  https://opensource.org/license/osl-3-0-php
+Photos of clothes at home: Clothing dataset by Alexey Grigorev and many volunteers, public domain (CC0 1.0). The background was cut away.
+https://github.com/alexeygrigorev/clothing-dataset  https://creativecommons.org/publicdomain/zero/1.0/
+Names, prices and shops in the app are invented. The robe, gown, tunic, poncho, cloth, sash, turban, beads, sandals, bag, belt and folded fabric in the fashion library (garb.js) were made for this app.
+
+---
+
+THE CARS (car.js)
+Based on "Car Concept", Copyright 2023 Darmstadt Graphics Group GmbH, model and textures by Eric Chadwick, Creative Commons Attribution 4.0. From the glTF sample assets of the Khronos Group. Changed: fewer parts, new paint and lights, five body shapes, all logos left out.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept  https://creativecommons.org/licenses/by/4.0/
+
+---
+
 THE MAPS
+All city maps: (c) OpenStreetMap contributors, Open Database License 1.0. The shapes that come from OpenStreetMap stay under that license.
+https://www.openstreetmap.org/copyright  https://opendatacommons.org/licenses/odbl/1-0/
+- Tel Aviv (people/r0.js): every street, path, house, park and the coast, by way of the TLV QGIS project by ishusterman. The heights of well-known towers were entered by hand, all other heights are an estimate. Colors, windows, balconies, trees and shop fronts are made for this app.
+  https://github.com/ishusterman/TLV_QGIS_Project
+- The other cities (people/c1.js to c17.js): the coast, rivers and lakes, by way of the geo-maps package (MIT License, Copyright 2017 Simone Primarosa). The main streets, parks and known buildings were entered by hand. Small streets and houses are a sketch.
+
 Earth from space, the night lights and the mountains (places/earth*.webp): NASA, taken from the example pictures of the three-globe package (MIT License, Copyright 2019 Vasco Asturiano).
 https://visibleearth.nasa.gov  https://github.com/vasturiano/three-globe
 
 City sizes and positions (lights-world.js): GeoNames, Creative Commons Attribution 4.0, by way of the all-the-cities package (MIT License).
 https://www.geonames.org  https://creativecommons.org/licenses/by/4.0/
-
-The coast, rivers and lakes inside the cities (people/c0.js to c17.js): (c) OpenStreetMap contributors, Open Database License 1.0, by way of the geo-maps package (MIT License, Copyright 2017 Simone Primarosa).
-https://www.openstreetmap.org/copyright  https://opendatacommons.org/licenses/odbl/1-0/
-The water shapes stay under that license. The main streets, parks and known buildings were entered by hand for this app. Small streets and houses are a sketch.
 
 ---
 

@@ -2,6 +2,41 @@
 
 Newest first. Each entry has the date, what was decided, and why.
 
+## 2026-12-29, second list
+
+Elliot tried version 5 and said it looks cheap. Version 6 is the answer: the look was built new, and these parts were added.
+
+**Decided by Elliot**
+
+- **Clothes have to be yours.** Nobody may scan clothes in a dressing room and add them to their closet. You show your room first, and new clothes have to be photographed there.
+- **You can buy through us.** If a store ships, you order inside the app. What you buy is in your closet by itself, marked Original.
+- **You walk into stores with your character.** You try clothes on there, on the character only, and they stay in the store. Everyone in the store sees everyone else.
+- **Nothing made by AI is allowed:** no photos, videos or profiles. The app has its own detector.
+- **Your own room,** with a bed and a closet. It is made from your photo or video. When you go to sleep, your character lies in that bed.
+- **Cars are in, up to two.** You drive your own car on the map, and other people who drive with the app see it. For now he calls this part "Waze".
+- **"Close friends only"** as a choice for who sees something.
+- **The look:** much more real, much more detail, "I want to grab it". Detailed 3D, real materials, reflections, glow, color grading, light from the surroundings, particles and light beams.
+- **The background moves again,** like the wormhole in an early version, but better.
+- **Far more colors,** our own ones that people recognize.
+- **Real clothes** on the app, like on the website of a shop.
+- **The fire has to be real:** flashing, with sparks and movement.
+- **The comments above the head are back,** joined with the lines of version 5.
+- **People have to move like people,** not like robots.
+- **The map has to be realistic enough to use for driving,** with the real buildings.
+
+**Chosen by Claude. Elliot can change any of it**
+
+- **No bikinis, also not for close friends.** The characters can carry a real person's face, so a picture like that could be made of somebody who never agreed to it. A close friend can take a screenshot too. The covered beachwear is there, and "Close friends only" works for every outfit.
+- **The driving part is called "Drive".** Waze is Google's brand, so we can't use the name in public.
+- **Our colors:** a strong, bright blue, with orange, pink, aqua and yellow. No other big app has that mix. See [research](research.md).
+- **Tel Aviv is the first city with every real street and house.** The other 17 follow when we have the data or a map service.
+- **How the clothes check works:** see [what is possible](possible-or-not.md). Clothes that don't match your room are not lost. They wait, hidden, until you show them at home.
+- **A car needs a live video as proof.** The number plate is never shown to anybody. Your car is not visible in the first and last 300 meters of a trip.
+- **Friends meet at the beach of Tel Aviv** now, with small colored houses.
+- **The example clothes** are photos we are allowed to use in the demo. Real stores will bring their own.
+
+**No answer yet, so not built:** selling poses, and a song on every post.
+
 ## 2026-12-29
 
 Elliot tried version 4 and sent a long list. Version 5 is the answer to it.
@@ -46,10 +81,11 @@ Elliot tried version 4 and sent a long list. Version 5 is the answer to it.
 
 ## Still open
 
-- Cars on your page: yes or no?
+- A name for the driving part, instead of Waze.
 - Selling extra poses: yes or no?
 - A song on every post: yes or no?
-- Real street data for all small streets: a map service, or allowing one map site for Claude.
+- The real streets of the other 17 cities: a map service, or allowing one map site for Claude.
+- Do people also have to show their room before they post, or only for clothes?
 - Ideas 7 to 10, and which [mini-games](../plans/mini-games.md) to build.
 - How shops pay, and how much.
 - How players get coins: by winning, with real money, or both. In the demo it is only winning.

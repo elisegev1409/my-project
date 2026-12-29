@@ -17,13 +17,12 @@ Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 t
 
 ## His ideas from 29 December, in the app
 
-Closet, calendar, companion, fashion library, richer lights by rank, promotion for shops and creators, tapping someone's light to help in a battle, walking and driving there, hashtag pages, What I'm doing, trending, comment walls, translating, and Light trail. How they work is in the [game design](game-design.md).
+Closet, calendar, companion, fashion library, richer lights by rank, promotion for shops and creators, tapping someone's light to help in a battle, walking and driving there, hashtag pages, What I'm doing, trending, comment walls, translating, and Light trail. Since version 6 also: stores you walk into, buying, your own room, your own cars, the check for AI pictures, the check that clothes are yours, and Close friends only. How they work is in the [game design](game-design.md).
 
 ## Waiting for a yes or no
 
 | Idea | Claude's advice |
 | --- | --- |
-| **Cars on your page**, up to two | Only as a background on your page. Never in a battle and never worth points, because people vote on style and not on money. The owner proves it by signing in to the car's account, or with a photo of the registration. |
 | **Selling extra poses** | Yes. The natural ones stay free, special walks and turns cost coins. We make them ourselves. |
 | **A song on every post** | Yes, once we have a company that rents out licensed songs. Until then with the songs made for this app. |
 
