@@ -1,0 +1,16 @@
+// two phones in one room: a stand-in for the room service that connects two pages, to test the store and the road
+import {open} from './open.mjs';import {execSync} from 'child_process';
+const init=`window.__peer=Math.random().toString(36).slice(2,10);window.__P={};window.__h=[];const peers=()=>Object.entries(__P).map(([k,v])=>({peer:k,presence:v,kind:'viewer',sameTab:k==__peer,isMe:false,by:null,guest:false,updatedAt:Date.now()})),fire=()=>{const p=peers();for(const h of __h)h({peers:p,joined:[],left:[],updated:[]})};window.claude={use:async n=>n!='room'?null:{peers,connected:()=>true,presence:async o=>{const m={...(__P[__peer]||{})};for(const k in o)if(o[k]===null)delete m[k];else m[k]=o[k];__P[__peer]=m;window.__out?.(__peer,JSON.stringify(m));fire()},onPeers:h=>{__h.push(h);setTimeout(fire,5);return()=>{window.__h=__h.filter(x=>x!=h)}}}};window.__in=(peer,j)=>{__P[peer]=JSON.parse(j);fire()}`;
+const A=await open(412,849,{dpr:1,long:900,init}),B=await open(412,849,{dpr:1,long:900,init});let nm=0;
+for(const[me,other]of[[A,B],[B,A]])await me.exposeFunction('__out',(p,j)=>{nm++;other.ev(([p,j])=>window.__in(p,j),[p,j]).catch(()=>0)});
+await A.w(2500);await A.ev(()=>{S.name='Elliot';S.seen.f=1;$('hint').hidden=true});await B.ev(()=>{S.name='Akiva';S.seen.f=1;S.light='#19d3c5';$('hint').hidden=true;S.body=15});
+await Promise.all([A,B].map(p=>p.ev(()=>{show('world');return new Promise(r=>setTimeout(()=>{storePage(SHOPS[0]);r()},1500))})));await A.w(16000);
+console.log('store A',await A.ev(()=>[$('st-c')?.textContent,CROWD.p.map(x=>x.id).join()]),'B',await B.ev(()=>[$('st-c')?.textContent,CROWD.p.map(x=>x.id).join()]));
+await B.ev(()=>{const r=rackOf(ST.s)[1];ST.sel=1;storeWear(r,1);storeGo(.5,1.2);storeTell();CROWD.say('me','Hi from my phone');ST.say='Hi from my phone';storeTell()});await A.w(5000);
+for(const[p,n]of[[A,'ra'],[B,'rb']]){await p.ev(()=>{FILM.qual=2;STAGE.q=1;STAGE.thrift=0;const e=STAGE.el;STAGE.size(e.clientWidth,e.clientHeight);for(let i=0;i<12;i++)STAGE.step(.05,i<11)});await p.pic(n)}
+console.log('messages',nm);nm=0;
+if(process.argv[2]!='store'){for(const p of[A,B])await p.ev(()=>{endSub(1);S.cars=[{id:'x',n:'My car',t:S.name=='Elliot'?'sport':'suv',c:S.name=='Elliot'?'#ff3a1f':'#19d3c5',c2:'#111418',f:'metal',ok:1}];S.car='x';S.drv={see:1,voice:0,view:'behind'};WGO={ci:0,pan:'now'};show('world')});await A.w(26000);
+const st=async p=>p.ev(async()=>{const r=W3.route(-520,520,1130,60,true);NAV=null;await goThere({x:1130,y:60,name:'Azrieli towers'},true,r);return Math.round(r.L)});console.log('way',await st(A),await st(B));await A.ev(()=>W3.jump(520));await B.ev(()=>W3.jump(548));await A.w(9000);
+console.log('road A',await A.ev(()=>[roadC,ROAD.on,JSON.stringify(W3.myCar),[...document.querySelectorAll('.wl.real')].map(e=>e.textContent).join()]),'B',await B.ev(()=>[JSON.stringify(W3.myCar),[...document.querySelectorAll('.wl.real')].map(e=>e.textContent).join()]),'messages',nm);
+for(const[p,n]of[[A,'rc'],[B,'rd']]){await p.ev(()=>{FILM.qual=2;STAGE.q=1;STAGE.thrift=0;const e=STAGE.el;STAGE.size(e.clientWidth,e.clientHeight);for(let i=0;i<4;i++)STAGE.step(.05,i<3)});await p.pic(n)}}
+console.log(A.errs.length+B.errs.length,'errors');await A.shut();await B.shut();

@@ -1,0 +1,18 @@
+<!DOCTYPE html><meta charset=utf-8><style>html,body{margin:0;height:100%;background:#222}#b{position:absolute;inset:0;overflow:hidden}</style><div id=b></div>
+<script src=three-bundle.js></script><script src=data.js></script><script src=meta.js></script><script src=places.js></script><script src=stage.js></script><script src=film.js></script><script src=fx.js></script><script src=marks.js></script><script src=city3.js></script><script src=car.js></script><script src=cars.js></script>
+<script>
+window.go=(async()=>{const b=document.getElementById('b');STAGE.init();STAGE.attach(b);STAGE.q=devicePixelRatio;STAGE.size(b.clientWidth*STAGE.q,b.clientHeight*STAGE.q);return 1})();
+window.city=async(i,hour)=>{window.CC=await CITY3.make(i,{hour});return CC.want.length};
+// x,y: east/north meters of what you look at. d: how far. p: angle down, yaw: where from
+window.look=(x,y,d,p,yaw,h=0,fov=38)=>{const f={x,z:-y},c=CC.cam,W=STAGE.W,H=STAGE.H;c.fov=fov;c.aspect=W/H;c.near=Math.max(.3,d*.02);c.far=Math.max(9000,d*4+9000);const xz=Math.cos(p)*d;c.position.set(f.x+Math.sin(yaw)*xz,h+Math.sin(p)*d,f.z+Math.cos(yaw)*xz);c.lookAt(f.x,h,f.z);c.updateProjectionMatrix();c.updateMatrixWorld(true);CC.F=f;CC.dd=d};
+// stand on the way from one place to another: s meters after the start, looking along the street
+window.way=(x0,y0,x1,y1,car=true)=>{window.RR=CC.route(x0,y0,x1,y1,car);return RR&&[Math.round(RR.L),Math.round(RR.time),RR.n0,JSON.stringify(RR.S.slice(0,12).map(q=>[Math.round(q.s),q.k,q.n]))]};
+window.onway=(s,back=7,h=2.6,ah=14,fov=58,side=-1.6)=>{const R=RR,at=s=>{s=Math.max(0,Math.min(R.L-.1,s));let i=0;while(i<R.D.length-2&&R.D[i+1]<s)i++;const a=R.P[i],b=R.P[i+1],l=R.D[i+1]-R.D[i]||1,u=(s-R.D[i])/l,dx=(b[0]-a[0])/l,dy=(b[1]-a[1])/l,o=-side;return{x:a[0]+(b[0]-a[0])*u+dy*o,y:a[1]+(b[1]-a[1])*u-dx*o,dx,dy,i}};const a=at(s),b=at(s+ah),c=CC.cam;c.fov=fov;c.aspect=STAGE.W/STAGE.H;c.near=.3;c.far=9000;c.position.set(a.x-a.dx*back,h,-a.y+a.dy*back);c.lookAt(b.x,h*.55,-b.y);c.updateProjectionMatrix();c.updateMatrixWorld(true);CC.F={x:a.x,z:-a.y};CC.dd=24;return[a.x|0,a.y|0,R.name(a.i),R.cls(a.i),R.one(a.i)]};
+window.shoot=(ms=60000)=>{const t0=performance.now();CC.work(CC.F.x,CC.F.z,ms);const t1=performance.now();CC.view(CC.F,CC.dd,.016);CC.fresh=0;CC.draw(STAGE.R,STAGE.W,STAGE.H,CC.F);return[Math.round(t1-t0),Math.round(performance.now()-t1),CC.ti.size,JSON.stringify(STAGE.R.info.render),JSON.stringify(STAGE.R.info.memory)]};
+</script>
+<script>
+// my car at s meters on the way
+window.mycar=async(s,o={})=>{window.S={light:'#2a5bff'};if(window.MC)MC.free();const c=window.MC=await CARS.own(CC,o);const R=RR;let i=0;while(i<R.D.length-2&&R.D[i+1]<s)i++;const a=R.P[i],b=R.P[i+1],l=Math.hypot(b[0]-a[0],b[1]-a[1])||1,u=(s-R.D[i])/l,dx=(b[0]-a[0])/l,dy=(b[1]-a[1])/l,of=o.of??1.6,x=a[0]+(b[0]-a[0])*u+dy*of,y=a[1]+(b[1]-a[1])*u-dx*of;c.at(x,-y,Math.atan2(dx,-dy));c.drive(.1,o.v??9,o.st??0,o.br??0,o.bl??0);c.at(x,-y,Math.atan2(dx,-dy));window.CP={x,y,yaw:Math.atan2(dx,-dy)};return[x|0,y|0]};
+// look at the car from any side
+window.around=(yaw,p=.18,d=6,fov=40,h=.6)=>look(CP.x,CP.y,d,p,CP.yaw+yaw,h,fov);
+</script>

@@ -99,7 +99,12 @@ const LOST=[];STAGE.onlost=()=>{const wl=tab=='world'&&W3.ci>=0?{ci:W3.ci,pan:WM
 document.addEventListener('contextmenu',e=>{if(e.target.closest('.card,.stagebox'))e.preventDefault()});
 // people who have this page open right now, together in one place (a store, a city). nothing is stored, and without it everything still works
 const roomNS=(()=>{let p;return()=>p??=(async()=>{try{return await window.claude?.use?.('room')||null}catch{return null}})()})();
-const liveRoom=()=>{let ch=null,tk=0,off=null,last='',tm=0,to=0,want=null;const flush=()=>{to=0;if(!ch||!want)return;const j=JSON.stringify(want);if(j==last)return;last=j;tm=performance.now();ch.presence(want).catch(()=>0)};
-return{async join(name,f){this.leave();const k=tk,n=await roomNS();if(!n||k!=tk)return false;try{const c=await n.join(name.toLowerCase().replace(/[^a-z0-9_.-]/g,'-').slice(0,40));if(k!=tk){c.leave().catch(()=>0);return false}ch=c;off=c.onPeers(({peers})=>{if(k==tk)f(peers.filter(p=>!p.sameTab&&p.kind=='viewer'))},()=>{if(k==tk)ch=null});flush();return true}catch{return false}},
-send(o,ms=160){want=o;if(!ch)return;const w=tm+ms-performance.now();if(w<=0)flush();else to||=setTimeout(flush,w)},
-leave(){tk++;clearTimeout(to);to=0;want=null;last='';try{off?.()}catch{}off=null;try{ch?.leave()?.catch?.(()=>0)}catch{}ch=null},get on(){return!!ch}}};
+// everybody shares one room. each page says where it is ("store-s0", "road-0") and sees only who is at the same place.
+// a page can be in two places at once (a store inside a city): the last one counts, and the other one comes back after it
+const liveRoom=(()=>{const act=[];let ns=null,last='',tm=0,to=0;const top=()=>act.at(-1),
+tell=()=>{const t=top();if(!t||!ns)return;let l=[];try{l=ns.peers()}catch{}t.f(l.filter(p=>!p.sameTab&&p.kind=='viewer'&&p.presence?.at==t.at).map(p=>({peer:p.peer,presence:p.presence.d||{}})))},
+flush=()=>{to=0;if(!ns)return;const t=top(),m=t?{at:t.at,d:t.want||{}}:{at:null,d:null},j=JSON.stringify(m);if(j==last)return;last=j;tm=performance.now();ns.presence(m).catch(()=>0)},
+soon=ms=>{if(!ns)return;const w=tm+ms-performance.now();if(w<=0){clearTimeout(to);flush()}else to||=setTimeout(flush,w)},
+open=async()=>{const n=await roomNS();if(!n)return false;if(!ns){ns=n;last='';n.onPeers(tell,()=>{ns=null})}return true};
+return()=>{const me={at:'',f:null,want:null,async join(name,f){me.leave();me.at=name.toLowerCase().slice(0,40);me.f=f;me.want=null;act.push(me);const ok=await open().catch(()=>false);if(!ok||!act.includes(me))return false;flush();tell();return true},
+send(o,ms=160){me.want=o;if(top()==me)soon(ms)},leave(){const i=act.indexOf(me);if(i<0)return;act.splice(i,1);me.want=null;clearTimeout(to);flush();tell()},get on(){return!!ns&&top()==me}};return me}})();

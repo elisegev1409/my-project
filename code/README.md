@@ -51,12 +51,14 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `pictures-kept.mjs`, `memory-per-part.mjs`, `memory-inside.mjs` | Which part uses memory, and what is it made of? |
 | `no-3d.mjs`, `no-3d-new-places.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
+| `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
+| `driving.mjs` | Does the car stop at a red light? With pictures from all four cameras |
 | `real-or-ai.mjs 30 folder` | How many pictures in a folder does the detector refuse? |
 | `tab-speed.mjs`, `city-speed.mjs`, `sharpness.mjs` | How fast is it on a weak machine, and does it help itself? |
 | `ai-and-voice.mjs` | Do the companion, the voice, the guard and translating work, with stand-ins for the AI? |
 | `scans.mjs`, `scans-closet.mjs` | Do photos end up in the closet and on the body? |
 | `strict-rules.mjs` | Does it work under the strict rules of the hosted page? Start `strict-rules.py` first. |
-| `screens.mjs`, `city-pictures.mjs` | Pictures of any screen or any spot in a city, to look at |
+| `screens.mjs`, `any-screen.mjs`, `wide-screen.mjs`, `city-pictures.mjs` | Pictures of any screen or any spot in a city, to look at. For `city-pictures.mjs`, copy `city.html` into `app` as `c.html` first |
 
 ## The tools
 
