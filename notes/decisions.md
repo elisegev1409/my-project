@@ -11,6 +11,10 @@ These are decided, but **not built until he says so.**
 | 29 December 2026 | **Style storms** | Through the feed: somebody posts an outfit, others press "Wear it too" and post themselves in it, and with enough people it becomes a storm on the globe. **A similar outfit is enough.** The full plan: [world ideas](../plans/world-ideas.md#style-storms-through-the-feed) |
 | 29 December 2026 | **World tour** | You collect a stamp of every city you beat somebody from. **Only a small side thing, without much effect on the app.** The plan: [world ideas](../plans/world-ideas.md#world-tour-a-small-side-thing) |
 
+## 2026-12-29, 23:36: what else can make it exciting?
+
+Elliot asked for hardcore ideas that bring people in and keep them, in a good way. **Seven ideas are waiting for his yes or no:** [hook ideas](../plans/hook-ideas.md). Claude would start with Three rounds and the battle film. Elliot now reviews version 7 and will say what to change.
+
 ## 2026-12-29, late evening: maybe no driving app
 
 Elliot is thinking about dropping the idea of our own Waze, and asked what else the world could be. **Nothing is decided, and nothing in the app was changed.**

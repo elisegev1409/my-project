@@ -9,6 +9,7 @@ You dress a character that looks like you, with clothes taken from your own phot
 - **The design we are working on: [Popularity Battles](game-design.md)**
 - **Our own driving app, better than Waze: [what we need](our-own-map.md)** (on hold)
 - **What the world can be instead: [world ideas](world-ideas.md)**
+- **What makes people come, stay and tell others: [hook ideas](hook-ideas.md)**
 - New ideas and the answers: [ideas](ideas.md)
 - Small games to choose from: [mini-games](mini-games.md)
 - What is possible and what is not: [answers](../notes/possible-or-not.md)

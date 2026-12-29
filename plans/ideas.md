@@ -63,6 +63,8 @@ Elliot's idea: two people are matched, a countdown 3, 2, 1, both run for 30 minu
 
 **What does fit:** sport as style. #Running outfit already has its own page, "Going for a run" is something you can show above your head, and Light trail counts steps without a race. If people ask for more after the launch, a small friendly run between two friends, without points for the ranking, is easy to add. Your idea is kept here, so nothing is lost.
 
+**Ideas 28 to 34 are the newest: what makes people come, stay and tell others:** [hook ideas](hook-ideas.md).
+
 **Ideas 19 to 27 are about the world and the globe:** [what the world can be without the driving app](world-ideas.md).
 
 Mini-games have [their own page](mini-games.md). Ideas for talking to each other are in [communication ideas](communication-ideas.md).
