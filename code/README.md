@@ -52,6 +52,7 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `no-3d.mjs`, `no-3d-new-places.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
 | `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
+| `from-the-old-version.mjs` | Does somebody who used version 5 find everything again in version 6? Needs version 5 on port 8124 |
 | `driving.mjs` | Does the car stop at a red light? With pictures from all four cameras |
 | `real-or-ai.mjs 30 folder` | How many pictures in a folder does the detector refuse? |
 | `tab-speed.mjs`, `city-speed.mjs`, `sharpness.mjs` | How fast is it on a weak machine, and does it help itself? |
