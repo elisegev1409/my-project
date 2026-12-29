@@ -5,7 +5,7 @@ def hexc(h):
     c=[int(h[i:i+2],16)/255 for i in(1,3,5)];return [x**2.2 for x in c]
 def load(name):
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    bpy.ops.import_scene.fbx(filepath=f'{R}Avatars/Adults/{name}/Export/{name}.fbx')
+    bpy.ops.import_scene.fbx(filepath=sorted(f for f in glob.glob(f'{R}Avatars/Adults/{name}/Export/*.fbx') if 'facial' not in f.lower())[0])
     arm=[o for o in bpy.data.objects if o.type=='ARMATURE'][0];me=[o for o in bpy.data.objects if o.type=='MESH']
     T=f'{R}Avatars/Adults/{name}/Textures/'
     for m in {s for o in me for s in o.data.materials}:

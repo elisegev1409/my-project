@@ -65,3 +65,22 @@ This is general information, not legal advice. Get a lawyer to check before a pu
 - **Israel:** a stricter privacy law took effect on 14 August 2025. ([Library of Congress](https://www.loc.gov/item/global-legal-monitor/2025-11-17/israel-amendment-to-privacy-protection-law-goes-into-effect/)) Some location data counts as highly sensitive, and minors generally need a parent's consent. ([Chambers](https://chambers.com/practice-guides/guides/data-protection-privacy-2026/israel/law-and-practice))
 - **Other countries:** a worldwide game also has to follow the rules where its players live, such as the EU's GDPR.
 - **Apple:** apps where users post content need filtering, reporting and blocking. ([Apple](https://developer.apple.com/app-store/review/guidelines/))
+
+## Added on 29 December 2026
+
+The answers built on these are in [what is possible](possible-or-not.md).
+
+| Subject | Fact | Source |
+| --- | --- | --- |
+| Clothes online | Google lists more than 50 billion products, and can show billions of clothes on a person's own photo. | [Google](https://blog.google/products-and-platforms/products/shopping/google-shopping-ai-mode-virtual-try-on-update/), [Digital Commerce 360](https://www.digitalcommerce360.com/?p=1341977) |
+| Spotify | Not allowed inside games. Plays only for Premium users. New apps get five users until Spotify approves more. | [rules](https://developer.spotify.com/policy/complying/), [policy](https://developer.spotify.com/partner/documentation/policy), [TechCrunch](https://techcrunch.com/2026/02/06/spotify-changes-developer-mode-api-to-require-premium-accounts-limits-test-users/) |
+| YouTube | The player must be at least 200 by 200 pixels. An app that played it in the background was rejected by Google Play. | [YouTube](https://developers.google.com/youtube/terms/required-minimum-functionality), [example](https://issues.apache.org/jira/browse/CB-11935) |
+| A song on a post | Feed.fm offers short pieces of songs from major labels for social apps. Warner Music was the first partner. | [Feed Clips](https://www.feed.fm/clips), [Social Media Today](https://www.socialmediatoday.com/press-release/20251114-warner-music-group-and-feedfm-partner-to-bring-premium-music-clips-to-apps) |
+| Poses | A single pose is not protected. A two-second piece of a dance may be. That case ended in a settlement in 2024. | [Nova Southeastern](https://copyright.nova.edu/dance), [Bloomberg Law](https://news.bloomberglaw.com/us-law-week/revived-fornite-suit-could-spawn-rare-choreography-copyright-law), [Justia](https://news.justia.com/choreographer-settles-copyright-lawsuit-concerning-fortnite-dance-emote) |
+| Cars | The owner picks the brand, signs in and agrees. The app can then read make, model, year and the car's number. | [Smartcar](https://smartcar.com/docs/connect), [permissions](https://smartcar.com/docs/api-reference/permissions.md) |
+| Real or AI photo | Meta's detector missed 55% of 40 AI pictures after cropping. | [Cybernews on a Reuters test](https://cybernews.com/ai-news/metas-ai-detector-misses-some-cropped-images/) |
+| Real person | A short selfie video can be checked for printed photos, screens, masks and deepfakes. | [Amazon](https://aws.amazon.com/rekognition/face-liveness/) |
+| Google Play | New personal accounts need a closed test with 12 people for 14 days. | [Google](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en) |
+| Building the real app | Claude Code can write one app for iPhone and Android. | [MobiLoud](https://www.mobiloud.com/blog/how-to-build-a-mobile-app-with-claude/), [Expo](https://expo.dev/articles/building-with-ai-agents/build-mobile-app-with-ai-coding-agents) |
+
+Where the pictures and maps in the app come from is in the [licenses](../code/app/licenses.txt).

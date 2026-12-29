@@ -1,0 +1,5 @@
+// how the city behaves on a machine without a graphics chip, in real time and at full size: frames per second, thrift, and how long a tap takes
+import {open} from './open.mjs';const p=await open(412,849,{dpr:+process.argv[2]||2});await p.w(3000);
+await p.ev(()=>{window.F=0;const s=STAGE.step;STAGE._c=0;let r=STAGE.render;window.fc=()=>STAGE.R.info.render.frame;show('world')});await p.w(3000);await p.ev(()=>{goCity(6)});
+let f0=0;for(let i=0;i<12;i++){await p.w(3500);const a=await p.ev(()=>[W3.mode,fc(),STAGE.q.toFixed(2),STAGE.thrift,STAGE.R.info.render.triangles]);const t=Date.now();await p.ev(k=>{window._tap=0;const b=document.querySelector(`#w-tabs [data-wp=${k}]`);b.addEventListener('click',()=>window._tap=1,{once:true})},i%2?'now':'shops');const box=await p.locator(`#w-tabs [data-wp=${i%2?'now':'shops'}]`).boundingBox();await p.touchscreen.tap(box.x+20,box.y+15);while(!await p.ev(()=>window._tap)&&Date.now()-t<20000)await p.w(20);console.log(i,a.join(' '),'fps',((a[1]-f0)/3.5).toFixed(1),'tap answered after',Date.now()-t,'ms');f0=a[1]}
+await p.pic('a_thrift');console.log(p.errs.length,'errors');await p.shut();

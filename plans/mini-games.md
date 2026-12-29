@@ -1,6 +1,6 @@
 # Mini-games: ideas
 
-Elliot asked for these on 28 December 2026. **None of them is in the app.** He picks first.
+Elliot asked for these on 28 December 2026. **None of the five below is in the app.** He picks first. One game that is in the app since 29 December is his own: "Follow me" became Light trail, see the [game design](game-design.md).
 
 All of them are short, played sitting down, and use what the app already has.
 

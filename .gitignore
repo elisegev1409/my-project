@@ -1,0 +1,4 @@
+node_modules/
+code/tests/pictures/
+code/tests/dump_*.json
+__pycache__/

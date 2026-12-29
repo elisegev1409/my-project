@@ -18,7 +18,7 @@ You dress a character that looks like you, with clothes taken from your own phot
 ## Steps
 
 1. **Pick the game.** Done: Popularity Battles, with characters.
-2. **Playable app, version 4.** Done: [code/app](../code/app/index.html). Real clothes and faces from photos, comments as lines of light with a guard, page themes with songs, live globe with cities and shops, friends' square, four leagues and Your 30. The other people are pretend.
+2. **Playable app, version 5.** Done: [code/app](../code/app/index.html). Closet and calendar, a companion that talks, a fashion library, new places, more realistic people, a detailed world to walk and drive in, hashtag pages, and a test that nothing fills up the phone's memory. The other people are pretend.
 3. **Real accounts.** Real votes, comments and friends between real people. This is the biggest step, because until then everyone else is pretend.
 4. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 5. **Fix the fun.** Change the game until the answer is yes.

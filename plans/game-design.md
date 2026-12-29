@@ -1,6 +1,6 @@
 # Game design: Popularity Battles
 
-This is the main design now. Numbers marked * are starting guesses to test with real players.
+This is the main design now, updated on 29 December 2026. Numbers marked * are starting guesses to test with real players.
 
 ## In one sentence
 
@@ -19,10 +19,12 @@ Dress a character that looks like you, get matched against someone of your rank 
 - Seasons that last a couple of months, then restart.
 - **A swipe feed of outfits**, like TikTok and Instagram. Likes there add to your popularity.
 - **A calendar.** Tap a day to see what you wore, the likes, how the battle went, and which styles people like most.
-- **Realistic characters**, as real as possible. No cartoons.
-- **The look:** strips of light in every color. Futuristic, colorful, fast and swipeable. Every page has its own moving background, not only black.
+- **Realistic characters**, as real as possible, that everyone can adjust to look like themselves. No cartoons.
+- **The look:** a bright, happy future. Real-looking places with light and color, calm and steady behind the person, so you see the clothes. Not black, not space, nothing flying in your face.
 - **Real clothes.** Everyone wears what they really wear. The futuristic part is how you come in.
 - **Friendly to every culture**, and nobody may be put down for who they are.
+- **A closet with your own clothes**, and a companion who dresses you from it and talks with you.
+- **A very detailed world** you can fly into, walk through and drive through.
 - **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
 - **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups to help each other. Stories grow out of that inside the app.
 - **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. See [Snipes](#snipes).
@@ -66,20 +68,27 @@ The app writes a headline from what really happened, and makes it a card to shar
 
 ## The feed
 
-- One outfit fills the screen. Swipe up for the next, double tap to like. Hold the person and move sideways to see the back.
-- **Battle** challenges that person. **Try on** puts their look on your character. **Say** writes a comment.
-- **City and style names are hashtags.** Press Bangkok to see what people wear there, or Minimal to see that style.
-- **Where is it from?** People can say where they got a piece, and others can ask.
-- Shops can pay to appear in the feed of their kind of clothes, near you. These are always marked "Paid".
-- Likes and battle votes both make you more popular, and each has its own ranking.
-- The feed is made of rounds that end, not an endless scroll.
+- One person fills the screen, in a place that fits them. Swipe up for the next. Hold and move sideways to see the back.
+- Four lists: For you, Theme, Trending, Near.
+- **Like, Say, Battle, Try on.** Press the line with the clothes to see where they are from, or to ask.
+- Shops can appear between the posts, and people who asked for help with their look.
+- When you have seen everything new, it says so. After that it starts again in a new order.
+
+## Hashtags, trending and walls
+
+- **A city or country** flies you to the globe and into the city. A panel shows what is trending there, the top battles, the best outfits and the news.
+- **Everything else** opens its own page: how many people wear it, the best outfits, live battles, shops and comments.
+- **Exact hashtags.** #Sport splits into #Soccer outfit, #Basketball outfit, #Rugby outfit and more.
+- **Trending** shows what grows right now, for the globe, a continent or your city.
+- **Walls** are places where people talk all the time. Every city, every country, the globe and every hashtag has one.
 
 ## Comments: the hive
 
-- Every comment hangs on its own line of light above the person. Swipe to go over and under.
+- Every comment hangs on its own soft line of light above the person. Swipe to go over and under.
 - Likes pull a comment to the front, dislikes push it back.
 - They are above outfits, battles, pages and live videos.
-- **The guard** reads every comment first. Insults, threats, shaming and private details burn away before anyone sees them. How it works: [what is possible](../notes/possible-or-not.md).
+- **Hold a comment** to translate it into your language and back, answer it, hide it or report it.
+- **The guard** reads every comment first. Insults, threats, shaming and private details are stopped before anyone sees them. How it works: [what is possible](../notes/possible-or-not.md).
 
 ## Theme of the week
 
@@ -118,12 +127,32 @@ On your page it takes ten seconds. You appear as a hologram, and people still se
 
 The last four can never be bought. Coins buy looks and arrivals only, never votes.
 
-## The AI stylist
+## Your companion
 
-- You ask in your own words, and it picks real clothes, puts them on your character and says what to look for in a shop.
-- It also designs your light show and picks a song.
-- It knows your city, the theme of the week, your next opponent, and what you wrote about your culture.
-- It uses real AI inside Claude. In the finished app we would connect our own AI service, which costs money per use.
+- A person you talk to, not a button that says AI. Out loud or typed.
+- **You choose who it is:** Bestie, Bro, Big sister, Coach, Calm friend, or in your own words. With a girl's or a boy's voice, a face and a name.
+- **It listens.** The moment you start talking, it stops and hears you out.
+- **It knows your closet** and dresses you only from what you own. It also knows the theme of the week and who you battle next.
+- It never says anything about your body, skin, age, religion or gender.
+- In the finished app we connect our own AI and voice service, which costs money for every minute.
+
+## Friends: your square
+
+- A bright square where the characters of your friends stand together. You can clap, cheer, spin, dance and show your outfit, and do it together.
+- **Who's where:** the area or the street, if that friend allows it. Never a house.
+- **Talk,** and **meet up:** pick a place, a time and what to wear.
+- Everyone has a house with a closet. Inside you see what they wore this week, and their clothes. They decide who may come in.
+
+## What I'm doing
+
+- 17 choices, such as "Going to play soccer", "On a date" or "Getting coffee". It floats above your head, and the place around you changes with it.
+- **Sleeping:** people who open your page find you asleep in bed, in your pajamas.
+
+## Light trail (was: Follow me)
+
+- Your light draws a line through the city while you walk, and your character walks too.
+- Every 500 steps drop a spark, and sparks open new trails*. Friends see each other's steps.
+- The first and last 300 meters are never shown. Off means nothing is counted.
 
 ## Friends: your square
 
@@ -131,17 +160,43 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - Everyone has a house with a closet. Inside you see what they wore this week, last week, and their collections.
 - You decide who may open yours: everyone, friends, besties or nobody.
 
-## The calendar
+## Closet and days
 
-- Every day shows the outfit you wore, or several.
-- Tap a day: likes, battle result, and wear it again.
-- It works out what people like on you: which style, which color, and whether the likes come from your city, your country or the world.
+- **Scan all day.** One piece, a pile, or a photo of yourself. The app cuts every piece out, names it and hangs it up.
+- **Mix an outfit** from what you own. Save it, and it hangs in the closet too.
+- **My days** is a calendar of what you wore: by month, by year, and what people like on you.
+- **Who sees it** is up to you: everyone, friends, best friends or nobody. For the closet, for the days, and how far back. Single pieces and single days can be hidden.
+- **At the top of the globe** the outfits stay visible to everyone. The face, the place and the closet can still be hidden. Without a face the character becomes a mannequin.
+
+## Dress me
+
+- You sign up and say what you need, such as "a first date".
+- People dress a copy of your character. The idea goes to your private box. Nobody else sees it.
+- You say yes or no, and see where to buy each piece. Your public character only wears it after you scanned the real clothes.
+- Whoever helped gets thanked. A no is never shown as a no.
+
+## The fashion library
+
+- 228 styles in 20 groups: from the ancient world to today, every part of the world, faith and celebration, work, and sport.
+- Each one tells what it is, where it comes from and how it is worn. Most can be tried on, and you can ask for shops.
+- Clothes from a faith or a ceremony are shown with respect, and can't be tried on.
+
+## Shops and creators
+
+- **Shops** show clothes on a mannequin in the feed, on their hashtag page and in their city.
+- **Creators** can pay a little to have an outfit seen by more people.
+- It always says "Paid". Being paid for never adds a like or a vote.
+
+## Real clothes, real photos
+
+- Clothes from a photo go through a check: a live camera with two small moves the app picks, marks in the file that say "AI", and an AI look at the picture.
+- Clothes from your own closet are always allowed.
 
 ## The character
 
 | Part | Possible now? | How |
 | --- | --- | --- |
-| Realistic people | Yes | Our app uses Microsoft's Rocketbox library, which is free for commercial use under the MIT license. ([Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)) |
+| Realistic people | Yes | 21 people to start from, from Microsoft's Rocketbox library, which is free for commercial use under the MIT license. ([Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)) Weight, shoulders, waist, hips, height, skin, hair and eyes can be changed. |
 | Your face on the character | Yes | Works in our app: one photo, 468 points found by the phone. The skin follows your own tone. Services such as Avaturn and MetaPerson also shape the head to match, with paid plans at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) |
 | Your clothes from a photo | Yes | Works in our app: colors, prints, logos and where each piece ends. A very different shape, such as a wide coat, keeps the shape of the body. |
 | The exact garment in 3D | Getting there | Tools such as Meshy make 3D clothing from reference photos. ([Meshy](https://www.meshy.ai/topics/ai-3d-in-practice/ai-3d-models-virtual-try-on)) Quality and price need testing. |
@@ -162,6 +217,10 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 - **Status:** your light gets higher, and everyone can see it.
 - **Belonging:** your wins also lift your city and your country.
 
+## Poses
+
+19 ways to stand, from natural to "Couture turn", "Vogue" and "Hands in pockets". They are free. Selling extra ones is possible, see [what is possible](../notes/possible-or-not.md).
+
 ## The climb
 
 | League | You play against | What the top 100 earn |
@@ -174,6 +233,20 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 - **Matching:** same rank, or one step away at most. If nobody is free, wait for the next round rather than make an unfair match.
 - **Points:** the winner takes some of the loser's points. Beating someone above you earns more.
 
+### Your light shows your rank
+
+| Light | Points* | Opens |
+| --- | --- | --- |
+| Spark | 0 | Everybody starts here |
+| Glow | 950 | Your light on the live globe |
+| Prism | 1,050 | Your light in cut glass |
+| Aura | 1,150 | Blue fire |
+| Halo | 1,260 | Liquid gold |
+| Crown | 1,340 | Northern light |
+| Legend | 1,400 | Crown of light |
+
+Crown and Legend are made new every season. The old ones never come back, so people know who earned them. None of this can be bought.
+
 ### Your 30: the ranking where everyone is inside
 
 - 30 people, new every week.
@@ -182,30 +255,33 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 
 ## The live globe
 
-- Every person who is on the app is a beam of light. People who are flying are moving streaks.
-- Press a city to fly into it: real coastline, real main roads, buildings of light, people and shops.
-- Press a shop to see its clothes, try them on, and open the way in Google Maps or Waze.
-- **People are shown by area only.** Being on the globe is a choice, and you can hide with one tap.
+- The real Earth from space, with day and night where they really are, and a light where people are.
+- Fly into one of 18 cities: streets, houses with windows and shops, trees, traffic, known buildings, and people as small lights walking along the street.
+- **Tap a light** to see who it is and what they are doing. If they are in a battle, you can vote right there.
+- **Double tap a spot** and walk or drive there inside the app, or open the real way in Google Maps or Waze.
+- **Shops are inside their city.** "Closest to you" only shows when your own light is on.
+- **People are never shown at their exact place.** Your light stands a few streets away, and you can switch it off.
+- **What is real:** water, main streets, shop streets and known buildings. The small streets and houses are a sketch until we use a map service.
 
 ## Seasons (2 months*)
 
 - **Climb** for most of the season.
 - **Last week:** World Finals. The last eight battle live on the globe while everyone votes.
 - **Restart:** everyone's rank goes back to the start. You keep your character, your clothes and a badge for the highest place you reached.
-- Each season has its own theme, look and special clothes.
+- Each season has its own look and its own Crown and Legend lights. Season 1 is "Glass garden".
 
 ## Lines we do not cross
 
 1. **People vote on the character and its style, never on the real person.** Likes and votes are for outfits, and there are only votes for, never against. This matters more now that the characters look real. Apple removes apps built on "hot-or-not" style voting on real people. ([App Review Guidelines, 1.2](https://developer.apple.com/app-store/review/guidelines/))
 2. **Swapping votes is fine, selling them is not.** "You vote for me, I vote for you" is part of the game. Paying cash for votes ranks wallets, attracts scammers and fake accounts, and kills trust in the ranking. We can sell looks instead: light colors, trails and season themes. Elliot suggested letting players charge each other, so this is still his call.
-3. **Every round has an end.** No endless scroll. On 17 December 2026 the EU fined TikTok 1.91 billion euros over addictive design, and ordered an end to infinite scroll. TikTok says it will appeal. ([NPR](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok), [Engadget](https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/)) That law's strictest rules are for very large platforms, but it shows the direction.
+3. **The feed tells you when you are done.** It says "You saw everything new". In the finished app we suggest a real pause there. On 17 December 2026 the EU fined TikTok 1.91 billion euros over addictive design, and ordered an end to infinite scroll. TikTok says it will appeal. ([NPR](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok), [Engadget](https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/)) That law's strictest rules are for very large platforms, but it shows the direction.
 4. **Missing a round costs nothing.** No lost streaks. Reminders are off at night.
 5. **Losing is gentle.** Only you see your own losses.
 6. **One person, one vote per battle.** Votes count only from a confirmed phone number. Fake votes are the biggest threat to this game.
-7. **Only your own face.** A live selfie check, so nobody uses someone else's face. The photo is deleted once the character is made. Face scans count as highly sensitive data under Israel's privacy law. ([ASIS](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/january/Israel-amenment-13-IPPL/))
+7. **Only your own face, and always dressed.** A live selfie check, so nobody uses someone else's face. No bikinis or underwear on characters that can carry a real face. The photo is deleted once the character is made. Face scans count as highly sensitive data under Israel's privacy law. ([ASIS](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/january/Israel-amenment-13-IPPL/))
 8. **No brand logos on clothes we make or sell.** What to do with logos on scanned clothes is still open, and needs a lawyer. Hermes won a US case over digital versions of its bag. ([Loyola](https://blogs.luc.edu/ipbytes/?p=3209)) Official brand clothes could be a way to earn money later.
 9. **Every character is checked** before anyone sees it, with report and block buttons. Adults only at first.
-10. **People are shown by area, never by street.** Only friends you picked can see more, for a limited time.
+10. **Nobody is shown at their home or at their exact place.** Friends can see an area or a street, if you allow it.
 11. **Nobody is put down for who they are:** body, skin, age, religion, country, gender or anything else. The guard removes it, and people who keep doing it lose their account.
 
 ## What already exists

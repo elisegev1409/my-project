@@ -64,4 +64,4 @@ const fit=(c,lm,id,base)=>{const[ey,A,B]=FACES[id],xy=b64(Int16Array,A),tr=b64(U
 const pack=(o,P,back)=>{if(!o.flat&&!o.rig)o.rig=rig(o,measure(P),back);const src=o.f||o.c,k=Math.min(1,860/Math.max(src.width,src.height)),c=cvs(src.width*k,src.height*k);c.getContext('2d').drawImage(src,0,0,c.width,c.height);return{i:c.toDataURL('image/jpeg',.84),r:o.flat?null:o.rig.map(a=>Array.from(a,v=>Math.round(v*1e4)/1e4)),fl:o.flat?1:0}};
 const unpack=p=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const c=cvs(i.naturalWidth,i.naturalHeight);c.getContext('2d',{willReadFrequently:true}).drawImage(i,0,0);ok({c,f:c,flat:!!p.fl,rig:p.r&&p.r.map(a=>Float32Array.from(a))})};i.onerror=()=>no(Error('scan picture'));i.src=p.i});
 const facePts=k=>{const m=lp(k.le,k.re,.5),n=sub(k.nose,m);return[k.re,k.le,add(k.nose,n,.95)]};
-return{load,loadFace,face,fit,find,wear,pack,unpack,facts,facePts,measure,NM}})();
+return{fill,load,loadFace,face,fit,find,wear,pack,unpack,facts,facePts,measure,NM}})();

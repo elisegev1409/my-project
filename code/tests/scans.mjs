@@ -1,0 +1,10 @@
+import {open} from './open.mjs';const p=await open(412,849,{dpr:1});await p.w(1200);await p.still();
+await p.ev(()=>{show('you')});await p.w(2500);await p.step(.5);
+await p.ev(()=>{Yv('closet')});const t0=Date.now();await p.ev(async()=>{const c=await toC('pics/ex_a.webp');addPhotos([c]);});for(let i=0;i<60;i++){await p.w(500);if(await p.ev(()=>!BQ.on&&BQ.got.length==0&&S.closet.length>17))break}console.log('closet scan',Date.now()-t0,'ms',await p.ev(()=>S.closet.slice(0,3).map(x=>[x.n,x.k,x.c])));await p.w(500);await p.step(.3);await p.pic('a_c1');
+await p.ev(()=>{for(const it of S.closet.slice(0,3))putItem(it);restyle(1)});await p.w(1500);await p.step(1.2);await p.pic('a_c2');
+await p.ev(()=>{tool('clothes')});await p.w(600);await p.ev(async()=>{TF.sample=1;gotPhoto(await toC('pics/ex_a.webp'))});for(let i=0;i<40;i++){await p.w(400);await p.step(.2);if(await p.ev(()=>TF?.pcs))break}await p.step(2);await p.pic('a_c3');console.log(await p.ev(()=>[TF.step,TF.meta,JSON.stringify(TF.pcs)]));
+await p.ev(()=>{toolClick($('yc').querySelector('[data-f=yes]'))});await p.w(400);await p.step(.4);await p.pic('a_c4');
+await p.ev(()=>{toolClick($('yc').querySelector('[data-f=backok]'))});await p.w(300);await p.step(.4);await p.ev(()=>toolClick($('yc').querySelector('[data-f^=save]')));await p.w(3500);await p.step(1);await p.pic('a_c5');
+await p.ev(()=>tool('face'));await p.w(500);await p.ev(async()=>{gotPhoto(await toC('pics/ex_face.webp'))});for(let i=0;i<40;i++){await p.w(400);await p.step(.2);if(await p.ev(()=>TF?.nf))break}await p.step(2.2);await p.pic('a_c6');
+await p.ev(()=>toolClick($('yc').querySelector('[data-f=saveface]')));await p.w(2500);await p.step(1);await p.pic('a_c7');
+console.log(p.errs.length,'errors');await p.shut();
