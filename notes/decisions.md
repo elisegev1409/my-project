@@ -2,6 +2,14 @@
 
 Newest first. Each entry has the date, what was decided, and why.
 
+## 2026-12-29, late evening: maybe no driving app
+
+Elliot is thinking about dropping the idea of our own Waze, and asked what else the world could be. **Nothing is decided, and nothing in the app was changed.**
+
+- **He wants to keep:** the light of every person, the beam of every battle, and one big beacon for a whole city when many battles run there. The big city beacon is not in the app yet.
+- **Claude's advice:** let the driving app go and make the world the arena of the battles.
+- **Nine ideas** are waiting for his yes or no: [world ideas](../plans/world-ideas.md).
+
 ## 2026-12-29, evening: third list
 
 Elliot tried version 6 and sent the next list. Version 7 is the answer.

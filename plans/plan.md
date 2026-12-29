@@ -7,7 +7,8 @@ Films have already shown a phone game that connects everyone. We want to build o
 You dress a character that looks like you, with clothes taken from your own photos. You get matched with someone of your rank, and you get everyone you know to vote for you. Winners climb from their city, to their country, their continent and the globe. A live globe shows it all happening.
 
 - **The design we are working on: [Popularity Battles](game-design.md)**
-- **Our own driving app, better than Waze: [what we need](our-own-map.md)**
+- **Our own driving app, better than Waze: [what we need](our-own-map.md)** (on hold)
+- **What the world can be instead: [world ideas](world-ideas.md)**
 - New ideas and the answers: [ideas](ideas.md)
 - Small games to choose from: [mini-games](mini-games.md)
 - What is possible and what is not: [answers](../notes/possible-or-not.md)

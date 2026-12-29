@@ -1,5 +1,7 @@
 # Our own driving app inside the app
 
+> **On hold.** On 29 December 2026, late evening, Elliot asked what else the world could be if the driving app is dropped. Nothing is decided yet. The other ideas: [the world without the driving app](world-ideas.md).
+
 Elliot asked on 29 December 2026: "I want to do a new one, advanced one. So tell me what I need to enable to do that." This page is the answer. The working name is **Drive**, because Waze belongs to Google.
 
 **Short answer: yes, we can build it, with every city and every street on Earth, when the real app launches.** One part takes time and money: live traffic. Everything else is work I can do.
