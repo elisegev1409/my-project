@@ -72,7 +72,7 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `ai-and-voice.mjs` | Do the companion, the voice, the guard and translating work, with stand-ins for the AI? |
 | `scans.mjs`, `scans-closet.mjs` | Do photos end up in the closet and on the body? |
 | `strict-rules.mjs` | Does it work under the strict rules of the hosted page? Start `strict-rules.py` first. |
-| `screens.mjs`, `any-screen.mjs`, `wide-screen.mjs`, `city-pictures.mjs` | Pictures of any screen or any spot in a city, to look at. For `city-pictures.mjs`, copy `city.html` into `app` as `c.html` first |
+| `screens.mjs`, `any-screen.mjs`, `wide-screen.mjs`, `city-pictures.mjs` | Pictures of any screen or any spot in a city, to look at. For `city-pictures.mjs`, copy `city.html` into `app` as `c.html` first. For `moves.mjs`, copy `people.html` into `app` as `w.html` first |
 
 ## The tools
 
