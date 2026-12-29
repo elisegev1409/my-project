@@ -69,3 +69,7 @@
 #ydo .dg{top:calc(26.5% - 44px);max-width:56%}
 #w-osm{position:absolute;left:12px;top:-27px;font-size:11px;line-height:20px;padding:0 8px;border-radius:10px;background:#ffffffc9;color:#3a3354;text-decoration:none;display:none}.incity #w-osm{display:block}@media(min-width:900px){#w-osm{top:auto;bottom:-27px}}
 claude-share:not([hidden]){display:grid}
+
+/* version 6: the moving place behind everything */
+#fst{position:absolute;inset:0;overflow:hidden;z-index:0;background:#2a0d33}#v-feed.f3 #fs{z-index:1}#v-feed.f3 .card{background:none}#v-feed.f3 .card>.pl,#v-feed.f3 .card>.ps{display:none}#top{z-index:6}
+.film>.pl,.film>.ps{display:none}.stagebox.film{background:#2a0d33}

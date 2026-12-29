@@ -30,11 +30,11 @@ dye(g,a,b){const I=g.getImageData(0,0,N,N),A=H(a),B=H(b),c=H(lt(b,.75)),n=nz(24,
 fade(g,a,b){const q=g.createLinearGradient(0,0,0,N);q.addColorStop(.1,a);q.addColorStop(.9,b);g.fillStyle=q;g.fillRect(0,0,N,N);weave(g)},
 leather(g,a,b){over(g,nz(6,7,14),.55,'soft-light');const r=seed(3);g.lineWidth=1;for(let i=0;i<2600;i++){const x=r()*N,y=r()*N,l=3+r()*7,t=r()*6.28;g.strokeStyle=r()<.5?dk(a,.45):b;g.globalAlpha=.20;g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+Math.cos(t+.8)*l*.6,y+Math.sin(t+.8)*l*.6,x+Math.cos(t)*l,y+Math.sin(t)*l);g.stroke()}g.globalAlpha=1;over(g,nz(90,90,15),.28,'soft-light')}};
 const twill=g=>{g.save();g.globalAlpha=.10;g.strokeStyle='#000';g.lineWidth=1.4;g.beginPath();for(let i=-N;i<N;i+=5){g.moveTo(i,N);g.lineTo(i+N,0)}g.stroke();g.restore()};
-const pat=q=>{const[k,a='#8a8694',b]=q,id=q.join(),h=C.get(id);if(h){C.delete(id);C.set(id,h);return h}const c=mk(N),g=c.getContext('2d',{willReadFrequently:true});g.fillStyle=a;g.fillRect(0,0,N,N);(P[k]||P.plain)(g,a,b||dk(a,.25));C.set(id,c);if(C.size>26)C.delete(C.keys().next().value);return c};
+const pat=q=>{if(q[0]=='real')q=['plain',REAL.by[q[1]]?.c||'#8a8694'];const[k,a='#8a8694',b]=q,id=q.join(),h=C.get(id);if(h){C.delete(id);C.set(id,h);return h}const c=mk(N),g=c.getContext('2d',{willReadFrequently:true});g.fillStyle=a;g.fillRect(0,0,N,N);(P[k]||P.plain)(g,a,b||dk(a,.25));C.set(id,c);if(C.size>26)C.delete(C.keys().next().value);return c};
 const U={},FAB={knit:'knit',isle:'knit',leather:'leather',satin:'satin',denim:'denim',cord:'knit'};
 return{pat,kinds:Object.keys(P),mix,dk,lt,
  // small picture of a cloth for buttons
  url(q){const id=q.join();return U[id]??=(()=>{const c=mk(96);c.getContext('2d').drawImage(pat(q),0,0,300,300,0,0,96,96);return c.toDataURL('image/jpeg',.8)})()},
  // the clothes in the form the 3D stage wants. a piece is a fabric [kind, color, color] or something scanned {img, print}
- look:L=>L&&{top:L.top&&(L.top.scan?{scan:1,f:L.top.f||'matte'}:L.top.img?{f:L.top.f||'matte',img:L.top.img,print:L.top.print}:{f:FAB[L.top[0]]||'matte',pt:L.top}),bot:L.bot&&(L.bot.img?{f:L.bot.f||'matte',img:L.bot.img}:{f:FAB[L.bot[0]]||'matte',pt:L.bot}),shoe:L.shoe,len:L.len,fit:L.fit,scan:L.scan}}})();
+ look:L=>L&&{top:L.top&&(L.top.real?L.top:L.top.scan?{scan:1,f:L.top.f||'matte'}:L.top.img?{f:L.top.f||'matte',img:L.top.img,print:L.top.print}:{f:FAB[L.top[0]]||'matte',pt:L.top}),bot:L.bot&&(L.bot.real?L.bot:L.bot.img?{f:L.bot.f||'matte',img:L.bot.img}:{f:FAB[L.bot[0]]||'matte',pt:L.bot}),shoe:L.shoe,len:L.len,fit:L.fit,scan:L.scan}}})();
 STAGE.pat=CLOTH.pat;
