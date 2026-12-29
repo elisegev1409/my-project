@@ -4,6 +4,13 @@ Elliot asked on 29 December 2026, late evening: "Let's say I lose the idea of th
 
 **Nothing here is built, and nothing was taken out.** He picks first.
 
+**His answers, 29 December, 23:29:**
+
+- **24, Style storms: yes, he likes it.** He wants it to go through the feed. Not built yet, he wants to hear first how it would work. See [below](#style-storms-through-the-feed).
+- **19, City on fire:** not clear to him, so it is left alone.
+- **20, 21, 22 and 23** (The Drop, The Giant, Light up the streets, The Night Wave): left alone for now.
+- **25, 26 and 27:** no answer yet.
+
 ## Claude's advice: yes, let the driving app go
 
 - It is a second giant product. Google starts with millions of drivers, we start with zero.
@@ -26,6 +33,33 @@ Elliot asked on 29 December 2026, late evening: "Let's say I lose the idea of th
 | 27 | **World tour** | Win in a city and you get its stamp. There are 1,000. | A goal for years, and a reason to see places you never heard of. |
 
 Numbers marked * are first guesses.
+
+## Style storms, through the feed
+
+Elliot's idea: you post yourself in the feed, and when enough people post the same look, it takes off. Claude's answer: yes, the feed is the right place. **The feed starts the storm, the globe shows it, and the globe sends people back to the feed.**
+
+1. **You post your outfit,** as today.
+2. Others press **"Wear it too".** The app looks in their own closet and shows the closest thing they have. If there is nothing, they can buy it.
+3. **They post themselves in it.** Their post says "Started by Elliot" and leads to yours.
+4. **It becomes a storm** when enough people did it: 10 people* a wind, 100 a storm, 1,000 a hurricane.
+5. **On the globe** your colors turn over every city where people wear it. Press the storm, and you see the outfit, who started it, and the same button.
+
+**What people get:** the storm carries the name of the one who started it. Everybody who joins gets points too, and the first ten stand on the page as "first wave", so it is worth being early.
+
+**The rules**
+
+- Similar is enough, not exactly the same. Otherwise only people with money for the same jacket can join.
+- Only your own real clothes count, with the same check as now. Trying on doesn't count.
+- One person counts once.
+- A look needs something special, such as a color together with a piece. A white shirt with jeans belongs to nobody.
+- A storm lasts about a week*, so there is time to order something.
+
+**Other ways to start one**
+
+- **From a battle:** the winner's outfit gets the button on the win screen.
+- **As a dare:** you send your look to three friends, "wear it by tomorrow", and they send it on.
+
+Claude's advice: the feed first, and the battle as the second way. In the app already: trending outfits, who wears them, and the button "I wear it too".
 
 ## How they fit together
 

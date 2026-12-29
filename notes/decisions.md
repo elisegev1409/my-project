@@ -8,7 +8,7 @@ Elliot is thinking about dropping the idea of our own Waze, and asked what else 
 
 - **He wants to keep:** the light of every person, the beam of every battle, and one big beacon for a whole city when many battles run there. The big city beacon is not in the app yet.
 - **Claude's advice:** let the driving app go and make the world the arena of the battles.
-- **Nine ideas** are waiting for his yes or no: [world ideas](../plans/world-ideas.md).
+- **Nine ideas** were suggested: [world ideas](../plans/world-ideas.md). He likes **Style storms**, through the feed, and wants to hear how it works before anything is built. City on fire, The Drop, The Giant, the streets and the Night Wave are left alone for now.
 
 ## 2026-12-29, evening: third list
 
