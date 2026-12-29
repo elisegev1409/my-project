@@ -9,6 +9,7 @@ These are decided, but **not built until he says so.**
 | Date | What | How he wants it |
 | --- | --- | --- |
 | 29 December 2026 | **Style storms** | Through the feed: somebody posts an outfit, others press "Wear it too" and post themselves in it, and with enough people it becomes a storm on the globe. **A similar outfit is enough.** The full plan: [world ideas](../plans/world-ideas.md#style-storms-through-the-feed) |
+| 29 December 2026 | **World tour** | You collect a stamp of every city you beat somebody from. **Only a small side thing, without much effect on the app.** The plan: [world ideas](../plans/world-ideas.md#world-tour-a-small-side-thing) |
 
 ## 2026-12-29, late evening: maybe no driving app
 
@@ -16,7 +17,7 @@ Elliot is thinking about dropping the idea of our own Waze, and asked what else 
 
 - **He wants to keep:** the light of every person, the beam of every battle, and one big beacon for a whole city when many battles run there. The big city beacon is not in the app yet.
 - **Claude's advice:** let the driving app go and make the world the arena of the battles.
-- **Nine ideas** were suggested: [world ideas](../plans/world-ideas.md). City on fire, The Drop, The Giant, the streets and the Night Wave are left alone for now.
+- **Nine ideas** were suggested: [world ideas](../plans/world-ideas.md). City on fire, The Drop, The Giant, the streets, the Night Wave, Blackout Earth and The Meteor are left alone for now.
 
 ## 2026-12-29, evening: third list
 

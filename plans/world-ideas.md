@@ -9,7 +9,8 @@ Elliot asked on 29 December 2026, late evening: "Let's say I lose the idea of th
 - **24, Style storms: YES. It goes in when Elliot says so, not before.** Through the feed, and a similar outfit is enough, it doesn't have to be the same one. See [below](#style-storms-through-the-feed).
 - **19, City on fire:** not clear to him, so it is left alone.
 - **20, 21, 22 and 23** (The Drop, The Giant, Light up the streets, The Night Wave): left alone for now.
-- **25, 26 and 27:** no answer yet.
+- **27, World tour: YES, but small.** A side thing that doesn't change much in the app. It goes in when Elliot says so, not before. See [below](#world-tour-a-small-side-thing).
+- **25 and 26** (Blackout Earth, The Meteor): left alone for now.
 
 ## Claude's advice: yes, let the driving app go
 
@@ -60,6 +61,14 @@ Elliot's idea: you post yourself in the feed, and when enough people post the sa
 - **As a dare:** you send your look to three friends, "wear it by tomorrow", and they send it on.
 
 Claude's advice: the feed first, and the battle as the second way. In the app already: trending outfits, who wears them, and the button "I wear it too".
+
+## World tour, a small side thing
+
+Elliot said on 29 December, 23:35: keep it, but it must not have too much effect on the app.
+
+- Beat somebody from Tokyo, and you get the Tokyo stamp. There are 1,000 cities.
+- **It stays small:** one page with your stamps under Me, and a stamp that shows up for a moment after the battle. No new tab.
+- **It changes nothing else:** no points, no effect on the ranking, and it doesn't decide who you meet.
 
 ## How they fit together
 
