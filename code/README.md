@@ -37,6 +37,7 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | Test | What it answers |
 | --- | --- |
 | `press-everything.mjs 5` | Does anything break when everything is pressed at random for five minutes? |
+| `going-down.mjs 250` | Does everything still answer after 250 outfits down the feed? |
 | `long-evening.mjs 14` | Does the memory stay level when every part is used again and again? |
 | `memory-per-part.mjs`, `memory-inside.mjs` | Which part uses memory, and what is it made of? |
 | `no-3d.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
