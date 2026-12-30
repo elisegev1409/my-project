@@ -19,5 +19,13 @@ const POSES=[
 ['open','Open the jacket','Showroom, so buyers see the lining',{hip:[-.02,-.01,0],pel:[0,-.05,.03],sp:[-.06,.02,-.03],hd:[-.03,.04,0],fL:[.13,.088,.08,.3,0,1],fR:[-.09,.088,0,-.2,0,1],hL:[.27,1.13,.20,.8,-.6,-.4],wL:[0,-.5,.3],hR:[-.27,1.13,.20,-.8,-.6,-.4],wR:[0,.5,-.3]},0],
 ['think','Hand on the chin','Studio portraits',{hip:[-.03,-.012,0],pel:[0,-.08,.06],sp:[.03,.06,-.07],hd:[.06,-.10,.06],fL:[.12,.088,.12,.3,0,1],fR:[-.06,.088,-.03,-.2,0,1],hL:[-.06,1.10,.19,.8,-.7,-.2],wL:[.1,-.7,0],hR:[-.035,1.415,.165,-.55,-.85,.2],wR:[-.6,.1,-.4]},.12],
 ['up','Arms in the air','Finale, everybody claps',{hip:[0,-.012,0],pel:[0,0,0],sp:[-.10,0,0],hd:[-.16,0,0],fL:[.16,.088,.02,.4,0,1],fR:[-.16,.088,.02,-.4,0,1],hL:[.40,1.86,.05,1,-.1,-.2],hR:[-.40,1.86,.05,-1,-.1,-.2]},0],
-['bow','Thank you','The designer’s bow at the end',{hip:[0,-.02,-.07],pel:[.25,0,0],sp:[.42,0,0],hd:[.22,0,0],fL:[.07,.088,.02,.2,0,1],fR:[-.07,.088,0,-.2,0,1],hL:[.13,.78,.20,.7,-.2,-.6],hR:[.05,1.18,.30,-.8,-.6,0],wR:[0,.9,0]},.2]];
-const poseOf=id=>POSES.find(p=>p[0]==id)||POSES[0];
+['bow','Thank you','The designer’s bow at the end',{hip:[0,-.02,-.07],pel:[.25,0,0],sp:[.42,0,0],hd:[.22,0,0],fL:[.07,.088,.02,.2,0,1],fR:[-.07,.088,0,-.2,0,1],hL:[.13,.78,.20,.7,-.2,-.6],hR:[.05,1.18,.30,-.8,-.6,0],wR:[0,.9,0]},.2],
+['laugh','Laughing','Recorded from somebody who really laughed',{},0],
+['say','Telling a story','Recorded while somebody talked with their hands',{},0],
+['dust','Dust off the shoulder','Hip hop, every decade',{},0],
+['nails','Look at the nails','Everybody who ever had new nails',{},0],
+['groove','Grooving','Waiting for the song to drop',{},0],
+['sit','Sitting','Editorials: a cube and good light',{},0]];
+// all of these live: they were recorded from people, or built on top of a recording. dances can be a pose too
+for(const p of POSES)if(p[3])p[3].v=p[0];
+const poseOf=id=>POSES.find(p=>p[0]==id)||(typeof DANCES!='undefined'&&DANCES.find(d=>d[0]==id)?danceP(id):POSES[0]);

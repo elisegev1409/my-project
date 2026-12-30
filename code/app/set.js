@@ -43,6 +43,7 @@ void main(){vec3 N=normalize(n)*(gl_FrontFacing?1.:-1.),E=normalize(cameraPositi
  else if(K==8.){float v=abs(u.x-.5)*2.,r=.5+.5*sin((u.y*3.+v*.8)*30.);A*=mix(.82,1.12,r*.4+.6*N2(u*9.))*mix(1.25,.85,smoothstep(0.,.12,v));h=r;hs=.0008;tr=.55;sh=.1;}
  else if(K==10.||K==21.){float a=fbm(p*1.8),b=N2(p*(K==21.?260.:120.))*.6+N2(p*37.)*.4;A*=.72+.5*a*(.7+.6*b);h=b+a;hs=K==21.?.0045:.0016;ro=clamp(ro+(a-.5)*.3,.12,1.);if(K==21.){float wet=smoothstep(.50,.66,fbm(p*.55+3.))*m.w;ro=mix(ro,.05,wet);hs*=1.-wet;A*=1.-.45*wet;}}
  else if(K==12.){F0=.05;}
+ else if(K==20.){float a=fbm(p*.9),b=N2(p*vec2(70.,52.)),d=N2(p*230.),e=N2(p*vec2(9.,26.));A*=(.50+.55*a)*(.55+.75*b*(.5+.8*d))*(.88+.26*e);A.r*=1.+.35*smoothstep(.55,.8,a);h=b*1.6+d;hs=.010;ro=.92;sh=.30;tr=.25;F0=.02;}
  else if(K==13.){float f=H2(floor(p*900.)),nv=max(dot(N,E),0.);A=c*mix(.55,1.1,nv);em=c*pow(nv,3.)*0.;hs=0.;sh=0.;F0=.05;mt=.0;A*=1.+.35*(f-.5)*smoothstep(.0016,.0003,fw);}
  else if(K==14.){A*=.9+.2*N2(p*80.);h=N2(p*200.);hs=.0006;sh=.15;}
  else if(K==15.){F0=.08;A*=.25;}
