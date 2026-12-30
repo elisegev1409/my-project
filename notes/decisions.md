@@ -2,14 +2,64 @@
 
 Newest first. Each entry has the date, what was decided, and why.
 
-## Approved, waiting for Elliot's "go"
+## Waiting for Elliot
 
-These are decided, but **not built until he says so.**
+**Questions**
 
-| Date | What | How he wants it |
-| --- | --- | --- |
-| 29 December 2026 | **Style storms** | Through the feed: somebody posts an outfit, others press "Wear it too" and post themselves in it, and with enough people it becomes a storm on the globe. **A similar outfit is enough.** The full plan: [world ideas](../plans/world-ideas.md#style-storms-through-the-feed) |
-| 29 December 2026 | **World tour** | You collect a stamp of every city you beat somebody from. **Only a small side thing, without much effect on the app.** The plan: [world ideas](../plans/world-ideas.md#world-tour-a-small-side-thing) |
+| Question | Example |
+| --- | --- |
+| Should the store also pay a small part to the person whose look sold the piece? | 1 dollar for them and 50 cents for us, the store pays 1.50 |
+| How is the money for a model shared? | In the app it now says 80% for the model and 20% for us. This is only a placeholder |
+| What does promoting clothes cost? | In the app: 4 to 6 dollars for 1,000 people. Only an example |
+
+**Later, not now**
+
+- **The Mask** as the theme of a season: nobody knows who is who, and people vote only on clothes.
+- **Battles that change with every season.**
+
+## 2026-12-30, 00:14 and 00:43: fourth list
+
+Elliot tried version 7 and sent the next two lists. Version 8 is the answer.
+
+**Decided by Elliot**
+
+- **Home:** a page of its own, but nobody should feel the step into the feed, and the way back has to be easy.
+- **Help** stands in the row with like, say and try on, and looks important.
+- **The yellow "Buy me" is out.** You press the clothes. Pressing longer gives more options.
+- **Buying happens at the store.** The app opens the store's page at exactly that piece. **Returns never go through us:** "I don't want to touch it". Following the parcel there and back is fine, because it needs no work and no risk.
+- **50 cents for every order** that comes from the app.
+- **Style storms and the world tour go in.** Both were approved on 29 December.
+- **Trending is swiped like the feed,** with the top person of every outfit.
+- **A battle takes 3 days with 3 rounds.** Every day is a new one.
+- **Being active lifts you in the feed,** for example with the theme of the week.
+- **People make the themes of the next season** in a small game that is only open at certain hours, three times a season.
+- **The end of a season:** two days with fun facts and who dressed most like you.
+- **Rank colors:** top 10, top 100 and so on have a color that others see too, also in the league lists.
+- **Friends:** your own dress code, a third answer on signals to ask something, dances from 2020 until today, fireworks only together, music lists to share, an easier way to say something, and a button for "don't disturb me for the next 5 or 10 minutes".
+- **Music rooms** where the host is in charge of the songs, in a legal way.
+- **The place of the group** grows for years: everything everybody does adds points, and in three days at the end of a season they buy materials.
+- **Everybody who joins gets a house in the city they choose,** grows it with points from won battles, and lives there alone, with family, with a girlfriend or a bro.
+- **Talking with somebody in a city,** as text, a call without a face, or notes. "Very sanitized, and with a lot of AI watching and blocking people."
+- **Promoting clothes for a sum of money,** also for people who only start and for dropshippers.
+- **Models through us:** the avatar of a model wears the clothes of a store.
+- **Backgrounds** can be changed in the settings and for every post. The fashion show is the one everybody starts with. Some are for boys and some for girls.
+- **The poses** had to become far more alive, with moving hands.
+- **The calendar:** no scrolling down to wear something again.
+
+**Dropped by Elliot:** the battle film, golden light, the last minute, and matching by similar style.
+
+**Chosen by Claude. Elliot can change any of it**
+
+- **The word for "don't disturb me" is a bubble.** The button says "I need a moment".
+- **The dances are our own.** A known dance belongs to the person who made it. The fashion game Dress to Impress was in court over that. See [what is possible](possible-or-not.md#can-we-put-in-every-trending-dance).
+- **Meeting strangers one to one is only for people over 18,** without camera, photos, links or numbers. Both are mannequins until both want to be seen.
+- **Dropshippers have to show the real number of days** until a parcel arrives. Everybody sees it.
+- **The model says yes to every job,** and only people over 18 can be one.
+- **At least half of the group has to agree** before the points of everybody are spent.
+- **The streets with the houses are not real places,** and the app says so.
+- **The pink house is called "Pink dream house".** Barbie is a brand that belongs to somebody else.
+- **Only links to music apps** are taken in the music lists.
+- **All numbers:** points for houses and building, prices, sizes, how much being active lifts you.
 
 ## 2026-12-29, 23:36: what else can make it exciting?
 

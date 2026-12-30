@@ -99,3 +99,18 @@ The answers built on these are in [what is possible](possible-or-not.md).
 | Movements | 2,548 recorded human movements, free to use, from Carnegie Mellon University. The jumps, flips and dances in the app are made from them. | [CMU](http://mocap.cs.cmu.edu) |
 
 Where the pictures and maps in the app come from is in the [licenses](../code/app/licenses.txt).
+
+## Added on 30 December 2026
+
+**Fees and returns.** What others take, what comes back and who has to deal with it: [what is possible](possible-or-not.md#we-are-between-the-buyer-and-the-store-is-that-a-problem).
+
+**Games that are played for years**
+
+- **Clash of Clans:** since 2012. People stay because of their clan.
+- **World of Warcraft, houses:** about 50 houses are one neighborhood, with tasks for everybody and a shared bar that fills up every month.
+- **PUBG Mobile, Home:** your own house with levels, and since January 2025 two players build next to each other.
+- **Heartopia:** more than 130 million dollars and about 37 million downloads until August 2026.
+
+**Dances since 2020.** Many have a known author: Savage (Keara Wilson), WAP (Brian Esperon), Renegade (Jalaiah Harmon), Say So (Haley Sharpe). That is why we don't copy them.
+
+**Movement.** Microsoft's Rocketbox library also has 471 recordings of real movement, with hands and fingers, under the MIT license. Our new poses and nine dances are built on them.

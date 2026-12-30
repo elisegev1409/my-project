@@ -1,0 +1,3 @@
+import {open} from './open.mjs';import {execSync} from 'child_process';const p=await open(412,849,{dpr:1,long:900});let t0=Date.now();const L=[];const st=()=>p.ev(()=>[tab,fcur,$('hint').hidden?'':$('hint').textContent,S.seen.fh||0,S.seen.f||0].join(' | '));
+for(let i=0;i<9;i++){await p.w(900);L.push(await st())}await p.pic('hi0');let c=0;for(let i=0;i<14&&c<2;i++){await p.w(500);const s=await st();if(/Swipe/.test(s)){await p.pic('hi1');c=2}L.push(s)}
+await p.ev(()=>goTo(1));for(let i=0;i<34;i++){await p.w(700);const s=await st();if(s!=L.at(-1))L.push(s)}console.log(L.filter((x,i)=>x!=L[i-1]).join('\n'));await p.pic('hi2');console.log(p.errs.length);await p.shut();

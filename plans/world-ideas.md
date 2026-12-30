@@ -1,5 +1,7 @@
 # What the world can be without the driving app
 
+> **Update, 30 December 2026:** Style storms and the World tour are in the app since version 8. The other ideas are left alone.
+
 Elliot asked on 29 December 2026, late evening: "Let's say I lose the idea of the new Waze. What else can I do with that world stuff? Give me some very hardcore ideas. Don't remove or change anything." He wants to keep the light of every person, the beam of every battle, and one big beacon for a whole city when a lot of battles happen there.
 
 **Nothing here is built, and nothing was taken out.** He picks first.

@@ -2,6 +2,68 @@
 
 Answers to Elliot's questions. "In the app" means you can try it in the demo now.
 
+## Fourth list from 30 December 2026
+
+### We are between the buyer and the store. Is that a problem?
+
+**Not if the store sells, sends and takes back.** That is how it works now: the app opens the store's page at exactly that piece.
+
+- **Why it matters:** about [23 of 100 pieces of clothing bought online in the United States came back in 2025](https://fashionunited.com/news/business/sizing-intelligence-is-strategic-priority-as-brands-prepare-for-ai-driven-commerce/2026063073231), mostly because of the size. In the EU people may send things back [within 14 days without a reason](https://help.shopify.com/en/manual/compliance/legal/eu-right-of-withdrawal). Whoever is the seller has to handle that. We are not the seller.
+- **Following the parcel** works with its tracking number, there and back. Nobody has to do anything by hand. Such a service costs about [39 dollars for 1,000 parcels](https://www.ship24.com/blog/best-shipment-tracking-api).
+- **Our part: 50 cents an order.** On a jacket for 59 dollars that is less than 1%. Others take much more:
+
+| | What they take of a 59 dollar jacket* |
+| --- | --- |
+| Amazon | about 10 dollars |
+| Etsy | about 6 dollars |
+| TikTok Shop | 3.50 to 4.70 dollars |
+| **Us** | **50 cents** |
+
+*Fees from [TikTok Shop](https://litcommerce.com/blog/tiktok-shop-fees), [Etsy](https://ecomcalctools.com/fee-data) and [Amazon](https://www.podbase.com/blogs/tiktok-shop-fees), looked up on 30 December 2026.
+
+- **What it needs:** an agreement with every store or with a network that connects shops and apps, and a line that says the store pays us. That line is in the app.
+
+### The store pays a small part to the person who wore it
+
+Somebody presses the jacket on Nia, and buys it at the store. The store pays 1.50 dollars: 1 dollar to Nia and 50 cents to us. **So everybody has a reason to post what they really wear.** Creators get 8 to 20% elsewhere. It has to be marked, because it is advertising. **Elliot has not decided yet.**
+
+### Are music rooms legal?
+
+**With other people's songs only in one way: everybody hears the song from their own account.** The host only sends which song and which second.
+
+- **Stationhead** works like that with Spotify and Apple Music. Taylor Swift's fans had [listening parties with thousands of people](https://www.aol.com/articles/inside-stationhead-app-hosting-taylor-090206761.html) there.
+- **What doesn't work:** sending the music through our own servers. The bots Groovy and Rythm did that in Discord for millions of servers and [had to stop in 2021](https://kotaku.com/youtube-kills-two-big-discord-music-bots-and-that-suck-1847665322).
+- **What we do now:** the rooms play songs that were written for this app. Nobody has to be paid, and they can run day and night.
+- "It is on the host" doesn't protect us by itself. If the music runs through our app, it is our job too.
+
+### Can we put in every trending dance?
+
+**The feeling of them, yes. The exact steps, only with permission.** A dance can belong to the person who made it. The dress-up game Dress to Impress had the "Apple" dance of Kelley Heyer in it. She said there was no signed license, [went to court in April 2025](https://www.tubefilter.com/2025/04/17/kelley-heyer-tiktok-lawsuit/), and [they settled in September](https://tribune.com.pk/story/2565091/creator-of-charli-xcxs-apple-dance-settles-lawsuit-against-roblox).
+
+So the app has seven dances of our own, one in the style of every year from 2020 to 2026, and nine that were recorded from real dancers and are free to use. If a dance is a must, we ask the person who made it. That can even be good advertising for both.
+
+### Meeting strangers, like Omegle
+
+**Only with very strict rules.** Omegle closed in November 2023 after a [lawsuit of 22 million dollars](https://techcrunch.com/2023/11/20/omegles-death-is-the-end-of-an-era-for-anonymous-online-connection). It had almost nobody who checked, no report button and no check of the age.
+
+What our app does: over 18 only, no camera, no photos, no links, no numbers, both are mannequins, the guard reads every message **before** it arrives, five minutes, report and leave always there. In the demo an AI plays the other person, and it says so.
+
+What the real app needs before this goes live: a real check of the age, people who look at reports day and night, and a lawyer.
+
+### A game you play for years
+
+It works, and it fits today. **Clash of Clans** is from 2012 and still made [254 million dollars in 2025](https://mobilegamer.biz/the-top-grossing-mobile-games-of-2025/). The clan is the main reason why people stay. **Heartopia**, where friends build houses next to each other, came out in January 2026 and has made [more than 130 million dollars with about 37 million downloads](https://mobilegamer.biz/data-digest-roblox-shares-jump-11-augusts-top-publishers-heartopia-clash-of-critters-newzoo-stats-more/). **PUBG Mobile** has houses since 2024, and since 2025 two players can be neighbors.
+
+What they have in common: everybody adds something small, what you build stays, and it looks different from the others. That is why our place never breaks when somebody is away.
+
+### Models whose avatar wears the clothes
+
+H&M started with digital twins of 30 models in 2025. The company said [the models own them and are paid every time](https://abc7news.com/post/fashion-giant-hm-plans-use-ai-clones-human-models-not-everyone-is-happy/16115370/). Our rules are the same.
+
+### Can dropshippers promote?
+
+Yes, with the real number of days until it arrives, their own photos, and no copies of brands. That protects the people who buy, and our name.
+
 ## Third list from 29 December 2026, evening
 
 ### Every city and every street: did you try?

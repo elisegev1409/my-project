@@ -1,5 +1,7 @@
 # What makes people come, stay and tell others
 
+> **Elliot’s answers, 30 December 2026:** Three rounds is in the app, one round a day. The Mask comes later, as the theme of a season. Style twin became "who dressed most like you" at the end of a season. Battle film, golden light and last minute are dropped. Tonight’s show has no answer yet.
+
 Elliot asked on 29 December 2026, 23:36: "The app is about fashion and popularity battles, and we have the feed. What else, but think hardcore, can we add to make it more exciting, more original, more bringing people in? People get kind of addicted to it, but in a good way."
 
 **Nothing here is built. Elliot picks first.**
