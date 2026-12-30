@@ -70,8 +70,12 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `no-3d.mjs`, `no-3d-new-places.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
 | `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
+| `every-page.mjs` | Opens all 84 pages once: any errors, does anything stick out on the side? Also with `NO3D=1`, `W=360 H=640` and with pictures |
+| `whole-battle.mjs` | Plays one battle over three days, from the start to the next one |
+| `houses.mjs`, `pictures-of-steps.mjs out steps/friends.js` | Pictures of the houses, and of any list of steps from the folder `steps` |
+| `what-changed-online.py` | Which files are new or changed compared with the version online? |
 | `from-the-old-version.mjs` | Does somebody who used the version before find everything again in the new one? |
-| `new-parts-without-3d.mjs` | Do the new parts of version 7 work on a phone without 3D? |
+| `new-parts-without-3d.mjs` | Do the parts that came with version 7 work on a phone without 3D? |
 | `drive-anywhere.mjs out "New York:car:15"` | Drive or walk in any city, with pictures |
 | `trees-on-the-road.mjs Paris` | Does any tree stand on a lane? |
 | `standing-still.mjs Tokyo` | How long does the phone stand still while a city is built? |

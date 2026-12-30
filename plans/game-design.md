@@ -243,6 +243,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - **Seven kinds:** cabin, beach house, pink dream house, man cave, gamer den, house of tomorrow, forest house. Free to change, with your own colors.
 - **Five sizes.** You grow it with house points: 10 for every round you win and 30 for the battle. They also buy things for the garden, such as a pool, a hoop, a swing or a statue of you.
 - **Alone, with your family, with your girlfriend or boyfriend, or with your bro.** Everybody has to say yes.
+- **Go inside and it is a real room.** One tap furnishes it like the house, with a sign made of light over the bed and one big thing in front of it: a guitar, a surfboard, a make-up table with a round mirror, a punching bag, an arcade machine, a floating planet or a fire stove. Every piece can be changed.
 - You walk along the street, ring the bell and look at other houses.
 - **It is a street of the game.** It tells nobody where somebody really lives.
 
