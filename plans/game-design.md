@@ -1,6 +1,6 @@
 # Game design: Popularity Battles
 
-This is the main design now, updated on 29 December 2026, evening (version 7). Numbers marked * are starting guesses to test with real players.
+This is the main design now, updated on 30 December 2026 (version 8). Numbers marked * are starting guesses to test with real players.
 
 ## In one sentence
 
@@ -30,29 +30,37 @@ Dress a character that looks like you, get matched against someone of your rank 
 - **Signals to your friends,** public gatherings, and a friends' place full of things to do.
 - **Following people,** and an algorithm of our own.
 - **Every battle is a beam on the globe** that anybody can open to help.
+- **A home page** that shows you, with the feed right behind it, so nobody feels the step between them.
+- **Battles over three days,** a new round every day.
+- **You buy at the store's own page.** We take no payments, ship nothing and take nothing back.
+- **Style storms, a world tour, dress codes, music rooms, houses, and a place that the group builds up over years.**
+- **Being active lifts you.** Who takes part is shown to more people. Nobody can buy that.
 - **Battles between anyone:** two neighbors or two strangers, not only for the ranking. A ranking of likes too.
 - **Getting votes is the game.** Players post on TikTok, share stories, and make WhatsApp groups to help each other. Stories grow out of that inside the app.
 - **Snipes are not ours.** Players may arrange them among themselves, but the app does not offer, run or allow them. See [Snipes](#snipes).
 
-## Two kinds of battle
+## A battle takes three days
 
-People need time to post and gather votes, so 15 minutes alone is too short for a real campaign.
+| | |
+| --- | --- |
+| Length | 3 days, one round a day |
+| Every round | A new look. Best of three wins |
+| Who votes | Everybody you can bring, plus people who find you in the feed or on the globe |
+| What it is worth | Points for your rank, points for your house, and points for the pot of your group |
 
-| | Quick battle | Big battle |
-| --- | --- | --- |
-| Length | 15 minutes* | 24 hours* |
-| Who votes | Strangers, swiping between two characters | Everyone you can bring, plus strangers |
-| What it is for | Something to do any time | The main event, and most of the ranking points |
+- **Why three days:** you have time to post and to ask people, you see how the other one reacts, and one bad day doesn't lose the battle.
+- **In the demo** a round takes about a minute, and a button says "It's tomorrow".
+- Friends can battle for fun, without points.
+- A battle is also a reason to come back: the count changes all day.
 
-You can play quick battles while your big battle runs. Checking your big battle is also a reason to come back.
-
-## How a big battle works
+## How a round works
 
 1. **Match.** The app searches in rings: your city, your country, your part of the world, the globe. Who fits: [who do I meet](#who-do-i-meet).
-2. **Campaign.** You share a vote link anywhere. It opens in the browser, with no download, so every battle also brings in new players.
-3. **Crews.** Groups inside the app that help each other get votes. A vote counts the moment it is given. The app has no way to store votes for later.
-4. **Blackout.** In the last hours the score is hidden, only for suspense.
-5. **Reveal.** Both counts go up side by side, and someone wins.
+2. **Dress.** You pick the look for today. Wearing the same one twice in a battle is allowed, but it says so.
+3. **Campaign.** You share a vote link anywhere. It opens in the browser, with no download, so every battle also brings in new players.
+4. **Crews.** Groups inside the app that help each other get votes. A vote counts the moment it is given. The app has no way to store votes for later.
+5. **Blackout.** In the last hours of the day the score is hidden, only for suspense.
+6. **Reveal.** Both counts go up side by side, and somebody wins the round.
 
 ## Snipes
 
@@ -71,16 +79,31 @@ The app writes a headline from what really happened, and makes it a card to shar
 - **Underdog:** a small town beats a capital.
 - **Comeback:** behind all day, won at the end.
 
+## Home
+
+- You stand on the runway of a fashion show, alive, with your name and your rank. Press the arrows and you wear another outfit.
+- **The closet is one press away,** big, on the right. Next to it: dress me, pose, place, music rooms. On the left: the theme, the biggest storm, your friends, your house.
+- **Your battle is the big button** at the bottom.
+- **The feed starts on the same runway.** Swipe up, and the next person comes towards you. There is no other page and no waiting. Swipe back up to the top, or press Home, and you stand there again.
+
 ## The feed
 
-- One person fills the screen, in a tunnel of light in their colors. The tunnel never stops moving, and people ride past in it when you swipe up. Hold and move sideways to see the back.
-- Six lists: **Following, For you, Shop, Trending, Theme, Near.**
-- **Like, Say, Battle, Try on.**
-- **Buy me.** The yellow button in the caption says what the clothes are, what they cost and if they ship. Press it for every piece: the store, the price, how long it takes, or "Ask" when the person didn't say it yet.
-- **Help.** If the person is in a battle right now, a small card at the side shows both faces and who leads. One press, and you stand in that battle and can vote.
+- One person fills the screen, walking or standing in the place they picked. Hold and move sideways to see the back.
+- Six lists: **Following, For you, Shop, Trending, Theme, Near.** All of them are swiped the same way.
+- **Like, Say, Try on, and Help me win.** Help is in the same row and bigger than the others: it shows both faces and who leads. Without a battle there is "Battle" instead.
+- **Press the clothes** to see what they are and where to get them. **Press longer** for more: who else wears it, something similar for less, save it, a gift, ask about it. The yellow button is gone.
 - Everybody sees a post. For one single post you can switch on "Only for some people", such as an outfit for a surprise party.
-- Shops can appear between the posts, and people who asked for help with their look.
 - When you have seen everything new, it says so. After that it starts again in a new order.
+
+## Buying
+
+1. You press a piece and see the store, the price and the days it takes.
+2. "Buy" opens **the store's own page at exactly that piece.** You pay the store.
+3. The store sends it, and the store takes it back. We hold no money and no parcels.
+4. You can follow the parcel in the app with its tracking number, **there and back.** Nobody has to do anything for that.
+5. The store pays us **50 cents** for an order that came from the app. The price for the buyer stays the same.
+
+**Waiting for Elliot:** should the store also pay a small part to the person whose look sold it? Example: 1 dollar for them, 50 cents for us.
 
 ## The algorithm: what is shown more, and what less
 
@@ -94,7 +117,9 @@ The rules are open. Every post has "Why this?", and Me has a page "How the feed 
 | **New today** | 13% |
 | **Close to you** | 9% |
 | **In a battle** right now | 5% |
+| **Wears the theme of the week, or started a storm** | 5% each |
 
+- **Taking part lifts you.** Entering the theme, playing your round, helping somebody, being in a storm and talking with people make your posts reach more people, up to 2.9 times as many*. Everybody sees what lifts them. It can't be bought.
 - **Every sixth place is for somebody new.** Everybody's first posts are shown to 200 people*, no matter who they are.
 - **Never** the same person twice in a row, never the same style three times.
 - **Goes down:** posts people swipe away at once, copied outfits, begging for likes.
@@ -112,8 +137,21 @@ The rules are open. Every post has "Why this?", and Me has a page "How the feed 
 
 ## Trending outfits
 
-- Whole outfits, such as "Quiet colors" or "Track jacket": how many people wear it today, how fast it grows, and **who wears it**.
-- Wear it too and post it, and you stand in that list with the others.
+- A feed like the others: number 1, then number 2, and so on. **You see the top person who wears it,** what it is called, how many people wear it today and how fast it grows.
+- Press the name for everybody who wears it. Wear it too and post it, and you stand in that list with the others.
+
+## Style storms
+
+- You post a look with something special in it. Others press **"Wear it too"** and post themselves in something similar from their own closet.
+- **10 people make a wind, 100 a storm, 1,000 a hurricane*.** It turns over the globe, and it carries the name of the person who started it.
+- **Similar is enough.** Only real, own clothes count, and one person counts once.
+- The first ten people are the "first wave" and stay on its page. A storm lasts about a week.
+- Jeans and a white shirt can't become a storm. A look needs something special.
+
+## World tour
+
+- You beat somebody from Lisbon, and Lisbon is stamped into your passport.
+- Only a small side thing under Me. It gives no points.
 
 ## Hashtags, trending and walls
 
@@ -180,16 +218,52 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 ## Friends: your beach
 
 - The beach of Tel Aviv, where the characters of your friends walk around together.
-- **Things to do:** dance on a floor of light where everybody follows your moves, keep a ball in the air, light fireworks over the sea, take a group photo, change the time of day, and show your big moves.
-- **Hello, for real:** a hug, a fist bump, a high five or a wave. You ask, and it only happens when the other person says yes. Everyone chooses what they like best, and who may ask.
+- **Your own dress code.** At the top of the beach anybody can start one: "Grandpa at the beach", all in red, until tonight. Everybody changes one after the other, and one press dresses you for it from your own closet.
+- **Dances, 2020 until today.** Seven dances of our own, one in the style of every year, and nine recorded from real dancers. Everybody does the same one, on the same beat.
+- **Fireworks need two.** You pick who lights them with you, and everybody has to hold at the same time. With one person they become hearts in your two colors. The more people hold, the bigger they get.
+- **Say** is not a form any more. A few things to say float by, you tap one, or you just write.
+- **"I need a moment".** A bubble around you for 5 or 10 minutes, for one person or for everybody. They are told nicely, nothing reaches you, and it pops by itself.
+- **Also there:** keep a ball in the air, take a group photo, change the time of day, and show your big moves.
+- **Hello, for real:** a hug, a fist bump, a high five or a wave. You ask, and it only happens when the other person says yes.
 - **Who's where:** the area or the street, only for friends. Never a house.
+- **Music.** Everybody shares their list from Spotify, YouTube, Apple Music and others, and recommends it. Only links to music apps are taken.
 - **Talk,** and **plans:** pick a place, a time and what to wear.
-- Everyone has a small house in their own colors, with a room and a closet inside. They decide who may come in: everyone, friends, best friends or nobody.
+
+## Our place: the game for years
+
+- **Everything everybody does** goes into one pot of the group: battles, votes, comments, dances.
+- **In the last three days of a season** the points buy wood, stone, glass and light, and you build together: lights over the square, a fire place, palms, a bar, a hot tub, a balloon, a lighthouse, a giant wheel.
+- At least half of the group has to say yes before something is built.
+- What you build stays for good, and every season brings new things. What you don't use stays for the next season.
+- **Nothing breaks when you are away,** and nobody can take anything from you.
+
+## Houses
+
+- **Everybody who joins gets a house in the city they pick.** Five houses stand in a block, and with every new person the city grows.
+- **Seven kinds:** cabin, beach house, pink dream house, man cave, gamer den, house of tomorrow, forest house. Free to change, with your own colors.
+- **Five sizes.** You grow it with house points: 10 for every round you win and 30 for the battle. They also buy things for the garden, such as a pool, a hoop, a swing or a statue of you.
+- **Alone, with your family, with your girlfriend or boyfriend, or with your bro.** Everybody has to say yes.
+- You walk along the street, ring the bell and look at other houses.
+- **It is a street of the game.** It tells nobody where somebody really lives.
+
+## Music rooms
+
+- Ten rooms, one for every kind of music, open day and night. You dance in a real 3D club with the people who are there.
+- **The host picks the songs,** and everybody else can wish for one. You can open your own room for your friends or for everybody.
+- All songs in the rooms were written for this app. In the finished app a host can also play Spotify or Apple Music: then everybody hears it from their own account. Why: [what is possible](../notes/possible-or-not.md).
+
+## Meeting somebody in a city
+
+- In a city, under Talk: **write, call without a face, or leave a sealed note.**
+- Only for people over 18. Both are mannequins until both want to be seen. No camera, no photos, no links, no numbers, no accounts.
+- **The guard reads every message before it arrives.** One bad one ends the talk, and that person is out for a day. Twice, and it is for good.
+- Five minutes. Then both decide if they want five more, and at the end if they want to stay in touch.
+- **Sealed notes:** you open one, and nobody else ever will. Five a day.
 
 ## Signals
 
 - One press: Party, Going to the beach, Coffee, Something to eat, Shopping, Playing ball, A walk, Music tonight, Movie night, Going for a drive, or your own words. Now, in an hour, tonight or tomorrow.
-- It pops up on your friends' phones with beams of light all over the screen. They press "I'm coming" or "Not now".
+- It pops up on your friends' phones with beams of light all over the screen. They press "I'm coming", "Not now", or **ask something first:** where exactly, who comes, what do we wear, or their own question.
 - **For everybody:** a public gathering stands on the map of the city as a fountain of light. Only at public places, only made by adults, only for adults. The app refuses homes and addresses.
 
 ## Your room
@@ -202,7 +276,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 
 - Press a shop in a city and walk in. The clothes hang on the racks, and everyone who is in there walks around. You can talk, and ask how something looks.
 - **Try on:** press a piece and your character wears it. It is only for trying. When you leave, it stays in the store.
-- **Buy:** if the store ships, you order in the app, pick a size and follow the parcel. When it arrives it hangs in your closet, marked Original. If the store doesn't ship, the app shows the way there.
+- **Buy:** the store's own page opens at that piece, see [buying](#buying). When it arrives it hangs in your closet, marked Original. If the store doesn't ship, the app shows the way there.
 
 ## Your cars and driving
 
@@ -228,7 +302,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 
 - **Scan all day.** One piece, a pile, or a photo of yourself. The app cuts every piece out, names it and hangs it up.
 - **Mix an outfit** from what you own. Save it, and it hangs in the closet too.
-- **My days** is a calendar of what you wore: by month, by year, and what people like on you.
+- **My days** is a calendar of what you wore: by month, by year, and what people like on you. Press a day, and the look comes up over the calendar with everything you can do: wear it, battle with it, post it again, hide it.
 - **Who sees it** is up to you: everyone, friends, best friends or nobody. For the closet, for the days, and how far back. Single pieces and single days can be hidden.
 - **At the top of the globe** the outfits stay visible to everyone. The face, the place and the closet can still be hidden. Without a face the character becomes a mannequin.
 
@@ -245,11 +319,14 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - Each one tells what it is, where it comes from and how it is worn. Most can be tried on, and you can ask for shops.
 - Clothes from a faith or a ceremony are shown with respect, and can't be tried on.
 
-## Shops and creators
+## Promoting clothes, and models
 
-- **Shops** show clothes on a mannequin in the feed, on their hashtag page and in their city.
-- **Creators** can pay a little to have an outfit seen by more people.
-- It always says "Paid". Being paid for never adds a like or a vote.
+- **Anybody can promote a piece** for a sum they choose, from 2 dollars*. Also people who only start, and people who let a supplier send it.
+- They give the link to exactly that piece, and **the real number of days until it arrives. Everybody sees that number.**
+- It always says "Paid". It never adds a like or a vote, and at most one of ten places in the feed is paid*.
+- **Models.** A store that needs a model finds one in the app. The digital twin of a real person wears the clothes, and the store gets pictures.
+- **The twin belongs to the person.** They say yes to every single job, set their own price, say what they don't wear, and are paid every time. Only for people over 18.
+- **Example split, waiting for Elliot:** 80% for the model, 20% for the app.
 
 ## Real clothes, real photos
 
@@ -285,7 +362,13 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 
 ## Poses
 
-19 ways to stand, from natural to "Couture turn", "Vogue" and "Hands in pockets". They are free. Selling extra ones is possible, see [what is possible](../notes/possible-or-not.md).
+25 ways to stand, from natural to "Couture turn", "Dust off the shoulder" and "Sitting". They are free. In version 8 they were made new: built on recordings of real people, with hands and fingers that move all the time.
+
+## Places
+
+- **The fashion show** is where everybody starts: a long runway, people on both sides who watch and film, models in the back.
+- Six more: photo studio, rooftop court, club, sneaker vault, flower room, dressing room. And your own room, your cars and the tunnels of light.
+- You pick one for yourself in the settings or on the home page, and another one for a single post if you like.
 
 ## Moves
 
@@ -333,6 +416,10 @@ Friends can always battle for fun, without points.
 - **Inside a country** its cities compete in a table. **Between countries** there are tables too, but no country is set against another one by name.
 - **City match of the week:** two cities from different parts of the world, friendly, with a gold light for the winner.
 
+### Your rank has a color
+
+Number 1, top 10, top 100, top 1,000 and top 10,000 each have their own color. It is next to your name on your page, in battles, when you arrive and in every league list, so everybody sees who is where.
+
 ### Your light shows your rank
 
 | Light | Points* | Opens |
@@ -377,6 +464,10 @@ The season is a story in five chapters:
 | 8 and 9 | **The last hundred** | The top 100 of the globe only meet each other. Everybody else decides with votes, until the last night |
 
 - **Restart:** everyone falls halfway back to 1,000 points. So a good player starts higher, but nobody is out of reach. You keep your character, your clothes, your lights and your prizes.
+- **Three building days** at the end, see [our place](#our-place-the-game-for-years).
+- **Two days to look back:** your most loved look, your loudest friend, your color of the season, and **who dressed most like you.**
+- **People make the next themes.** Three times in a season, for two evenings, a closet falls out of the sky. You build a look out of the pile, give it a name, and everybody votes. The three with the most votes are themes of the next season.
+- **Later, not now:** "The Mask", where nobody knows who is who, as the theme of a season. And battles that change with every season.
 - Each season has its own look and its own Crown and Legend lights. Season 1 is "Glass garden".
 
 ## Lines we do not cross
@@ -397,7 +488,7 @@ The season is a story in five chapters:
 
 | | PUBG Mobile Popularity Battle | TikTok LIVE battle | Ours |
 | --- | --- | --- | --- |
-| Length | A new opponent every 3 days | About 5 minutes, live | 15 minutes or 24 hours |
+| Length | A new opponent every 3 days | About 5 minutes, live | 3 days, 3 rounds |
 | Who can play | Players of the shooter game | People who can go live | Anyone with a phone |
 | What decides it | Popularity gifts | Gifts and likes | One vote per person |
 | Matching | Evenly matched | You invite someone | By rank and reach, automatic |

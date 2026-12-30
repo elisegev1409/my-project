@@ -1,6 +1,6 @@
 # Ideas and answers
 
-Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 to 6 are in the app, with his changes. 7 to 18 have no answer yet.** Updated on 29 December, evening.
+Suggested by Claude on 28 December 2026. Elliot decides which ones to add. **1 to 6 are in the app, with his changes. 7 to 18 have no answer yet.** Updated on 30 December.
 
 ## In the app
 
@@ -21,6 +21,8 @@ Closet, calendar, companion, fashion library, richer lights by rank, promotion f
 
 Since version 7 also: signals and gatherings, following, the ranking system with its season story, battles as beams on the globe, trending outfits, the shop feed, "Buy me", the open algorithm, big moves, fire from the eyes, real hugs, and games on the beach of your friends.
 
+Since version 8 also: Home, battles over three days, style storms, the world tour, dress codes, dances, fireworks together, the bubble, music lists and rooms, houses, the place of the group, talking with somebody in a city, promoting clothes, models, making a theme, and the look back at the end of a season.
+
 ## Waiting for a yes or no
 
 | Idea | Claude's advice |
@@ -39,7 +41,7 @@ The reasons and prices are in [what is possible](../notes/possible-or-not.md).
 | 9 | **Call the winner** | People who are not in a battle guess who will win. Good guessers climb their own ranking. Points only, never money. | Something to do between battles, also for people who never battle. |
 | 10 | **City against city** | For one weekend two cities face each other, and every like counts for your side. | People bring their friends to help their city. A small version is in the season page now: the city match of the week. |
 | 11 | **Clothes that level up** | Every piece in your closet remembers its battles. "This red jacket won 7 times." After 10 wins it glows on the hanger. | Your lucky jacket becomes a real thing, and old clothes become worth something. |
-| 12 | **Dress code rooms** | You make a room for a wedding, a birthday or a night out and set the dress code. Guests show what they will wear before the day. | No two people come in the same dress. A reason to use the app for people of 30, 45 and 60. |
+| 12 | **Dress code rooms** (a small version is in the app: a dress code for your friends) | You make a room for a wedding, a birthday or a night out and set the dress code. Guests show what they will wear before the day. | No two people come in the same dress. A reason to use the app for people of 30, 45 and 60. |
 | 13 | **What my city wears today** | One look in the morning: the weather, what people near you wear, and one outfit from your own closet. | Useful every single day, also for people who never battle. |
 | 14 | **Helpers' league** | A ranking for people who help others win: votes, ideas, kind comments. The best ones get wings of light. | Not everybody wants to be looked at. Helpers get their own fame. |
 | 15 | **Golden hour** | Every day one city in the world turns gold for one hour. Whoever posts from there is shown to the whole globe. | Small cities get their moment too, and everybody waits for theirs. |
