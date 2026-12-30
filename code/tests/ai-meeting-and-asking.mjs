@@ -8,7 +8,7 @@ S0.json=async(i,o)=>{__calls.push(String(i).slice(0,60)+' | '+JSON.stringify(o||
  if(/You sent your friends this signal/.test(t))return{a:'By the river, next to the big tree. Bring a jacket.'};
  if(/protect people in a fashion app/.test(t))return{ok:true};return{}};
 S0.limits=async()=>({images:true,webSearch:true});window.claude={use:async n=>n=='sample'?S0:null};`});
-await p.w(1500);await p.still();await p.sim();await p.ev(()=>{S.seen['sg'+iso(now)]=1;S.seen.of=iso(now);S.seen.f=1;S.age='18';S.meet.ok=1;$('hint').hidden=true});let bad=0;const ok=(n,v)=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n,v===true?'':JSON.stringify(v))};
+await p.w(1500);await p.still();await p.sim();await p.ev(()=>{S.seen['sg'+iso(now)]=1;S.seen.of=iso(now);S.seen.f=S.seen.f8=1;S.age='18';S.meet.ok=1;$('hint').hidden=true});let bad=0;const ok=(n,v)=>{if(!v)bad++;console.log(v?'ok  ':'FAIL',n,v===true?'':JSON.stringify(v))};
 await p.ev(()=>show('friends'));await p.w(2500);await p.ev(()=>{sigAsk(SIGF[0],()=>0)});await p.w(400);await p.ev(()=>{[...$('pop').querySelectorAll('button')].find(b=>/Where exactly/.test(b.textContent)).click()});await p.w(1500);
 ok('answer on a signal comes from the AI',await p.ev(()=>/By the river/.test($('pop').textContent)&&$('pop').querySelector('.qas').textContent));
 await p.ev(()=>{unpop();meetPage('text',2)});await p.w(7000);ok('somebody was found',await p.ev(()=>MT.p?.n));

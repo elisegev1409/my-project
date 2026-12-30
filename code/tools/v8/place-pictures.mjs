@@ -1,6 +1,6 @@
 // still pictures of the places: the light tunnels, my room, my cars. node mkw.mjs
 import {open} from '../../tests/open.mjs';import {execSync} from 'child_process';const p=await open(460,620,{dpr:1,long:900});await p.w(3000);await p.still();
-await p.ev(()=>{S.seen.f=1;$('hint').hidden=true;hush();clearCards?.();const d=document.createElement('div');d.id='mkw';d.style.cssText='position:fixed;inset:0;z-index:99999;background:#000';document.body.append(d);window.SHOOT=async(n)=>{FILM.qual=2;STAGE.q=1;STAGE.thrift=0;STAGE.size(460,620);for(let i=0;i<n;i++)STAGE.step(.06,i<n-1)}});
+await p.ev(()=>{S.seen.f=S.seen.f8=1;$('hint').hidden=true;hush();clearCards?.();const d=document.createElement('div');d.id='mkw';d.style.cssText='position:fixed;inset:0;z-index:99999;background:#000';document.body.append(d);window.SHOOT=async(n)=>{FILM.qual=2;STAGE.q=1;STAGE.thrift=0;STAGE.size(460,620);for(let i=0;i<n;i++)STAGE.step(.06,i<n-1)}});
 const P='../app/pics/',keep=(n,box)=>execSync(`python3 -c "
 from PIL import Image
 i=Image.open('pictures/mk.png').convert('RGB').crop(${box||'(0,0,460,620)'});i.resize((300,int(300*i.height/i.width)),Image.LANCZOS).save('${P}w_${n}.webp',quality=80,method=6);print('${n}')"`,{stdio:'inherit'});

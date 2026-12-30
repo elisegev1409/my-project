@@ -2,7 +2,7 @@
 // node all8.mjs name    env: NO3D=1  W=360 H=640  URL=...  RM=1 (less movement)  PIC=1  FROM=0 TO=99
 import {open} from './open.mjs';const out=process.argv[2]||'all',W=+(process.env.W||412),H=+(process.env.H||849);
 const p=await open(W,H,{dpr:1,url:process.env.URL,long:700,ctx:process.env.RM?{reducedMotion:'reduce'}:{},init:process.env.NO3D?"const g=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...a){return/webgl/.test(t)?null:g.call(this,t,...a)}":undefined});
-await p.w(1500);await p.ev(()=>{S.seen['sg'+iso(now)]=1;S.seen.of=iso(now);S.seen.f=1;S.age='18';S.meet.ok=1;$('hint').hidden=true});if(!process.env.NO3D){await p.still();await p.sim()}
+await p.w(1500);await p.ev(()=>{S.seen['sg'+iso(now)]=1;S.seen.of=iso(now);S.seen.f=S.seen.f8=1;S.age='18';S.meet.ok=1;$('hint').hidden=true});if(!process.env.NO3D){await p.still();await p.sim()}
 const J=[
 ['home','goHome()'],['following','sort=1;show("feed");feed()'],['foryou','sort=0;show("feed");feed()'],['list2','sort=2;feed()'],['list3','sort=3;feed()'],['trending','sort=4;feed()'],['theme list','sort=5;feed()'],
 ['feed 2','sort=0;feed();goTo(2)'],

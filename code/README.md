@@ -71,6 +71,8 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
 | `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
 | `every-page.mjs` | Opens all 84 pages once: any errors, does anything stick out on the side? Also with `NO3D=1`, `W=360 H=640` and with pictures |
+| `first-tips.mjs` | Does each small tip come at the right moment, and only once? |
+| `ai-meeting-and-asking.mjs` | Does the guard stop bad messages, and are people under 18 kept out? With a stand-in for the AI |
 | `whole-battle.mjs` | Plays one battle over three days, from the start to the next one |
 | `houses.mjs`, `pictures-of-steps.mjs out steps/friends.js` | Pictures of the houses, and of any list of steps from the folder `steps` |
 | `what-changed-online.py` | Which files are new or changed compared with the version online? |
