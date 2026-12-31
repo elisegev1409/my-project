@@ -2,8 +2,8 @@
 
 | Folder | What it is |
 | --- | --- |
-| [app](app/index.html) | The app, version 8 |
-| [tools](tools) | Scripts that prepare the people, clothes, places, cities, cars and pictures. `tools/v8` has the newest ones, `tools/v7` the ones before |
+| [app](app/index.html) | The app, version 9 |
+| [tools](tools) | Scripts that prepare the people, clothes, places, cities, cars and pictures. `tools/v9` has the newest ones, `tools/v8` and `tools/v7` the ones before |
 | [tests](tests/press-everything.mjs) | Scripts that play through the app and look for errors |
 | [demo](demo/index.html) | The first cartoon demo. Kept for history. |
 
@@ -17,12 +17,18 @@ To run the app on a computer, open a terminal in `code/app`, run `python3 -m htt
 | `film.js` | The camera: glow, reflections, soft background, light beams, film colors |
 | `tunnel.js` | The tunnel of light behind the people. It never stops moving and takes over each person's colors |
 | `set.js`, `furn.js`, `room.js`, `store.js`, `garage.js` | Places that are really built in 3D: a bedroom, a store, a garage, with their furniture |
-| `catwalk.js`, `sets2.js`, `club.js` | The fashion show with its audience, the studio, the rooftop court, the sneaker vault, the flower room, the dressing room, and the club with its dancers |
+| `worlds9.js`, `sets2.js`, `club.js` | The 14 worlds a post can stand in: desert, pool, crystals, paper, studio, club, stadium, alley, court, sneaker vault, arches, balloons, flowers, dressing room |
+| `stores9.js` | 54 store marks drawn by us, and the world that is built out of a logo, also out of your own |
+| `garm.js`, `looks.js` | The clothes: sewn garments on the body, cloth that moves, prints, buttons, stitches, and which cut fits to what |
+| `shoes9.js` | Kinds of shoes and the shoe studio |
+| `feel9.js` | "Feel it": stroking a piece, the shaking, the sound, the wind |
+| `ads9.js` | The Showroom: paid posts, real photos and videos, "Put it on me", the world of your own store |
+| `plans.js`, `wx.js` | The calendar with friends, and the weather |
 | `street.js`, `houses.js` | Streets with seven kinds of houses, your own house and garden, living together, and the place of the group with its building days |
-| `home.js` | The home page at the front of the runway |
+| `home.js` | The home page, and choosing a world |
 | `core.js`, `start.js` | What the app remembers, windows, tabs, starting up, meeting people who are here right now |
-| `feed.js`, `page.js`, `battle.js` | The feed with its six lists, a person's page with closet and days, the battle over three days |
-| `algo.js` | The algorithm: the order of the feed, "Why this?", trending outfits, the shop feed |
+| `feed.js`, `page.js`, `battle.js` | The feed with its seven lists, a person's page with closet and days, the battle over three days |
+| `algo.js` | The algorithm: the order of the feed, what it learns, the three dots, "Why did you wear this?", the shop feed |
 | `buy.js` | Pressing the clothes, the store's own page, following a parcel there and back |
 | `storm.js` | Style storms and the world tour |
 | `season8.js` | What lifts you in the feed, the game that makes the themes of the next season, the look back at the end |
@@ -43,17 +49,17 @@ To run the app on a computer, open a terminal in `code/app`, run `python3 -m htt
 | `shopin.js` | Walking into a store, trying on, ordering |
 | `friends.js` | The beach, who's where, talking, plans |
 | `me.js`, `closet.js`, `days.js`, `rooms.js` | The Me tab, the closet, the calendar, your own room |
-| `real.js`, `art.js`, `cloth.js` | Real clothes on the body, pictures of clothes, fabrics |
+| `real.js`, `art.js`, `cloth.js` | The list of real pieces, pictures of clothes, fabrics |
 | `scan.js`, `scanui.js`, `faces.js` | Reads a photo: finds the body, face and clothes, and puts them on the character |
 | `really.js`, `mine.js` | Is this photo real, or AI? Are these clothes yours, and in your room? |
-| `dress.js` | Getting dressed by others, going live, sharing outside |
+| `dress.js` | Getting dressed by others, the guard against joke outfits, going live, sharing outside |
 | `lib.js`, `libdata.js` | The fashion library: 228 styles in 20 groups |
 | `pal.js` | The companion: talks, listens, stops when you speak, dresses you and designs your room |
 | `poses.js`, `places.js`, `song.js`, `data.js`, `data6.js`, `meta.js` | Poses, old still places, songs, demo people, clothes and shops, facts about the 3D people |
-| `people`, `wear`, `places`, `pics` | 21 people with their movements and the streets of 1,000 cities, 186 real pieces of clothing, places and house fronts, small pictures |
+| `people`, `wear`, `wear3`, `places`, `pics` | 21 people with their movements and the streets of 1,000 cities, 242 pieces of clothing with 46 kinds of shoes, the 47 sewn cuts for both bodies, places and house fronts, small pictures |
 | `m_*.js`, `tf-bundle.js`, `car.js`, `garb.js` | The scanner, the AI detector, the car and the sewn clothes. They load only when somebody needs them |
 
-**The version online has fewer files.** `tools/v8/bundle.py` puts the many small scripts together into a few, because an artifact can hold 512 files at most. Nothing else changes.
+**The version online has fewer files.** `tools/v9/bundle.py` puts the many small scripts together into a few, because an artifact can hold 512 files at most. Nothing else changes.
 
 Colors and buttons are in `skin.css`. `style.css` and `more.css` hold the layout.
 
@@ -70,9 +76,15 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 | `no-3d.mjs`, `no-3d-new-places.mjs` | Does it work on a phone without 3D, and does it come back when the phone takes the 3D away? |
 | `two-phones.mjs` | Do two people see each other in a store and on the road? With a stand-in for the connection |
 | `my-room-or-not.mjs folder` | Do clothes from my own room go in, and do clothes from another place wait? |
-| `every-page.mjs` | Opens all 84 pages once: any errors, does anything stick out on the side? Also with `NO3D=1`, `W=360 H=640` and with pictures |
+| `every-page.mjs` | Opens all 103 pages once: any errors, does anything stick out on the side? Also with `NO3D=1`, `W=360 H=640` and with pictures |
 | `first-tips.mjs` | Does each small tip come at the right moment, and only once? |
 | `ai-meeting-and-asking.mjs` | Does the guard stop bad messages, and are people under 18 kept out? With a stand-in for the AI |
+| `home-button.mjs` | Does the Home button bring you home at once, from 15 different places? |
+| `next-post-ready.mjs` | Is the next post with its world ready before you swipe? |
+| `ads-with-real-files.mjs`, `own-logo.mjs`, `put-it-on-me.mjs` | Do a real photo, a real video and an own logo work? Put your own test files where the script says |
+| `scan-a-jacket.mjs` | Does a jacket from a photo sit on the character, with its sleeves? |
+| `hands.mjs`, `wrists.mjs`, `people-close-up.mjs`, `cloth-moving.mjs` | Pictures of hands, wrists, clothes from close by and cloth in motion, to look at |
+| `worlds.mjs`, `store-worlds.mjs`, `feed-lists.mjs`, `walking-in-your-world.mjs`, `first-moment.mjs`, `pages-side-by-side.mjs` | Pictures of all worlds, of the worlds of the stores, of a feed list, of walking, of the first seconds, and of any pages next to each other |
 | `whole-battle.mjs` | Plays one battle over three days, from the start to the next one |
 | `houses.mjs`, `pictures-of-steps.mjs out steps/friends.js` | Pictures of the houses, and of any list of steps from the folder `steps` |
 | `what-changed-online.py` | Which files are new or changed compared with the version online? |
@@ -93,7 +105,13 @@ They need `npm install playwright` and Chrome, and the app running on port 8123.
 
 ## The tools
 
-**New in version 8:** `life8.py` and `poses8.py` build the living poses out of recordings, `dance8.py` the dances, `strut8.py` the walk of the fashion show. `crowd.mjs`, `atlas8.py` and `atlasd.py` photograph our own 3D people for the audience and the club, `posepics.mjs` makes the small pictures of the poses. `chk/names.mjs` finds names that two scripts both use, and names that don't exist.
+**New in version 9**
+
+- **The clothes** (`v9/clothes`): `garms.py` holds the sewing patterns, `sim.py` sews them and drops them on the body, `exp.py` writes them for the phone, `shoe.py` makes the shoes, `skin.py` the hands and the skin. The bodies come from MakeHuman (CC0).
+- **The catalog:** `cuts9.py` says which piece has which cut, `photo.mjs` photographs all 242 pieces, `packwear9.py` packs the pictures.
+- **Pictures of worlds, posts and poses:** `stills.mjs`, `post-pictures.mjs`, `posepics.mjs`, `entrances.mjs`.
+
+**From version 8:** `life8.py` and `poses8.py` build the living poses out of recordings, `dance8.py` the dances, `strut8.py` the walk of the fashion show. `crowd.mjs`, `atlas8.py` and `atlasd.py` photograph our own 3D people for the audience and the club, `posepics.mjs` makes the small pictures of the poses. `chk/names.mjs` finds names that two scripts both use, and names that don't exist.
 
 They need Blender as a Python module and the Rocketbox library. The folders at the top of each script are those of the computer they were made on.
 

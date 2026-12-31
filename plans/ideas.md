@@ -21,7 +21,7 @@ Closet, calendar, companion, fashion library, richer lights by rank, promotion f
 
 Since version 7 also: signals and gatherings, following, the ranking system with its season story, battles as beams on the globe, trending outfits, the shop feed, "Buy me", the open algorithm, big moves, fire from the eyes, real hugs, and games on the beach of your friends.
 
-Since version 8 also: Home, battles over three days, style storms, the world tour, dress codes, dances, fireworks together, the bubble, music lists and rooms, houses, the place of the group, talking with somebody in a city, promoting clothes, models, making a theme, and the look back at the end of a season.
+Since version 9 also: worlds for every post and every store, the Showroom, "Feel it", the shoe studio, a calendar with friends and the weather. Since version 8: Home, battles over three days, style storms, the world tour, dress codes, dances, fireworks together, the bubble, music lists and rooms, houses, the place of the group, talking with somebody in a city, promoting clothes, models, making a theme, and the look back at the end of a season.
 
 ## Waiting for a yes or no
 

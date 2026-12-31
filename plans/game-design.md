@@ -1,6 +1,6 @@
 # Game design: Popularity Battles
 
-This is the main design now, updated on 30 December 2026 (version 8). Numbers marked * are starting guesses to test with real players.
+This is the main design now, updated on 31 December 2026 (version 9). Numbers marked * are starting guesses to test with real players.
 
 ## In one sentence
 
@@ -81,19 +81,36 @@ The app writes a headline from what really happened, and makes it a card to shar
 
 ## Home
 
-- You stand on the runway of a fashion show, alive, with your name and your rank. Press the arrows and you wear another outfit.
+- You stand in your own world, alive, with your name and your rank. The first time you open the app, you walk out of it towards you. Press the arrows and you wear another outfit.
 - **The closet is one press away,** big, on the right. Next to it: dress me, pose, place, music rooms. On the left: the theme, the biggest storm, your friends, your house.
+- **The weather** stands next to your rank. Press it and you see today and the next days, and what fits.
 - **Your battle is the big button** at the bottom.
-- **The feed starts on the same runway.** Swipe up, and the next person comes towards you. There is no other page and no waiting. Swipe back up to the top, or press Home, and you stand there again.
+- **The Home button brings you here at once,** from anywhere in the app. Swipe up and the feed starts, as often as you like.
 
 ## The feed
 
-- One person fills the screen, walking or standing in the place they picked. Hold and move sideways to see the back.
-- Six lists: **Following, For you, Shop, Trending, Theme, Near.** All of them are swiped the same way.
+- One person fills the screen, walking or standing. Hold and move sideways to see the back.
+- **Every post is its own world.** Whoever posts picks one of 14 built worlds, each in three versions and in any colors, a tunnel of light, their room or their cars. Swipe, and the whole world slides away with the person.
+- Seven lists: **Following, For you, Shop, Showroom, Trending, Theme, Near.** All of them are swiped the same way.
 - **Like, Say, Try on, and Help me win.** Help is in the same row and bigger than the others: it shows both faces and who leads. Without a battle there is "Battle" instead.
-- **Press the clothes** to see what they are and where to get them. **Press longer** for more: who else wears it, something similar for less, save it, a gift, ask about it. The yellow button is gone.
+- **Press the clothes** to see what they are and where to get them, shoes too. **Press longer** for more: who else wears it, something similar for less, save it, a gift, ask about it.
+- **Three small dots** hold the rest: send it to a friend or to another app, repost, save, copy the link, interested, not interested, don't show me this person, report.
+- **"Why did you wear this?"** Under your own post you can answer with one press: a date, the theme of the week, it rains, my team plays, an old favorite. People see it, and it lifts the post a little.
 - Everybody sees a post. For one single post you can switch on "Only for some people", such as an outfit for a surprise party.
 - When you have seen everything new, it says so. After that it starts again in a new order.
+
+## The Showroom: only promotion
+
+- A list of its own. **Everything in it is paid, and it says so.**
+- **Real photos and videos** of real people in their own clothes or in the clothes of a store, up to 20 seconds. Or the character of a paid model.
+- **"Put it on me":** the ad turns into you, wearing that piece. Press again and the real picture is back.
+- **"Feel it":** stroke the cloth with your finger. It moves, it makes its sound, and the phone shakes in the rhythm of the fabric: jeans in small steps, silk almost not at all. Next to it: thickness, touch, stretch, and what weather it is good for.
+
+## The world of a store
+
+- **The logo becomes the place.** Six kinds: liquid metal, a neon wall, a big balloon, sunlight through the logo, a wall of flowers, a tunnel of light.
+- A store puts in its own logo, picks the kind and the colors, and everybody who sees its clothes stands in that world. The 54 example stores have marks we drew ourselves.
+- The logo of a known brand is refused, unless it is theirs.
 
 ## Buying
 
@@ -107,7 +124,7 @@ The app writes a headline from what really happened, and makes it a card to shar
 
 ## The algorithm: what is shown more, and what less
 
-The rules are open. Every post has "Why this?", and Me has a page "How the feed works".
+This page is for us. The app itself doesn't explain it.
 
 | What counts for "For you" | How much* |
 | --- | --- |
@@ -125,6 +142,8 @@ The rules are open. Every post has "Why this?", and Me has a page "How the feed 
 - **Goes down:** posts people swipe away at once, copied outfits, begging for likes.
 - **Never gets in:** AI pictures, clothes that aren't yours, insults, nudity, hidden ads.
 - **It never uses** your religion, your body or where your family is from.
+- **Saying why you wore it** lifts a post a little*.
+- **It learns from what you do:** looking to the end, turning somebody around, pressing the clothes, trying on, swiping away.
 - **Your taste stays on your phone,** and you can wipe it with one press.
 - **Following** has no algorithm. It is the people you follow, newest first.
 - **Trending** means faster than on a normal day, not simply big. Ten posts of one person count once. Nobody can pay to be in it.
@@ -212,6 +231,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - **You choose who it is:** Bestie, Bro, Big sister, Coach, Calm friend, or in your own words. With a girl's or a boy's voice, a face and a name.
 - **It listens.** The moment you start talking, it stops and hears you out.
 - **It knows your closet** and dresses you only from what you own. It also knows the theme of the week and who you battle next.
+- **It knows the weather,** now and for the next days, and says it: "It rains from four, take the coat".
 - It never says anything about your body, skin, age, religion or gender.
 - In the finished app we connect our own AI and voice service, which costs money for every minute.
 
@@ -227,7 +247,8 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - **Hello, for real:** a hug, a fist bump, a high five or a wave. You ask, and it only happens when the other person says yes.
 - **Who's where:** the area or the street, only for friends. Never a house.
 - **Music.** Everybody shares their list from Spotify, YouTube, Apple Music and others, and recommends it. Only links to music apps are taken.
-- **Talk,** and **plans:** pick a place, a time and what to wear.
+- **Plans:** a calendar of the month. Press a day and plan something with your friends: what it is, where, when, who comes and what to wear. They answer if they are in, and the calendar knows the weather of the next days.
+- **Talk.**
 
 ## Our place: the game for years
 
@@ -289,7 +310,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 
 ## What I'm doing
 
-- 17 choices, such as "Going to play soccer", "On a date" or "Getting coffee". It floats above your head, and the place around you changes with it.
+- 17 choices, such as "Going to play soccer", "On a date" or "Getting coffee". It floats above your head, and the world around you changes with it: soccer puts you into the stadium tunnel, a date on the rooftop by the pool.
 - **Sleeping:** people who open your page find you asleep in bed, in your pajamas. It is also the sign for **"Do not disturb"**. Nothing rings. Battles, hugs and signals wait, and in the morning you get it all at once.
 - **Offline is asleep too.** So everybody understands at once why somebody doesn't answer.
 
@@ -303,6 +324,8 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 
 - **Scan all day.** One piece, a pile, or a photo of yourself. The app cuts every piece out, names it and hangs it up.
 - **Mix an outfit** from what you own. Save it, and it hangs in the closet too.
+- **Shoes** have their own shelf with ten kinds: high tops, court sneakers, runners, two kinds of boots, loafers, flats, heels, sandals and slides. Every outfit in the app has shoes.
+- **Shoe studio:** pick a kind and give every part its own color, from the sole to the laces.
 - **My days** is a calendar of what you wore: by month, by year, and what people like on you. Press a day, and the look comes up over the calendar with everything you can do: wear it, battle with it, post it again, hide it.
 - **Who sees it** is up to you: everyone, friends, best friends or nobody. For the closet, for the days, and how far back. Single pieces and single days can be hidden.
 - **At the top of the globe** the outfits stay visible to everyone. The face, the place and the closet can still be hidden. Without a face the character becomes a mannequin.
@@ -313,6 +336,7 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 - People dress a copy of your character. The idea goes to your private box. Nobody else sees it.
 - You say yes or no, and see where to buy each piece. Your public character only wears it after you scanned the real clothes.
 - Whoever helped gets thanked. A no is never shown as a no.
+- **The guard stops jokes.** It looks at what somebody puts on you and at their message. Clothes you never wear, sent to laugh at you, don't arrive. **What you wear yourself is always your own choice.**
 
 ## The fashion library
 
@@ -323,6 +347,8 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 ## Promoting clothes, and models
 
 - **Anybody can promote a piece** for a sum they choose, from 2 dollars*. Also people who only start, and people who let a supplier send it.
+- **Four ways to show it:** a real photo, a real video, your own character, or a model.
+- **The background is the world of your store,** see [above](#the-world-of-a-store).
 - They give the link to exactly that piece, and **the real number of days until it arrives. Everybody sees that number.**
 - It always says "Paid". It never adds a like or a vote, and at most one of ten places in the feed is paid*.
 - **Models.** A store that needs a model finds one in the app. The digital twin of a real person wears the clothes, and the store gets pictures.
@@ -342,8 +368,9 @@ The last four can never be bought. Coins buy looks and arrivals only, never vote
 | --- | --- | --- |
 | Realistic people | Yes | 21 people to start from, from Microsoft's Rocketbox library, which is free for commercial use under the MIT license. ([Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)) Weight, shoulders, waist, hips, height, skin, hair and eyes can be changed. |
 | Your face on the character | Yes | Works in our app: one photo, 468 points found by the phone. The skin follows your own tone. Services such as Avaturn and MetaPerson also shape the head to match, with paid plans at $800 a month. ([comparison](https://neocortex.link/blog/best-avatar-creators-for-games)) |
-| Your clothes from a photo | Yes | Works in our app: colors, prints, logos and where each piece ends. A very different shape, such as a wide coat, keeps the shape of the body. |
-| The exact garment in 3D | Getting there | Tools such as Meshy make 3D clothing from reference photos. ([Meshy](https://www.meshy.ai/topics/ai-3d-in-practice/ai-3d-models-virtual-try-on)) Quality and price need testing. |
+| Clothes that move like cloth | Yes | Works in our app since version 9: 36 cuts for each body, sewn on the computer out of flat parts. Hems, sleeves and skirts keep moving, and the cloth reacts when you touch it. |
+| Your clothes from a photo | Yes | Works in our app: it picks the cut that comes closest and puts your colors, prints and logos on it. |
+| The exact garment in 3D, with its own cut | Getting there | Tools such as Meshy make 3D clothing from reference photos. ([Meshy](https://www.meshy.ai/topics/ai-3d-in-practice/ai-3d-models-virtual-try-on)) Quality and price need testing. |
 
 ### Finding the real garment online (Elliot's idea)
 
@@ -363,13 +390,16 @@ Later: build the exact 3D garment from the shop's pictures and yours, and save i
 
 ## Poses
 
-25 ways to stand, from natural to "Couture turn", "Dust off the shoulder" and "Sitting". They are free. In version 8 they were made new: built on recordings of real people, with hands and fingers that move all the time.
+25 ways to stand, from natural to "Couture turn", "Dust off the shoulder" and "Sitting". They are free, and built on recordings of real people. The hands are new since version 9: with nails, creases and knuckles, and a wrist that keeps its shape when it turns.
 
 ## Places
 
-- **The fashion show** is where everybody starts: a long runway, people on both sides who watch and film, models in the back.
-- Six more: photo studio, rooftop court, club, sneaker vault, flower room, dressing room. And your own room, your cars and the tunnels of light.
-- You pick one for yourself in the settings or on the home page, and another one for a single post if you like.
+- **14 built worlds,** three versions of each, in any colors. For everybody: Desert ring, Rooftop pool, Crystal cave, Paper world, Photo studio, Club. Bold: Stadium tunnel, Neon alley, Rooftop court, Sneaker vault. Soft: Pastel arches, Bow and balloons, Flower room, Dressing room. **Everybody can take any of them.**
+- Eight tunnels of light, your own room and your cars.
+- The desert, the pool and the stadium know what time it is.
+- You pick one for yourself in the settings or on the home page, and another one for every post.
+- If you choose "walking", you walk to the back of your world, turn around and come back.
+- **The fashion show is put aside.** Maybe later.
 
 ## Moves
 

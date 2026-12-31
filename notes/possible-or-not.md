@@ -2,6 +2,49 @@
 
 Answers to Elliot's questions. "In the app" means you can try it in the demo now.
 
+## Fifth list from 31 December 2026
+
+### Can we pay the person who wore it?
+
+**Yes. The store pays, we only pass it on.** An example with a jacket for 59 dollars, if the store gives 15%:
+
+| Who | What they get |
+| --- | --- |
+| The store | about 50 dollars, and a new customer |
+| The person whose look sold it | about 6 dollars |
+| Us | about 3 dollars |
+
+- **Why a store wants that:** it pays only when something is sold. An ad for one new customer in fashion costs [about 66 dollars](https://loyaltylion.com/blog/blog-average-cac-ecommerce) in one study, [90 dollars](https://eightx.co/blog/average-cac-ecommerce-vertical) in another and [129 dollars](https://www.clickpost.ai/en-us/blog/customer-acquisition-vs-retention-statistics) in a third.
+- **Others do it already.** On LTK, creators get [10 to 20%](https://archive.com/blog/ltk-pricing) from many stores. Bounty paid normal customers for their videos, for one brand [1 dollar for every 100 views](https://fastcompany.com/90756003/jones-road-paying-customers-tiktok-bounty-marketing), and [only people over 18](https://techcrunch.com/2022/08/02/bounty-raises-4-7m-to-help-everyday-tiktokers-make-money-from-reviews).
+- **What can go wrong:** Flip also paid its users. It had raised [about 240 million dollars and was worth more than a billion](https://www.beautyindependent.com/?p=173754), and it [closed in August 2025](https://beautymatter.com/articles/tech-start-up-flip-once-valued-at-1-billion-shutters). It never gave a reason. Many say it gave away too much. **So we never pay out of our own pocket.**
+- **It has to be said.** The [United States](https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking?mode=jqm) and the [European Union](https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/influencer-legal-hub_de) want everybody to see when money is behind a recommendation. In Israel, the Attorney General said in 2021 that [tagging the brand is not enough](https://calcalistech.com/ctech/articles/0,7340,L-3889014,00.html): it must say so at the start.
+- **Our rules would be:** only from 18, always marked, and the money comes after the time for sending things back is over, through a payment company. Before we start, a lawyer has to look at it. Claude is not one.
+- **A share is better than 1 dollar.** For a jacket of 59 dollars, 1 dollar is less than 2%. **Elliot has not decided yet.**
+
+### Real people as ads, in real life
+
+**Yes, it is in the app: the Showroom.** A store puts in a real photo or a video of up to 20 seconds. Every upload goes through the check for AI pictures, and a second look makes sure that it shows adults, dressed, without a number plate or an address. Under every ad stands "Paid" and "Put it on me": then your character wears that piece.
+
+### Can you feel cloth on a phone?
+
+**Partly.** A phone can shake, but it can't make a surface soft. In "Feel it" the phone shakes in the rhythm of the fabric while you stroke it: jeans in small steps, silk almost not at all. Together with the sound and the moving cloth it comes close. **A web page on an iPhone can't shake the phone.** There it needs the real app. On Android it works now.
+
+### A real jacket on the character
+
+**Yes, this is how it works since version 9.** The character has a body. Every piece is sewn on the computer: flat parts are cut like a tailor cuts them, sewn together and dropped onto the body until the cloth lies still. On the phone the hem, the sleeves and the skirt keep moving. When you scan your own jacket, the app picks the cut that comes closest and puts your colors, prints and buttons on it. A jacket with a very unusual cut still gets the closest cut, not its own.
+
+### Air Jordans
+
+**Not without Nike.** The shoe is their design. A store that sells them can show its own photos of them. In the app there are our own high-tops, in any color.
+
+### Do we have to explain how the feed works?
+
+**Not now.** In Europe a platform has to write [in its terms](https://www.springlex.eu/en/packages/dsa/dsa-regulation/article-27/) what decides the order. [Companies with fewer than 50 people and up to 10 million euros](https://www.taylorwessing.com/de/interface/2022/the-eus-digital-services-act/the-dsa-advertising-dark-patterns-and-recommender-systems) a year don't. When we are bigger, one line in the small print is enough.
+
+### A guard against joke outfits
+
+**In the app.** When you dress somebody else, the guard looks at what you put on them and at the message. Clothes that this person never wears, put on as a joke, are stopped before they arrive. It never tells anybody what they may wear themselves.
+
 ## Fourth list from 30 December 2026
 
 ### We are between the buyer and the store. Is that a problem?

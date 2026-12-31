@@ -21,7 +21,7 @@ You dress a character that looks like you, with clothes taken from your own phot
 ## Steps
 
 1. **Pick the game.** Done: Popularity Battles, with characters.
-2. **Playable app, version 8.** Done: [code/app](../code/app/index.html). New since version 7: a home page on the runway of a fashion show, battles over three days, living poses, dances from 2020 until today, buying at the store's own page, style storms, a world tour, music rooms, houses in every city, a place that friends build up for years, meeting somebody in a city, promoting clothes, models, and people who make the themes. Most other people are still pretend.
+2. **Playable app, version 9.** Done: [code/app](../code/app/index.html). New since version 8: new hands, real clothes that move like cloth, shoes with every outfit, a world for every post and every store, the Showroom with real photos and videos, "Feel it", a calendar with friends, the weather, and a guard against joke outfits. Most other people are still pretend.
 3. **Real accounts.** Real votes, comments and friends between real people. This is the biggest step, because until then everyone else is pretend.
 4. **Real test with friends.** 10 to 20 people on real phones, as a web page. Question to answer: do they open it again the next day without being asked?
 5. **Fix the fun.** Change the game until the answer is yes.

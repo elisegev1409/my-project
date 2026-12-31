@@ -114,3 +114,42 @@ Where the pictures and maps in the app come from is in the [licenses](../code/ap
 **Dances since 2020.** Many have a known author: Savage (Keara Wilson), WAP (Brian Esperon), Renegade (Jalaiah Harmon), Say So (Haley Sharpe). That is why we don't copy them.
 
 **Movement.** Microsoft's Rocketbox library also has 471 recordings of real movement, with hands and fingers, under the MIT license. Our new poses and nine dances are built on them.
+
+## Added on 31 December 2026
+
+### How games make a season
+
+| What | How others do it |
+| --- | --- |
+| **How long** | Mostly 2 to 3 months. Fortnite's pass runs [about 10 to 12 weeks](https://igitems.com/post/fortnite-battle-pass-cost-tiers-and-is-it-worth-it) |
+| **One theme for everything** | Fall Guys: [one theme goes through the levels and the costumes](https://www.pushsquare.com/news/2020/08/interview_fall_guys_devs_on_ps_plus_post-launch_support_and_craig_charles) |
+| **Where the theme comes from** | From playing. The makers of Fall Guys tried a round where you climb castle walls, it was fun, and [the season became medieval](https://gamedeveloper.com/design/q-a-designing-for-seasons-in-bumbling-platform-royale-i-fall-guys-i-) |
+| **What they sell** | A pass for about 9 dollars, and single looks in a shop. Whoever plays through Fortnite's pass [gets enough coins back for the next one](https://www.fortnite.com/battle-pass?code=CV&lang=en-US) |
+| **A fashion game** | Dress to Impress had [14 updates in 12 months, 3 of them big](https://allthings.how/dress-to-impress-updates/). Its summer in Brazil ran [from 4 July to 29 August](https://allthings.how/dress-to-impress-events-schedule/) |
+| **How fashion does it** | The people who predict colors work [two years ahead](https://wgsn.com/en/blogs/wgsn-coloro-how-key-colours-are-chosen). They pick [50 colors for a season, and five become the key colors](https://apparelnews.net/news/2023/jun/08/wgsn-and-coloro-unlock-their-keys-to-color) |
+
+**Our plan for a season. Elliot has not decided yet**
+
+- **10 weeks. One mood, five colors, one world.** Example: "After the rain", with wet streets, silver, moss green and a yellow coat.
+- **Weeks 1 to 9:** a new small theme every week, all in the same mood. Three times the closet falls from the sky, and people make themes for the next season.
+- **Week 10:** the big final, the look back, and the building days of the group.
+- **What we sell:** a pass for the season with lights, poses and things for the house. Never votes and never real clothes that are only there for a few days, so nobody has to buy in a hurry.
+- **The theme** comes from three places: what people wear more and more in the app, what they made in the closet game, and what is new in fashion. We choose it half a year before.
+
+### How fashion ads show clothes
+
+- **The pose fits the piece.** Jackets are worn open with a hand in the pocket or closed with a hand at the button. Skirts and dresses have to move, so the model walks. Jeans are shown from the side and from behind. Only walking shows [how a piece moves](https://stylitics.com/resources/blog/ai-pose-control-for-fashion/).
+- **One star, and the rest is quiet.** One piece has the color, everything around it steps back.
+- **Calm bodies.** Weight on one leg, shoulders down. The [hands and feet](https://www.profoto.com/at/en/studio-solutions/tips-tricks/5-tips-on-posing-your-model-during-a-photoshoot) decide if a picture looks still or full of movement, so the hands always have something to do: pocket, hip, collar.
+- **Real customers** next to models. The Showroom has both.
+
+**Four ideas that could be better. Elliot has not decided yet**
+
+| Idea | What you see |
+| --- | --- |
+| **A. One piece, three people** | The same jacket on three bodies and three ages. You pick the one who looks most like you |
+| **B. The honest walk** | The person walks towards you, turns, sits down. You see how the cloth really falls |
+| **C. Now you** | You hold your finger on the screen, and the ad turns into you, in that piece |
+| **D. With your closet** | The ad shows the piece together with three things you already own |
+
+Claude would start with B and C.

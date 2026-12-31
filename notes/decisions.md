@@ -6,16 +6,48 @@ Newest first. Each entry has the date, what was decided, and why.
 
 **Questions**
 
-| Question | Example |
+| Question | What Claude suggests |
 | --- | --- |
-| Should the store also pay a small part to the person whose look sold the piece? | 1 dollar for them and 50 cents for us, the store pays 1.50 |
+| Should the person whose look sold a piece get a share from the store? | Yes, a share of the price instead of 1 dollar. Example: a jacket for 59 dollars, 10% for the person and 5% for us. Only from money the store pays, only for people over 18. [Details](possible-or-not.md#can-we-pay-the-person-who-wore-it) |
+| Shall our seasons get longer and follow one plan? | 10 weeks, with one mood, five colors and one world for each season. [The plan](research.md#how-games-make-a-season) |
+| Which of the four ideas for ads do we build? | "The honest walk" and "Now you". [The four ideas](research.md#how-fashion-ads-show-clothes) |
 | How is the money for a model shared? | In the app it now says 80% for the model and 20% for us. This is only a placeholder |
 | What does promoting clothes cost? | In the app: 4 to 6 dollars for 1,000 people. Only an example |
 
 **Later, not now**
 
+- **The fashion show** as a place for everybody. Elliot may want it back one day.
 - **The Mask** as the theme of a season: nobody knows who is who, and people vote only on clothes.
 - **Battles that change with every season.**
+
+## 2026-12-31, 01:10: fifth list
+
+Elliot tried version 8 and sent the next list. Version 9 is the answer.
+
+**Decided by Elliot**
+
+- **The hands** have to look as real as possible, everywhere in the app.
+- **The clothes are real clothes.** They look, move and shake like cloth, and the character is a body that can be dressed. The whole look has to be like real life, because later stores will promote their clothes this way.
+- **Shoes belong to every outfit,** on every person. The closet has kinds of shoes.
+- **No fashion show on Home and in the feed.** Every post is its own world with its own feeling. Some worlds are for boys, some for girls and some for everybody.
+- **The Home button** shows Home right away, from everywhere. Scrolling goes on to the feed, as often as you like.
+- **"Why this?" is out of the way.** Like this, don't show me this, repost and the rest are behind three small dots, as people know it.
+- **The app doesn't explain how the feed works.** We make our own algorithm.
+- **"Why did you wear this?"** is a question under every post. Who answers it is shown a bit more.
+- **Every store has a background made of its own logo.**
+- **A feed only for promotion,** also with real photos and videos of real people. You can try on what they wear.
+- **Plans** is a calendar, and you plan events with your friends.
+- **The AI that dresses you knows the weather,** now and for the next days.
+- **A guard stops joke outfits.** Nobody dresses somebody else as a joke, for example a boy in girls' clothes. What you wear yourself is always your own choice.
+
+**Chosen by Claude. Elliot can change any of it**
+
+- **No Air Jordans.** The design belongs to Nike. Instead there are our own high-tops and a shoe studio, where every part of a shoe takes any color.
+- **The worlds:** 14 built places in 3 versions each, 8 light tunnels, and any colors. Everybody can take any of them, also a boy one of the girls' worlds.
+- **54 store logos are our own drawings.** A store puts in its own logo, and the world is built from it: liquid metal, neon, a big balloon, sunlight, flowers or a tunnel of light.
+- **The feed for promotion is called "Showroom".** "Paid" stands on every ad.
+- **"Feel it":** you stroke a piece, the cloth moves and the phone shakes in the rhythm of the fabric.
+- **The first time you open the app you walk out of your own world.** That replaces the runway.
 
 ## 2026-12-30, 00:14 and 00:43: fourth list
 

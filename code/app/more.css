@@ -71,7 +71,7 @@
 claude-share:not([hidden]){display:grid}
 
 /* version 6: the moving place behind everything */
-#fst{position:absolute;inset:0;overflow:hidden;z-index:0;background:#2a0d33}#v-feed.f3 #fs{z-index:1}#v-feed.f3 .card{background:none}#v-feed.f3 .card>.pl,#v-feed.f3 .card>.ps{display:none}#top{z-index:6}
+#v-feed.f3 #fs{z-index:1}#v-feed.f3 .card:is(.live,.shot)>:is(.pl,.ps){display:none}.card.coming>.ps{display:none}.card>canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.card>.sn{display:none}.card.shot:not(.live)>.sn,.card.xf>.sn{display:block}.card.fin>canvas:not(.sn){animation:fin .28s ease-out}@keyframes fin{0%{opacity:0}}.card.xf>.sn{animation:xfo .5s ease-out forwards}@keyframes xfo{0%{opacity:1}100%{opacity:0}}#top{z-index:6}
 .film>.pl,.film>.ps{display:none}.stagebox.film{background:#2a0d33}
 /* names of the other cities on the globe: small and quiet */
 .wl.x{padding:3px 8px;font-size:12px;opacity:.94;background:#ffffffd9;color:#1b1f3a;border:0;box-shadow:0 2px 8px #1b1f3a33}.wl.x b{font-weight:600}.wl.x.me{background:var(--me);color:#fff}
