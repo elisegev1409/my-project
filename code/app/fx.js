@@ -16,7 +16,7 @@ const DW=2.36,DH=2.95,DY=-.12,N=520,NF=100;
 let ok=0,film=false,VX,VY,HX,HY,vel,prs,heat,msk,aux,m={},oc,back,back2,front,ledM,strip,sparks,flakes,ribs,crys,gnd,P=[],F=[],cur=null,want=null,amt=0,amtT=0,t=0,windX=0,own=null,yaw0=0,swirl=0,flash=0,fT=1,lastDt=.016,emit=0,emS=0,emF=0,arcT=0,ARC=[],pal=['#ff5d73','#ffb03b','#3d8bff'],ledA=.62,wsp=0,dry=1;const leds={};
 const lc=h=>{const c=new T.Color(h);return[c.r,c.g,c.b]},rgb=(c,h)=>{const q=col(h);c.setRGB(...q)},col=h=>{const c=lc(h);return STAGE.filmed?c:c.map(v=>Math.pow(v,1/2.2))};
 const HEAD='varying vec2 v;uniform sampler2D u,h,m;uniform vec2 px;uniform float dt,t;const vec2 D=vec2('+DW.toFixed(2)+','+DH.toFixed(2)+');';
-const init=()=>{if(ok)return;ok=1;STAGE.init();const S=STAGE.S;film=typeof FILM!='undefined'&&FILM.can();
+const init=()=>{if(ok)return;ok=1;try{STAGE.init()}catch(e){ok=0;throw e}const S=STAGE.S;film=typeof FILM!='undefined'&&FILM.can();
  const put=(g,mt,o={})=>{const x=new T.Mesh(g,mt);x.frustumCulled=false;x.fx=1;x.mirFx=o.mir??1;x.renderOrder=o.ro??0;x.visible=false;S.add(x);return x},sh=(vs,fs,u={},o={})=>new T.ShaderMaterial({...PM,vertexShader:vs,fragmentShader:fs,uniforms:u,...o});
  if(film){const big=FILM.qual>1;VX=big?112:88;VY=VX*1.25;HX=VX*(big?3:2.6)|0;HY=HX*1.25|0;const mk=(w,h,o)=>FILM.mk(w,h,o),two=(w,h)=>({a:mk(w,h),b:mk(w,h),swap(){[this.a,this.b]=[this.b,this.a]}});vel=two(VX,VY);prs=two(VX,VY);heat=two(HX,HY);aux=mk(VX,VY);msk=mk(HX/2,HY/2,{depth:1});
   oc=new T.OrthographicCamera(-DW/2,DW/2,DY+DH,DY,.1,20);oc.position.set(0,0,9);
@@ -130,3 +130,5 @@ return{KIND,init,
  // a hit of light: used by votes, battles and arrivals
  flash(a=1){flash=Math.max(flash,a)},bolt(a,b,w=.004,br=16){init();bolt(a,b,w,br)},
  drop(){ok=0;P=[];F=[];ARC=[];cur=want=own=null;amt=amtT=0;m={};back=null;for(const k in leds)delete leds[k];STAGE.hooks.pre.length=STAGE.hooks.post.length=0},rgb,col,get on(){return cur},get heat(){return heat?.a},get vel(){return vel?.a},get msk(){return msk}}})();
+// a phone without 3D: the effects simply stay away
+for(const k of Object.keys(FX)){const f=Object.getOwnPropertyDescriptor(FX,k).value;if(typeof f=='function'&&!/^(clear|drop|rgb|col|init|ledOff)$/.test(k))FX[k]=(...a)=>{if(OK3)return f.apply(FX,a)}}

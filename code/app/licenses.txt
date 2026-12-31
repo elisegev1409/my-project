@@ -2,7 +2,7 @@ What this app borrows, and under which terms
 ============================================
 
 THE 3D PEOPLE (folder people/, files c*, r*, x*.js not included)
-The 3D people, the photos on their clothes and some of their movements come from the Microsoft Rocketbox avatar library.
+The 3D people (their heads, hair and hands' bones) and some of their movements come from the Microsoft Rocketbox avatar library.
 https://github.com/microsoft/Microsoft-Rocketbox
 
 MIT License
@@ -55,10 +55,10 @@ https://github.com/Ouxiang-Li/SAFE  https://www.apache.org/licenses/LICENSE-2.0
 
 ---
 
-THE CLOTHES (folder wear/)
-Photos of clothes from a sample store called Luma: Magento sample data, Copyright Magento, Inc., an Adobe company, Open Software License 3.0 / Academic Free License 3.0. The people in the photos and the background were cut away, only the clothes are left.
-https://github.com/magento/magento2-sample-data  https://opensource.org/license/osl-3-0-php
-Photos of clothes at home: Clothing dataset by Alexey Grigorev and many volunteers, public domain (CC0 1.0). The background was cut away.
+THE CLOTHES AND SHOES (folders wear3/ and wear/)
+Every garment and every shoe was made for this app: our own sewing patterns, sewn and hung on a body by our own program, our own shoe shapes. The pictures of the pieces are photos of these 3D clothes. The body they were hung on, its bones and its skin come from MakeHuman (base mesh and targets), Creative Commons Zero 1.0.
+http://www.makehumancommunity.org  https://creativecommons.org/publicdomain/zero/1.0/
+The hats are photos from the Clothing dataset by Alexey Grigorev and many helpers, Creative Commons Zero 1.0. The background was cut away.
 https://github.com/alexeygrigorev/clothing-dataset  https://creativecommons.org/publicdomain/zero/1.0/
 Names, prices and shops in the app are invented. The robe, gown, tunic, poncho, cloth, sash, turban, beads, sandals, bag, belt and folded fabric in the fashion library (garb.js) were made for this app.
 
@@ -96,4 +96,4 @@ https://openfontlicense.org
 ---
 
 MADE FOR THIS APP
-The places, the rank lights, the garment pictures, the fabrics (cloth.js), the songs (song.js) and everything else.
+The worlds behind the posts, the signs of the stores, the places, the rank lights, the garment pictures, the fabrics (cloth.js), the songs (song.js) and everything else.
